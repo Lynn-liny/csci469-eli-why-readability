@@ -1,0 +1,67 @@
+{
+ "model": "m4_add_terminology",
+ "split": "dev",
+ "target": "perceived",
+ "errors": 100,
+ "direction": {
+  "under": 64,
+  "over": 36
+ },
+ "pairs": {
+  "Elementary -> High School": 32,
+  "Graduate -> Elementary": 1,
+  "Graduate -> High School": 42,
+  "High School -> Elementary": 21,
+  "High School -> Graduate": 4
+ },
+ "codes": {
+  "B": {
+   "over": 7
+  },
+  "C": {
+   "under": 12
+  },
+  "D": {
+   "under": 5,
+   "over": 1
+  },
+  "H": {
+   "over": 2
+  },
+  "L": {
+   "over": 4
+  },
+  "P": {
+   "over": 16
+  },
+  "S": {
+   "over": 6
+  },
+  "T": {
+   "under": 35
+  },
+  "V": {
+   "under": 12
+  }
+ },
+ "also_wrong_for_word_count_and_flesch_kincaid": 71,
+ "perceived_elementary_errors_by_intended": {
+  "High School": 14,
+  "Elementary": 12,
+  "Graduate": 6
+ },
+ "perceived_graduate_errors_by_intended": {
+  "Graduate": 29,
+  "High School": 8,
+  "Elementary": 6
+ },
+ "mean_expected_class_by_perceived": {
+  "Elementary": 0.557,
+  "High School": 0.87,
+  "Graduate": 1.157
+ },
+ "graduate_gold": 49,
+ "graduate_predicted": 10,
+ "graduate_gold_expected_class_over_1": 39,
+ "coding_status": "AI-drafted first pass; see README for review status"
+}
