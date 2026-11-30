@@ -1,0 +1,36 @@
+{
+  "n": 100,
+  "purpose": "Cross-check; implementation differences are expected given different tokenization and syllable counting.",
+  "measures": {
+    "flesch_reading_ease": {
+      "mean_signed_difference": 0.39479870771008746,
+      "mean_absolute_difference": 1.6383240786527358,
+      "spearman": 0.9764896489648964
+    },
+    "flesch_kincaid": {
+      "mean_signed_difference": 0.07191899747971117,
+      "mean_absolute_difference": 0.3063108567004799,
+      "spearman": 0.9826102610261025
+    },
+    "dale_chall": {
+      "mean_signed_difference": 0.012938934340150894,
+      "mean_absolute_difference": 0.08456226693755209,
+      "spearman": 0.9933873387338733
+    },
+    "smog": {
+      "mean_signed_difference": 0.017932012914682077,
+      "mean_absolute_difference": 0.31299080265199675,
+      "spearman": 0.977311458883395
+    },
+    "coleman_liau": {
+      "mean_signed_difference": -0.06821531570646805,
+      "mean_absolute_difference": 0.19018078743691846,
+      "spearman": 0.9847464746474647
+    },
+    "ari": {
+      "mean_signed_difference": -0.5862297391068838,
+      "mean_absolute_difference": 0.6298248679490408,
+      "spearman": 0.9884668466846684
+    }
+  }
+}

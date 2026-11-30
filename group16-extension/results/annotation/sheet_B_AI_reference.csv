@@ -1,0 +1,101 @@
+item,ai_level,ai_rationale
+1,Elementary,Uses familiar rust to show how air and water can gradually damage metal.
+2,Elementary,Connects Earth's spin directly to which side faces the sunlight.
+3,Elementary,"Uses concrete examples of dangerous jobs, missed school, and limits on work."
+4,Elementary,Defines sublimation as going straight from solid to gas and describes the cloud as water droplets.
+5,High School,"Uses introductory civics concepts such as constitutional limits, electoral accountability, and legitimacy."
+6,High School,The reasoning compares a gap's width with a wave's wavelength to explain the amount of spreading.
+7,High School,Distinguishes a diatomic elemental molecule from chemically bonded compounds such as table salt.
+8,Elementary,"Explains fashion changes using familiar examples such as money, movies, music, and new fabrics."
+9,Elementary,Defines uplift as moving air and links it to easier flight for the following birds.
+10,High School,"Goes beyond individual attitudes to discuss stigma, legislation, and how health services are organized."
+11,Elementary,Defines the axis and shows how Earth's west-to-east spin makes the Sun appear to move.
+12,Elementary,"Explains the appeal through familiar emotions, memorable sayings, and stories that can be performed differently."
+13,High School,Uses concepts such as heteronormativity and religious doctrine to connect social beliefs with policy.
+14,Elementary,Links thinner air to less protection from the Sun's burning rays in a direct chain.
+15,High School,Follows introductory genetics from DNA changes through proteins to disease and distinguishes inheritance patterns.
+16,Elementary,"Explains disputed borders through maps, nearby resources, and a neighbor property-line analogy."
+17,Graduate,"Presumes fluid-mechanics concepts such as streamlines, pressure terms, and discontinuities in flow."
+18,Graduate,Its concrete examples presume familiarity with abstract algebra and specialized areas such as algebraic geometry.
+19,Elementary,"Explains the roles of brain chemicals in words and relies on familiar ideas about sleep, stress, and mood."
+20,Elementary,"Explains gossip through everyday experiences of making friends, fitting in, and venting feelings."
+21,Elementary,"Uses familiar motivations such as comfort, community, guidance, and family tradition."
+22,High School,"Uses pH, enzymes, and microbial growth to explain why low moisture and acidity inhibit spoilage."
+23,Elementary,Defines the triangle by its equal sides and uses balance and symmetry to describe the matching angles.
+24,High School,"Presumes introductory civics concepts such as civilian control, sovereignty, and unequal distribution of power."
+25,Elementary,"Explains reading through familiar benefits such as learning new words, imagining places, and enjoying stories."
+26,Elementary,"Uses stamps, coins, and baseball cards to explain enjoyment, value, and accomplishment."
+27,Elementary,Connects old objects with museum learning and understanding how people used to live.
+28,High School,Requires following magnitude and direction together when adding vectors that represent forces.
+29,High School,Presumes introductory algebraic modeling with variables and applies it to motion and supply and demand.
+30,High School,"Compares evolutionary trade-offs in energy, embryo development, and survival across reproduction strategies."
+31,High School,"Compares historical and economic influences using civics terms such as republic, constitutional monarchy, and capitalism."
+32,High School,Uses introductory calculus and algebra to contrast the exponent shortcut with the derivative's limit definition.
+33,Elementary,Explains base ten through counting ten fingers and moving digits by place value.
+34,Elementary,"Explains exploration through familiar motives such as curiosity, adventure, and finding better ways to do things."
+35,Elementary,Defines the fake treatment and makes the comparison with a group getting real treatment explicit.
+36,High School,Uses an introductory geometry argument that a vertex-to-midpoint construction creates mirror-image right triangles.
+37,Elementary,Explains protection from cruelty through the familiar idea that animals feel pain and people can prevent it.
+38,High School,Distinguishes chemical and mechanical digestion and explains how an enzyme breaks carbohydrates into sugars.
+39,High School,Distinguishes several kinds of decay using atomic structure and introduces statistical half-life.
+40,High School,Uses wavelengths and an inverse fourth-power relationship to compare the scattering of different colors.
+41,Elementary,Defines the two circle measurements and explains their constant ratio without using the advanced applications.
+42,Elementary,Uses a concrete damage-and-repair story to explain bigger muscles after lifting weights.
+43,High School,Uses introductory nuclear physics to relate the neutron-to-proton ratio and opposing forces to decay.
+44,Elementary,"Explains survival with familiar ideas about tools, harsh conditions, communication, and competition."
+45,Elementary,Reduces the encryption idea to multiplying whole numbers and the difficulty of working backward to their factors.
+46,Elementary,"Explains tests through comparing student results, spotting who needs help, and checking schools."
+47,Elementary,"Uses familiar experiences of understanding feelings, helping people, and resolving arguments."
+48,High School,"Combines introductory physical science concepts involving magnetic fields, charged solar particles, and atmospheric protection."
+49,High School,Assumes introductory calculus concepts such as derivatives and limits even though the shortcut uses simple arithmetic.
+50,High School,Uses introductory algebra to link coordinate pairs with the input and output of an equation.
+51,High School,"Connects myths to social hierarchy, religious practices, and what happens when cultures exchange ideas."
+52,High School,"Uses introductory vocabulary about smell cues, metabolism, and psychology to explain effects beyond smelling pleasant."
+53,Elementary,"Spells out how some organisms use sunlight, water, and air to make food and what chlorophyll does."
+54,Elementary,"Explains building differences through familiar uses, materials, weather, and shapes, with examples."
+55,High School,The aging mechanism assumes familiarity with DNA damage and repair and with oxidative stress.
+56,High School,"Reasons from comparable scores to education policy, teacher evaluation, and limits on what tests measure."
+57,High School,"Assumes the reader knows clients and servers, data types, and the difference between arrays and objects."
+58,High School,Defines refractive index but requires following how wavelength changes light speed and the amount of bending.
+59,Elementary,Defines a military takeover and gives familiar motives such as disagreement and wanting control.
+60,High School,"Uses proportionality, a squared radius, and percentages to compare surface gravity."
+61,Elementary,Uses familiar examples such as paintings and poems to connect art forms to feelings and traditions.
+62,Elementary,Explains the slipstream in terms of birds behind the leader having less air to push through.
+63,Elementary,"Connects grief to familiar experiences of sadness, loneliness, and remembering someone."
+64,Elementary,Explains the judgment through everyday responsibilities such as raising and caring for a child.
+65,Elementary,Uses a direct chain from striking particles in the air to heating and glowing.
+66,Elementary,"Explains exploration through familiar motives such as curiosity, survival, and earning money."
+67,High School,Connects latitude and global winds to dry climates and cold ocean currents to moisture in air.
+68,High School,Uses hydrogen bonds and molecular packing to explain the link between ice's volume and density.
+69,High School,Applies the relation between buoyant force and the weight of displaced liquid.
+70,High School,The explanation rests on how atoms bond and how four bonds let carbon form complex molecules.
+71,High School,Substitutes twice the speed into a formula and simplifies the squared term.
+72,Elementary,Explains the named heart types through the simple routes blood takes to the gills and body.
+73,Elementary,"Describes in familiar terms how interpreting and writing poems build thinking, empathy, and expression."
+74,High School,"Builds on the ideas of a mathematical function, input, and slope even while defining derivative."
+75,Elementary,"The case for studying poetry is understandable through feelings, other viewpoints, and clear expression."
+76,Elementary,Defines the filament and explains resistance and incandescence through a wire heating until it glows.
+77,Elementary,Explains antigens as identifying markers on blood cells and links blood type to inherited genes.
+78,Elementary,"Uses hobbies, finishing a set, and saving childhood items as familiar motives for collecting."
+79,Elementary,"Makes the role of water concrete through digestion, sweating, and how plants make their food."
+80,Elementary,"Uses familiar feelings of joy, inspiration, and loss to explain attachment to celebrities."
+81,High School,Uses the elementary algebra idea of variables to connect changes in motion or price to predictions.
+82,Graduate,Its substantive examples rely on undefined vector spaces and how abstract algebra connects to specialist fields.
+83,Elementary,"Makes the effects of empathy concrete through helping others, resolving disagreements, and working together."
+84,High School,"Assumes familiarity with coordinate axes, equations, and transformations such as rotation and scaling."
+85,High School,Links statistical correlation to potential prevention and uses legal concepts such as prosecution and deterrence.
+86,Elementary,"Gives concrete reasons for moving, including jobs, safety, school, and family."
+87,Elementary,Explains self-similarity through repeating a process and seeing the same shape when zooming in.
+88,Elementary,"Links art to familiar differences in artists' skills, traditions, available materials, and tools."
+89,Elementary,"Explains fear through concrete experiences, copying parents, family risk, and a named brain area's role."
+90,Elementary,Connects base ten to the familiar practice of counting on ten fingers.
+91,High School,Uses concrete sequences to show that two unbounded quantities can grow at different rates.
+92,High School,Assumes some familiarity with mathematical objects and generalization but does not use properties of groups or rings.
+93,Elementary,"Explains barter and the functions of money in plain terms using everyday buying, selling, and saving."
+94,Elementary,"Makes fashion changes concrete through new fabrics, shorter hems during war, and the wish to stand out."
+95,Elementary,"Explains water's functions through familiar examples such as blood, joints, and plants making food."
+96,High School,"Defines enzymes, but assumes familiarity with pH, ions, and how molecular shape affects chemical reactions."
+97,High School,"Explains magnitude and direction with a car, then assumes basic familiarity with physical quantities; calculus is only mentioned."
+98,High School,"Explains fusion using introductory ideas about atoms, charge repulsion, pressure, and nuclear forces."
+99,Elementary,Links a long neck to reaching higher leaves and competing with other giraffes.
+100,Elementary,Uses the basic number line and the definitions of greater and less than zero.

@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Measure & Acc. & F1 & MAE & $\rho$ \\
+\midrule
+Majority & 0.592 & 0.248 & 0.408 & -- \\
+Word count & 0.658 & 0.412 & 0.344 & 0.590 \\
+ARI & 0.647 & 0.475 & 0.358 & 0.476 \\
+Mean Zipf frequency & 0.564 & 0.396 & 0.450 & 0.312 \\
+Term density & 0.647 & 0.381 & 0.353 & 0.374 \\
+Logit: formulas & 0.678 & 0.503 & 0.331 & 0.521 \\
++ linguistic & 0.692 & 0.541 & 0.311 & 0.591 \\
++ terminology & 0.697 & 0.555 & 0.306 & 0.594 \\
+SmolLM2 judge & 0.267 & 0.237 & 0.881 & 0.072 \\
+\bottomrule
+\end{tabular}
+\caption{Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. MAE is in ordinal levels.}
+\end{table}

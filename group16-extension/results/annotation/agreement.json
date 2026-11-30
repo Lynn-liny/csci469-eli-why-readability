@@ -1,0 +1,114 @@
+{
+  "items": 100,
+  "distinct_questions": 83,
+  "split_items": {
+    "dev": 29,
+    "train": 71
+  },
+  "levels": [
+    "Elementary",
+    "High School",
+    "Graduate"
+  ],
+  "label_counts": {
+    "A": {
+      "High School": 67,
+      "Elementary": 24,
+      "Graduate": 9
+    },
+    "B_AI": {
+      "Elementary": 55,
+      "High School": 42,
+      "Graduate": 3
+    },
+    "released": {
+      "Elementary": 31,
+      "High School": 58,
+      "Graduate": 11
+    }
+  },
+  "comparisons": {
+    "A_vs_B_AI": {
+      "n": 100,
+      "exact_agreement": 0.63,
+      "quadratic_kappa": 0.5092838196286473,
+      "group_bootstrap_ci95": [
+        0.35715931981395554,
+        0.6397375989730476
+      ],
+      "linear_kappa": 0.42241648454573844,
+      "confusion": [
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          31,
+          36,
+          0
+        ],
+        [
+          0,
+          6,
+          3
+        ]
+      ]
+    },
+    "A_vs_released": {
+      "n": 100,
+      "exact_agreement": 0.67,
+      "quadratic_kappa": 0.5217391304347826,
+      "group_bootstrap_ci95": [
+        0.39544079328315,
+        0.6389280884893577
+      ],
+      "linear_kappa": 0.43240454076367385,
+      "confusion": [
+        [
+          19,
+          5,
+          0
+        ],
+        [
+          12,
+          46,
+          9
+        ],
+        [
+          0,
+          7,
+          2
+        ]
+      ]
+    },
+    "B_AI_vs_released": {
+      "n": 100,
+      "exact_agreement": 0.56,
+      "quadratic_kappa": 0.36868686868686873,
+      "group_bootstrap_ci95": [
+        0.20931506960200003,
+        0.5119862041308101
+      ],
+      "linear_kappa": 0.2949110974862047,
+      "confusion": [
+        [
+          26,
+          27,
+          2
+        ],
+        [
+          5,
+          29,
+          8
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "provenance": "A is participant-reviewed, B is AI-only, released is published human majority. A vs B is not inter-human agreement."
+}

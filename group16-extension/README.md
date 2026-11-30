@@ -1,0 +1,47 @@
+# ELI-Why readability evaluation · Group 16
+
+This is the standalone extension of the team's existing [CSCI-469 repository](https://github.com/Lynn-liny/csci469-eli-why-readability/tree/60690599331703fd3b9f7b8dae6a99705d8eee5d). It preserves the team's frozen GPT-4 human-label split and reproduces the original team test separately. This package does not replace files in the original repo.
+
+## Read first
+
+- `paper/paper.tex` and `paper/table_*.tex` are the editable report. The [compiled PDF](deliverables/Group16_ELI-Why_Paper.pdf) and the [editable talk](deliverables/Group16_ELI-Why_Talk.pptx) are also included.
+- `main_results/` holds the 14,400-text ELI-Why extension. Its per-row predictions are stored as `predictions.csv.gz` (`pandas.read_csv` reads this directly). `control_results/` holds the separately calibrated OneStopEnglish control. `results/team_reproduction/` holds the unchanged team evaluator's one-time output on the released GPT-4 subset. These are separate experiments with distinct implementations.
+- `judge_results/` holds inference metadata and individual predictions from a fixed-prompt SmolLM2 comparator. It is not a mathematical upper bound.
+- `results/annotation/sheet_B_AI_reference.csv` contains 100 AI-only ratings and brief rationales aligned with the original template's rows by item ID. It is not the second-human annotation requested by the research design. Keep it separate from `annotation/sheet_B.csv` and do not give it or the gold key to the independent human annotator before they finish.
+- `DATA.md` and `manifests/` record sources, checksums, and splits. The public source data and model are downloaded on demand rather than embedded.
+
+## Reproduce
+
+Run commands from the extracted package root using Python 3.11 or newer.
+
+```sh
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m nltk.downloader averaged_perceptron_tagger_eng
+python prepare_data.py --download --data-dir data
+python experiment.py --input data/eli_why_1200q.jsonl --output local_runs/main --evaluate dev test
+python control.py --input data/onestopenglish_189q.jsonl --output local_runs/control
+```
+
+Use `--evaluate dev` only during further feature development. The released test is fixed and has already been used for this package. Further method iteration on it would require a fresh holdout for confirmatory claims. Every version of an ELI-Why question and every edition of a control article stays in its source group. Single-feature cutoffs are train fitted. Multivariate calibration choices are made on dev, not test.
+
+The report tables are regenerated from the archived result folders with `python paper/build_tables.py`. Then run `pdflatex -interaction=nonstopmode -halt-on-error paper.tex` twice from `paper/` to resolve citations. Preserve the interpretation files when regenerating the same archived tables. Raw texts are not embedded in the public results bundle. Reproducing `dev_errors.csv` locally restores the full text from the source input.
+
+### Fixed-prompt LLM comparator
+
+Install `llama-cpp-python==0.3.23` separately (a built wheel or a working C++ toolchain is required). Download the GGUF URL in `judge_results/judge_run.json` to the path below. `judge.py` verifies the exact model hash. It never exposes the intended level, human label, generator, question, or split to the prompt.
+
+```sh
+python judge.py --model data/smollm2-360m-instruct-q8_0.gguf \
+  --perceived data/eli_why_perceived_raw.jsonl --splits legacy_human_question_splits.json \
+  --out local_runs/judge --threads 8
+```
+
+### Original team comparison and annotation check
+
+See `results/team_reproduction/PROVENANCE.md` for the separate GitHub checkout and original test command. The original freeze is not the same as the extension. For the annotation check, `annotation_agreement.py` accepts a reviewed A export with `item,question,text,a_level` as JSONL, the provided B JSONL, and the public companion file. Participant-reviewed labels are not included in the bundle. `results/annotation/agreement.json` records the aggregate diagnostics. Only the published human labels are used in the primary benchmark.
+
+### Before group submission
+
+Confirm each member's actual contribution and update that paper section. If the planned independent reliability check is required, have a second human label the same 100 items blind and calculate human–human weighted κ (no AI reference shown in advance). The package is not a Brightspace submission or a GitHub push.

@@ -1,0 +1,6002 @@
+[
+  {
+    "term": "factors",
+    "g2": 275.96323869644124,
+    "graduate_count": 685,
+    "elementary_count": 239
+  },
+  {
+    "term": "individuals",
+    "g2": 212.97028820991133,
+    "graduate_count": 445,
+    "elementary_count": 126
+  },
+  {
+    "term": "phenomenon",
+    "g2": 168.2653790951382,
+    "graduate_count": 195,
+    "elementary_count": 21
+  },
+  {
+    "term": "role",
+    "g2": 165.58550500059354,
+    "graduate_count": 393,
+    "elementary_count": 123
+  },
+  {
+    "term": "combination",
+    "g2": 120.62511931273897,
+    "graduate_count": 389,
+    "elementary_count": 152
+  },
+  {
+    "term": "development",
+    "g2": 118.7624983289887,
+    "graduate_count": 247,
+    "elementary_count": 66
+  },
+  {
+    "term": "interplay",
+    "g2": 108.71576105379701,
+    "graduate_count": 171,
+    "elementary_count": 32
+  },
+  {
+    "term": "significant role",
+    "g2": 97.64716217055653,
+    "graduate_count": 114,
+    "elementary_count": 12
+  },
+  {
+    "term": "context",
+    "g2": 96.49026984963808,
+    "graduate_count": 126,
+    "elementary_count": 17
+  },
+  {
+    "term": "concept",
+    "g2": 87.32899954113596,
+    "graduate_count": 145,
+    "elementary_count": 29
+  },
+  {
+    "term": "process",
+    "g2": 86.32260993359381,
+    "graduate_count": 308,
+    "elementary_count": 126
+  },
+  {
+    "term": "presence",
+    "g2": 83.54407474660276,
+    "graduate_count": 133,
+    "elementary_count": 25
+  },
+  {
+    "term": "theory",
+    "g2": 83.50667776199549,
+    "graduate_count": 97,
+    "elementary_count": 10
+  },
+  {
+    "term": "complex interplay",
+    "g2": 83.26190893046812,
+    "graduate_count": 94,
+    "elementary_count": 9
+  },
+  {
+    "term": "norms",
+    "g2": 83.17597312423344,
+    "graduate_count": 218,
+    "elementary_count": 71
+  },
+  {
+    "term": "cohesion",
+    "g2": 80.78665949086536,
+    "graduate_count": 92,
+    "elementary_count": 9
+  },
+  {
+    "term": "formation",
+    "g2": 79.3582119492965,
+    "graduate_count": 104,
+    "elementary_count": 14
+  },
+  {
+    "term": "structure",
+    "g2": 78.35369145804428,
+    "graduate_count": 194,
+    "elementary_count": 60
+  },
+  {
+    "term": "identity",
+    "g2": 78.24331306054053,
+    "graduate_count": 199,
+    "elementary_count": 63
+  },
+  {
+    "term": "research",
+    "g2": 72.26321031415227,
+    "graduate_count": 105,
+    "elementary_count": 17
+  },
+  {
+    "term": "ability",
+    "g2": 72.07579804511884,
+    "graduate_count": 187,
+    "elementary_count": 60
+  },
+  {
+    "term": "range",
+    "g2": 69.84465355570411,
+    "graduate_count": 140,
+    "elementary_count": 35
+  },
+  {
+    "term": "mechanisms",
+    "g2": 69.47816324011129,
+    "graduate_count": 80,
+    "elementary_count": 8
+  },
+  {
+    "term": "factor",
+    "g2": 65.10365498316935,
+    "graduate_count": 94,
+    "elementary_count": 15
+  },
+  {
+    "term": "behavior",
+    "g2": 64.54018410766263,
+    "graduate_count": 170,
+    "elementary_count": 55
+  },
+  {
+    "term": "system",
+    "g2": 62.07148497559987,
+    "graduate_count": 264,
+    "elementary_count": 118
+  },
+  {
+    "term": "structures",
+    "g2": 60.638898738738746,
+    "graduate_count": 136,
+    "elementary_count": 38
+  },
+  {
+    "term": "availability",
+    "g2": 60.24517112758009,
+    "graduate_count": 85,
+    "elementary_count": 13
+  },
+  {
+    "term": "complex phenomenon",
+    "g2": 59.99935317264857,
+    "graduate_count": 43,
+    "elementary_count": 0
+  },
+  {
+    "term": "result",
+    "g2": 57.913518542338124,
+    "graduate_count": 159,
+    "elementary_count": 53
+  },
+  {
+    "term": "nature",
+    "g2": 57.080434881380114,
+    "graduate_count": 153,
+    "elementary_count": 50
+  },
+  {
+    "term": "social cohesion",
+    "g2": 56.9027936377761,
+    "graduate_count": 58,
+    "elementary_count": 4
+  },
+  {
+    "term": "social factors",
+    "g2": 55.57046604241498,
+    "graduate_count": 63,
+    "elementary_count": 6
+  },
+  {
+    "term": "instance",
+    "g2": 54.441545460131636,
+    "graduate_count": 93,
+    "elementary_count": 19
+  },
+  {
+    "term": "influence",
+    "g2": 53.51918839961494,
+    "graduate_count": 137,
+    "elementary_count": 43
+  },
+  {
+    "term": "benefits",
+    "g2": 53.27281594618095,
+    "graduate_count": 102,
+    "elementary_count": 24
+  },
+  {
+    "term": "conditions",
+    "g2": 52.683667774205404,
+    "graduate_count": 183,
+    "elementary_count": 72
+  },
+  {
+    "term": "stability",
+    "g2": 52.67282243889773,
+    "graduate_count": 122,
+    "elementary_count": 35
+  },
+  {
+    "term": "understanding",
+    "g2": 52.51246035080071,
+    "graduate_count": 146,
+    "elementary_count": 49
+  },
+  {
+    "term": "contexts",
+    "g2": 52.35718455478601,
+    "graduate_count": 91,
+    "elementary_count": 19
+  },
+  {
+    "term": "production",
+    "g2": 51.32132089331918,
+    "graduate_count": 90,
+    "elementary_count": 19
+  },
+  {
+    "term": "processes",
+    "g2": 51.042347019650045,
+    "graduate_count": 122,
+    "elementary_count": 36
+  },
+  {
+    "term": "impact",
+    "g2": 50.444942650933974,
+    "graduate_count": 103,
+    "elementary_count": 26
+  },
+  {
+    "term": "perspective",
+    "g2": 48.858876124940835,
+    "graduate_count": 77,
+    "elementary_count": 14
+  },
+  {
+    "term": "response",
+    "g2": 48.64515478303218,
+    "graduate_count": 128,
+    "elementary_count": 41
+  },
+  {
+    "term": "psychological factors",
+    "g2": 48.05304733699171,
+    "graduate_count": 54,
+    "elementary_count": 5
+  },
+  {
+    "term": "mechanism",
+    "g2": 47.44728173024228,
+    "graduate_count": 80,
+    "elementary_count": 16
+  },
+  {
+    "term": "bonding",
+    "g2": 47.05374822794014,
+    "graduate_count": 56,
+    "elementary_count": 6
+  },
+  {
+    "term": "societies",
+    "g2": 46.91641712564605,
+    "graduate_count": 149,
+    "elementary_count": 55
+  },
+  {
+    "term": "crucial role",
+    "g2": 46.73904519331986,
+    "graduate_count": 61,
+    "elementary_count": 8
+  },
+  {
+    "term": "systems",
+    "g2": 46.260937298899506,
+    "graduate_count": 173,
+    "elementary_count": 71
+  },
+  {
+    "term": "cultural factors",
+    "g2": 45.85176460541265,
+    "graduate_count": 55,
+    "elementary_count": 6
+  },
+  {
+    "term": "cortex",
+    "g2": 44.5761862688152,
+    "graduate_count": 32,
+    "elementary_count": 0
+  },
+  {
+    "term": "biases",
+    "g2": 44.37973261185571,
+    "graduate_count": 51,
+    "elementary_count": 5
+  },
+  {
+    "term": "significance",
+    "g2": 44.20787148853353,
+    "graduate_count": 81,
+    "elementary_count": 18
+  },
+  {
+    "term": "environmental factors",
+    "g2": 43.70171026841773,
+    "graduate_count": 70,
+    "elementary_count": 13
+  },
+  {
+    "term": "exposure",
+    "g2": 43.19669693437665,
+    "graduate_count": 82,
+    "elementary_count": 19
+  },
+  {
+    "term": "creation",
+    "g2": 42.851833004605524,
+    "graduate_count": 67,
+    "elementary_count": 12
+  },
+  {
+    "term": "function",
+    "g2": 42.36848691673066,
+    "graduate_count": 151,
+    "elementary_count": 60
+  },
+  {
+    "term": "release",
+    "g2": 41.508056532711244,
+    "graduate_count": 88,
+    "elementary_count": 23
+  },
+  {
+    "term": "survival",
+    "g2": 41.147068728355876,
+    "graduate_count": 95,
+    "elementary_count": 27
+  },
+  {
+    "term": "practices",
+    "g2": 41.065832916609246,
+    "graduate_count": 124,
+    "elementary_count": 44
+  },
+  {
+    "term": "efficiency",
+    "g2": 39.634105820767964,
+    "graduate_count": 64,
+    "elementary_count": 12
+  },
+  {
+    "term": "dynamics",
+    "g2": 38.572082053443204,
+    "graduate_count": 63,
+    "elementary_count": 12
+  },
+  {
+    "term": "perception",
+    "g2": 38.23847566931367,
+    "graduate_count": 90,
+    "elementary_count": 26
+  },
+  {
+    "term": "distribution",
+    "g2": 38.238041918742155,
+    "graduate_count": 69,
+    "elementary_count": 15
+  },
+  {
+    "term": "relationship",
+    "g2": 37.900658139970695,
+    "graduate_count": 86,
+    "elementary_count": 24
+  },
+  {
+    "term": "interaction",
+    "g2": 37.49640538300556,
+    "graduate_count": 80,
+    "elementary_count": 21
+  },
+  {
+    "term": "growth",
+    "g2": 37.424417153267186,
+    "graduate_count": 188,
+    "elementary_count": 90
+  },
+  {
+    "term": "values",
+    "g2": 37.38649271653206,
+    "graduate_count": 292,
+    "elementary_count": 168
+  },
+  {
+    "term": "narratives",
+    "g2": 36.892882409248955,
+    "graduate_count": 42,
+    "elementary_count": 4
+  },
+  {
+    "term": "hence",
+    "g2": 36.18525442426912,
+    "graduate_count": 26,
+    "elementary_count": 0
+  },
+  {
+    "term": "social bonding",
+    "g2": 35.96055809489876,
+    "graduate_count": 35,
+    "elementary_count": 2
+  },
+  {
+    "term": "effect",
+    "g2": 35.80834318252553,
+    "graduate_count": 119,
+    "elementary_count": 45
+  },
+  {
+    "term": "implications",
+    "g2": 34.788249678342595,
+    "graduate_count": 25,
+    "elementary_count": 0
+  },
+  {
+    "term": "transition",
+    "g2": 34.788249678342595,
+    "graduate_count": 25,
+    "elementary_count": 0
+  },
+  {
+    "term": "engagement",
+    "g2": 34.67328486800058,
+    "graduate_count": 34,
+    "elementary_count": 2
+  },
+  {
+    "term": "institutions",
+    "g2": 34.67185067858778,
+    "graduate_count": 48,
+    "elementary_count": 7
+  },
+  {
+    "term": "evolution",
+    "g2": 34.23796172679592,
+    "graduate_count": 67,
+    "elementary_count": 16
+  },
+  {
+    "term": "principle",
+    "g2": 33.77709833693998,
+    "graduate_count": 85,
+    "elementary_count": 26
+  },
+  {
+    "term": "advancements",
+    "g2": 33.34778455566034,
+    "graduate_count": 58,
+    "elementary_count": 12
+  },
+  {
+    "term": "anxiety",
+    "g2": 32.974460824404915,
+    "graduate_count": 96,
+    "elementary_count": 33
+  },
+  {
+    "term": "status",
+    "g2": 32.750518415239206,
+    "graduate_count": 89,
+    "elementary_count": 29
+  },
+  {
+    "term": "reflection",
+    "g2": 32.564084917354165,
+    "graduate_count": 71,
+    "elementary_count": 19
+  },
+  {
+    "term": "insights",
+    "g2": 32.359689019405366,
+    "graduate_count": 67,
+    "elementary_count": 17
+  },
+  {
+    "term": "levels",
+    "g2": 32.17764024097912,
+    "graduate_count": 125,
+    "elementary_count": 52
+  },
+  {
+    "term": "decrease",
+    "g2": 31.903712937313337,
+    "graduate_count": 35,
+    "elementary_count": 3
+  },
+  {
+    "term": "motivations",
+    "g2": 31.903712937313337,
+    "graduate_count": 35,
+    "elementary_count": 3
+  },
+  {
+    "term": "movements",
+    "g2": 31.903712937313337,
+    "graduate_count": 35,
+    "elementary_count": 3
+  },
+  {
+    "term": "aspect",
+    "g2": 31.53894910344682,
+    "graduate_count": 52,
+    "elementary_count": 10
+  },
+  {
+    "term": "behaviors",
+    "g2": 31.33041853620707,
+    "graduate_count": 89,
+    "elementary_count": 30
+  },
+  {
+    "term": "responses",
+    "g2": 31.2546450032824,
+    "graduate_count": 58,
+    "elementary_count": 13
+  },
+  {
+    "term": "functions",
+    "g2": 31.189087985424706,
+    "graduate_count": 137,
+    "elementary_count": 61
+  },
+  {
+    "term": "forms",
+    "g2": 30.721435067774195,
+    "graduate_count": 78,
+    "elementary_count": 24
+  },
+  {
+    "term": "uncertainty",
+    "g2": 30.679529705272504,
+    "graduate_count": 49,
+    "elementary_count": 9
+  },
+  {
+    "term": "consequence",
+    "g2": 30.32964068813832,
+    "graduate_count": 27,
+    "elementary_count": 1
+  },
+  {
+    "term": "cooperation",
+    "g2": 30.287987855672057,
+    "graduate_count": 55,
+    "elementary_count": 12
+  },
+  {
+    "term": "resources",
+    "g2": 30.23966604687152,
+    "graduate_count": 171,
+    "elementary_count": 86
+  },
+  {
+    "term": "properties",
+    "g2": 29.58334869419255,
+    "graduate_count": 103,
+    "elementary_count": 40
+  },
+  {
+    "term": "framework",
+    "g2": 29.287748690987833,
+    "graduate_count": 58,
+    "elementary_count": 14
+  },
+  {
+    "term": "technological advancements",
+    "g2": 28.781742638261544,
+    "graduate_count": 45,
+    "elementary_count": 8
+  },
+  {
+    "term": "principles",
+    "g2": 28.47684078011851,
+    "graduate_count": 61,
+    "elementary_count": 16
+  },
+  {
+    "term": "networks",
+    "g2": 28.47424065626032,
+    "graduate_count": 35,
+    "elementary_count": 4
+  },
+  {
+    "term": "cultural heritage",
+    "g2": 28.323196424925946,
+    "graduate_count": 51,
+    "elementary_count": 11
+  },
+  {
+    "term": "representation",
+    "g2": 28.318804003042708,
+    "graduate_count": 57,
+    "elementary_count": 14
+  },
+  {
+    "term": "cognitive biases",
+    "g2": 28.296528429996165,
+    "graduate_count": 29,
+    "elementary_count": 2
+  },
+  {
+    "term": "several factors",
+    "g2": 27.983853433314636,
+    "graduate_count": 93,
+    "elementary_count": 35
+  },
+  {
+    "term": "analysis",
+    "g2": 27.710672147381455,
+    "graduate_count": 44,
+    "elementary_count": 8
+  },
+  {
+    "term": "individual differences",
+    "g2": 27.687078703637997,
+    "graduate_count": 25,
+    "elementary_count": 1
+  },
+  {
+    "term": "innovation",
+    "g2": 27.466572302439666,
+    "graduate_count": 69,
+    "elementary_count": 21
+  },
+  {
+    "term": "effects",
+    "g2": 27.214614329033076,
+    "graduate_count": 92,
+    "elementary_count": 35
+  },
+  {
+    "term": "potential",
+    "g2": 27.004872491819242,
+    "graduate_count": 31,
+    "elementary_count": 3
+  },
+  {
+    "term": "bonds",
+    "g2": 26.894329570188113,
+    "graduate_count": 104,
+    "elementary_count": 43
+  },
+  {
+    "term": "purposes",
+    "g2": 26.814573138347363,
+    "graduate_count": 70,
+    "elementary_count": 22
+  },
+  {
+    "term": "bias",
+    "g2": 26.634836636673203,
+    "graduate_count": 36,
+    "elementary_count": 5
+  },
+  {
+    "term": "concentration",
+    "g2": 26.594824963039944,
+    "graduate_count": 68,
+    "elementary_count": 21
+  },
+  {
+    "term": "regions",
+    "g2": 26.58760461861123,
+    "graduate_count": 88,
+    "elementary_count": 33
+  },
+  {
+    "term": "interests",
+    "g2": 26.440819896939054,
+    "graduate_count": 73,
+    "elementary_count": 24
+  },
+  {
+    "term": "aspirations",
+    "g2": 26.370937409997893,
+    "graduate_count": 24,
+    "elementary_count": 1
+  },
+  {
+    "term": "existence",
+    "g2": 26.313044030474988,
+    "graduate_count": 49,
+    "elementary_count": 11
+  },
+  {
+    "term": "protection",
+    "g2": 26.132210007990963,
+    "graduate_count": 76,
+    "elementary_count": 26
+  },
+  {
+    "term": "interactions",
+    "g2": 26.019641356254105,
+    "graduate_count": 92,
+    "elementary_count": 36
+  },
+  {
+    "term": "control",
+    "g2": 25.888066198981107,
+    "graduate_count": 129,
+    "elementary_count": 61
+  },
+  {
+    "term": "relationships",
+    "g2": 25.88001570005043,
+    "graduate_count": 150,
+    "elementary_count": 76
+  },
+  {
+    "term": "attitudes",
+    "g2": 25.824179120094435,
+    "graduate_count": 40,
+    "elementary_count": 7
+  },
+  {
+    "term": "key reasons",
+    "g2": 25.691636514777002,
+    "graduate_count": 58,
+    "elementary_count": 16
+  },
+  {
+    "term": "influences",
+    "g2": 25.602277526340565,
+    "graduate_count": 93,
+    "elementary_count": 37
+  },
+  {
+    "term": "empathy",
+    "g2": 25.59110061513698,
+    "graduate_count": 42,
+    "elementary_count": 8
+  },
+  {
+    "term": "groups",
+    "g2": 25.58290977394651,
+    "graduate_count": 117,
+    "elementary_count": 53
+  },
+  {
+    "term": "continuity",
+    "g2": 25.378046965740655,
+    "graduate_count": 52,
+    "elementary_count": 13
+  },
+  {
+    "term": "terms",
+    "g2": 25.330419994143913,
+    "graduate_count": 50,
+    "elementary_count": 12
+  },
+  {
+    "term": "patterns",
+    "g2": 25.0807487342934,
+    "graduate_count": 78,
+    "elementary_count": 28
+  },
+  {
+    "term": "key factor",
+    "g2": 25.05855513480356,
+    "graduate_count": 23,
+    "elementary_count": 1
+  },
+  {
+    "term": "regulation",
+    "g2": 25.058506253432398,
+    "graduate_count": 37,
+    "elementary_count": 6
+  },
+  {
+    "term": "intermolecular forces",
+    "g2": 25.021052737947528,
+    "graduate_count": 18,
+    "elementary_count": 0
+  },
+  {
+    "term": "power dynamics",
+    "g2": 25.021052737947528,
+    "graduate_count": 18,
+    "elementary_count": 0
+  },
+  {
+    "term": "threats",
+    "g2": 24.955254637361996,
+    "graduate_count": 32,
+    "elementary_count": 4
+  },
+  {
+    "term": "increase",
+    "g2": 24.938993082382417,
+    "graduate_count": 59,
+    "elementary_count": 17
+  },
+  {
+    "term": "condition",
+    "g2": 24.590932874017298,
+    "graduate_count": 29,
+    "elementary_count": 3
+  },
+  {
+    "term": "authority",
+    "g2": 24.527102857052615,
+    "graduate_count": 26,
+    "elementary_count": 2
+  },
+  {
+    "term": "pathways",
+    "g2": 24.527102857052615,
+    "graduate_count": 26,
+    "elementary_count": 2
+  },
+  {
+    "term": "resilience",
+    "g2": 24.371211138407062,
+    "graduate_count": 34,
+    "elementary_count": 5
+  },
+  {
+    "term": "approach",
+    "g2": 24.334559313259415,
+    "graduate_count": 47,
+    "elementary_count": 11
+  },
+  {
+    "term": "importance",
+    "g2": 24.2674548539726,
+    "graduate_count": 67,
+    "elementary_count": 22
+  },
+  {
+    "term": "risk",
+    "g2": 24.2674548539726,
+    "graduate_count": 67,
+    "elementary_count": 22
+  },
+  {
+    "term": "experiences",
+    "g2": 23.848675635716063,
+    "graduate_count": 221,
+    "elementary_count": 133
+  },
+  {
+    "term": "manner",
+    "g2": 23.750221972116826,
+    "graduate_count": 22,
+    "elementary_count": 1
+  },
+  {
+    "term": "emotions",
+    "g2": 23.632170814967743,
+    "graduate_count": 157,
+    "elementary_count": 84
+  },
+  {
+    "term": "component",
+    "g2": 23.398401486541626,
+    "graduate_count": 42,
+    "elementary_count": 9
+  },
+  {
+    "term": "strategies",
+    "g2": 23.398401486541626,
+    "graduate_count": 42,
+    "elementary_count": 9
+  },
+  {
+    "term": "adaptation",
+    "g2": 23.357916226480306,
+    "graduate_count": 46,
+    "elementary_count": 11
+  },
+  {
+    "term": "phenomena",
+    "g2": 22.942027926996104,
+    "graduate_count": 62,
+    "elementary_count": 20
+  },
+  {
+    "term": "heritage",
+    "g2": 22.914191132041417,
+    "graduate_count": 72,
+    "elementary_count": 26
+  },
+  {
+    "term": "absorption",
+    "g2": 22.87735616271928,
+    "graduate_count": 35,
+    "elementary_count": 6
+  },
+  {
+    "term": "knowledge",
+    "g2": 22.808003494101243,
+    "graduate_count": 83,
+    "elementary_count": 33
+  },
+  {
+    "term": "reasons",
+    "g2": 22.757036216548016,
+    "graduate_count": 273,
+    "elementary_count": 177
+  },
+  {
+    "term": "source",
+    "g2": 22.710595619240035,
+    "graduate_count": 60,
+    "elementary_count": 19
+  },
+  {
+    "term": "essence",
+    "g2": 22.645529115703855,
+    "graduate_count": 30,
+    "elementary_count": 4
+  },
+  {
+    "term": "migration",
+    "g2": 22.645529115703855,
+    "graduate_count": 30,
+    "elementary_count": 4
+  },
+  {
+    "term": "social bonds",
+    "g2": 22.62816763279928,
+    "graduate_count": 37,
+    "elementary_count": 7
+  },
+  {
+    "term": "characteristics",
+    "g2": 22.473023002116012,
+    "graduate_count": 39,
+    "elementary_count": 8
+  },
+  {
+    "term": "recognition",
+    "g2": 22.473023002116012,
+    "graduate_count": 39,
+    "elementary_count": 8
+  },
+  {
+    "term": "access",
+    "g2": 22.41717225345044,
+    "graduate_count": 115,
+    "elementary_count": 55
+  },
+  {
+    "term": "key factors",
+    "g2": 22.390949953059714,
+    "graduate_count": 41,
+    "elementary_count": 9
+  },
+  {
+    "term": "dopamine",
+    "g2": 22.39009324998712,
+    "graduate_count": 45,
+    "elementary_count": 11
+  },
+  {
+    "term": "association",
+    "g2": 22.366980007345315,
+    "graduate_count": 43,
+    "elementary_count": 10
+  },
+  {
+    "term": "emotional regulation",
+    "g2": 22.234221583364018,
+    "graduate_count": 16,
+    "elementary_count": 0
+  },
+  {
+    "term": "prefrontal cortex",
+    "g2": 22.234221583364018,
+    "graduate_count": 16,
+    "elementary_count": 0
+  },
+  {
+    "term": "reward system",
+    "g2": 22.204607656589538,
+    "graduate_count": 27,
+    "elementary_count": 3
+  },
+  {
+    "term": "expression",
+    "g2": 22.101206584865135,
+    "graduate_count": 61,
+    "elementary_count": 20
+  },
+  {
+    "term": "functioning",
+    "g2": 21.58034642506675,
+    "graduate_count": 36,
+    "elementary_count": 7
+  },
+  {
+    "term": "connections",
+    "g2": 21.41694028330398,
+    "graduate_count": 78,
+    "elementary_count": 31
+  },
+  {
+    "term": "processing",
+    "g2": 21.41459477563845,
+    "graduate_count": 55,
+    "elementary_count": 17
+  },
+  {
+    "term": "populations",
+    "g2": 21.38958122990411,
+    "graduate_count": 42,
+    "elementary_count": 10
+  },
+  {
+    "term": "fields",
+    "g2": 21.302158079190413,
+    "graduate_count": 84,
+    "elementary_count": 35
+  },
+  {
+    "term": "pressure",
+    "g2": 21.168124131494693,
+    "graduate_count": 113,
+    "elementary_count": 55
+  },
+  {
+    "term": "breakdown",
+    "g2": 21.147069155945648,
+    "graduate_count": 20,
+    "elementary_count": 1
+  },
+  {
+    "term": "social status",
+    "g2": 21.036717503387685,
+    "graduate_count": 31,
+    "elementary_count": 5
+  },
+  {
+    "term": "communication",
+    "g2": 20.93753604722896,
+    "graduate_count": 85,
+    "elementary_count": 36
+  },
+  {
+    "term": "evolutionary adaptation",
+    "g2": 20.841437437385494,
+    "graduate_count": 15,
+    "elementary_count": 0
+  },
+  {
+    "term": "evolutionary factors",
+    "g2": 20.841437437385494,
+    "graduate_count": 15,
+    "elementary_count": 0
+  },
+  {
+    "term": "multitude",
+    "g2": 20.841437437385494,
+    "graduate_count": 15,
+    "elementary_count": 0
+  },
+  {
+    "term": "absence",
+    "g2": 20.73140428647275,
+    "graduate_count": 33,
+    "elementary_count": 6
+  },
+  {
+    "term": "investment",
+    "g2": 20.73140428647275,
+    "graduate_count": 33,
+    "elementary_count": 6
+  },
+  {
+    "term": "variety",
+    "g2": 20.599066913036026,
+    "graduate_count": 105,
+    "elementary_count": 50
+  },
+  {
+    "term": "social norms",
+    "g2": 20.58206416962863,
+    "graduate_count": 69,
+    "elementary_count": 26
+  },
+  {
+    "term": "allowing individuals",
+    "g2": 20.541997688933527,
+    "graduate_count": 35,
+    "elementary_count": 7
+  },
+  {
+    "term": "variations",
+    "g2": 20.482286698115242,
+    "graduate_count": 43,
+    "elementary_count": 11
+  },
+  {
+    "term": "societal norms",
+    "g2": 20.445384331001364,
+    "graduate_count": 59,
+    "elementary_count": 20
+  },
+  {
+    "term": "economic factors",
+    "g2": 20.34103710454201,
+    "graduate_count": 52,
+    "elementary_count": 16
+  },
+  {
+    "term": "density",
+    "g2": 20.141309039439772,
+    "graduate_count": 50,
+    "elementary_count": 15
+  },
+  {
+    "term": "belonging",
+    "g2": 20.029903746992055,
+    "graduate_count": 73,
+    "elementary_count": 29
+  },
+  {
+    "term": "disorders",
+    "g2": 19.943325703687297,
+    "graduate_count": 30,
+    "elementary_count": 5
+  },
+  {
+    "term": "complexities",
+    "g2": 19.853060075539318,
+    "graduate_count": 19,
+    "elementary_count": 1
+  },
+  {
+    "term": "ties",
+    "g2": 19.853060075539318,
+    "graduate_count": 19,
+    "elementary_count": 1
+  },
+  {
+    "term": "fosters",
+    "g2": 19.849679855296465,
+    "graduate_count": 25,
+    "elementary_count": 3
+  },
+  {
+    "term": "social",
+    "g2": 19.849679855296465,
+    "graduate_count": 25,
+    "elementary_count": 3
+  },
+  {
+    "term": "synthesis",
+    "g2": 19.849679855296465,
+    "graduate_count": 25,
+    "elementary_count": 3
+  },
+  {
+    "term": "other forms",
+    "g2": 19.586689818765635,
+    "graduate_count": 22,
+    "elementary_count": 2
+  },
+  {
+    "term": "stimuli",
+    "g2": 19.586689818765635,
+    "graduate_count": 22,
+    "elementary_count": 2
+  },
+  {
+    "term": "capacity",
+    "g2": 19.513601360528433,
+    "graduate_count": 34,
+    "elementary_count": 7
+  },
+  {
+    "term": "changes",
+    "g2": 19.508984632455018,
+    "graduate_count": 165,
+    "elementary_count": 96
+  },
+  {
+    "term": "spectrum",
+    "g2": 19.463950646065744,
+    "graduate_count": 40,
+    "elementary_count": 10
+  },
+  {
+    "term": "shared identity",
+    "g2": 19.449073893021268,
+    "graduate_count": 14,
+    "elementary_count": 0
+  },
+  {
+    "term": "mortality",
+    "g2": 19.449073893021268,
+    "graduate_count": 14,
+    "elementary_count": 0
+  },
+  {
+    "term": "emphasis",
+    "g2": 19.437537699522494,
+    "graduate_count": 36,
+    "elementary_count": 8
+  },
+  {
+    "term": "inequality",
+    "g2": 19.437537699522494,
+    "graduate_count": 36,
+    "elementary_count": 8
+  },
+  {
+    "term": "supply",
+    "g2": 19.24438932200799,
+    "graduate_count": 27,
+    "elementary_count": 4
+  },
+  {
+    "term": "rates",
+    "g2": 19.205805609337816,
+    "graduate_count": 64,
+    "elementary_count": 24
+  },
+  {
+    "term": "support",
+    "g2": 19.07097239989377,
+    "graduate_count": 94,
+    "elementary_count": 44
+  },
+  {
+    "term": "information",
+    "g2": 18.946743108222776,
+    "graduate_count": 188,
+    "elementary_count": 115
+  },
+  {
+    "term": "experience",
+    "g2": 18.94072569821396,
+    "graduate_count": 88,
+    "elementary_count": 40
+  },
+  {
+    "term": "contribute",
+    "g2": 18.865146533861584,
+    "graduate_count": 52,
+    "elementary_count": 17
+  },
+  {
+    "term": "wavelengths",
+    "g2": 18.865146533861584,
+    "graduate_count": 52,
+    "elementary_count": 17
+  },
+  {
+    "term": "individual",
+    "g2": 18.859886442300912,
+    "graduate_count": 29,
+    "elementary_count": 5
+  },
+  {
+    "term": "belief",
+    "g2": 18.743039449220788,
+    "graduate_count": 43,
+    "elementary_count": 12
+  },
+  {
+    "term": "quality",
+    "g2": 18.630334599299754,
+    "graduate_count": 50,
+    "elementary_count": 16
+  },
+  {
+    "term": "theories",
+    "g2": 18.614120274564186,
+    "graduate_count": 41,
+    "elementary_count": 11
+  },
+  {
+    "term": "allows",
+    "g2": 18.564742669695466,
+    "graduate_count": 18,
+    "elementary_count": 1
+  },
+  {
+    "term": "reliability",
+    "g2": 18.564742669695466,
+    "graduate_count": 18,
+    "elementary_count": 1
+  },
+  {
+    "term": "consumption",
+    "g2": 18.495676772163456,
+    "graduate_count": 33,
+    "elementary_count": 7
+  },
+  {
+    "term": "economies",
+    "g2": 18.495676772163456,
+    "graduate_count": 33,
+    "elementary_count": 7
+  },
+  {
+    "term": "attachment",
+    "g2": 18.446125217755583,
+    "graduate_count": 35,
+    "elementary_count": 8
+  },
+  {
+    "term": "likelihood",
+    "g2": 18.446125217755583,
+    "graduate_count": 35,
+    "elementary_count": 8
+  },
+  {
+    "term": "transmission",
+    "g2": 18.446125217755583,
+    "graduate_count": 35,
+    "elementary_count": 8
+  },
+  {
+    "term": "activation",
+    "g2": 18.370138120590806,
+    "graduate_count": 21,
+    "elementary_count": 2
+  },
+  {
+    "term": "scarcity",
+    "g2": 18.370138120590806,
+    "graduate_count": 21,
+    "elementary_count": 2
+  },
+  {
+    "term": "humans",
+    "g2": 18.33859981419438,
+    "graduate_count": 126,
+    "elementary_count": 68
+  },
+  {
+    "term": "policies",
+    "g2": 18.244209357600486,
+    "graduate_count": 69,
+    "elementary_count": 28
+  },
+  {
+    "term": "operations",
+    "g2": 18.137044491543627,
+    "graduate_count": 61,
+    "elementary_count": 23
+  },
+  {
+    "term": "cognitive dissonance",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "metabolic processes",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "agreements",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "colonialism",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "dissonance",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "meters",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "tend",
+    "g2": 18.05713068614648,
+    "graduate_count": 13,
+    "elementary_count": 0
+  },
+  {
+    "term": "activity",
+    "g2": 18.029930458002216,
+    "graduate_count": 56,
+    "elementary_count": 20
+  },
+  {
+    "term": "applications",
+    "g2": 18.029930458002216,
+    "graduate_count": 56,
+    "elementary_count": 20
+  },
+  {
+    "term": "purpose",
+    "g2": 18.029930458002216,
+    "graduate_count": 56,
+    "elementary_count": 20
+  },
+  {
+    "term": "several key reasons",
+    "g2": 18.010920951179124,
+    "graduate_count": 44,
+    "elementary_count": 13
+  },
+  {
+    "term": "results",
+    "g2": 17.997487062245938,
+    "graduate_count": 88,
+    "elementary_count": 41
+  },
+  {
+    "term": "environments",
+    "g2": 17.91624823532264,
+    "graduate_count": 67,
+    "elementary_count": 27
+  },
+  {
+    "term": "popularity",
+    "g2": 17.841260640587652,
+    "graduate_count": 42,
+    "elementary_count": 12
+  },
+  {
+    "term": "discomfort",
+    "g2": 17.78701824562716,
+    "graduate_count": 28,
+    "elementary_count": 5
+  },
+  {
+    "term": "cultural identity",
+    "g2": 17.69594122420614,
+    "graduate_count": 40,
+    "elementary_count": 11
+  },
+  {
+    "term": "social connections",
+    "g2": 17.587097274375232,
+    "graduate_count": 30,
+    "elementary_count": 6
+  },
+  {
+    "term": "environment",
+    "g2": 17.573618041477012,
+    "graduate_count": 180,
+    "elementary_count": 111
+  },
+  {
+    "term": "impacts",
+    "g2": 17.530828502399885,
+    "graduate_count": 23,
+    "elementary_count": 3
+  },
+  {
+    "term": "transformation",
+    "g2": 17.530828502399885,
+    "graduate_count": 23,
+    "elementary_count": 3
+  },
+  {
+    "term": "century",
+    "g2": 17.500341258665156,
+    "graduate_count": 36,
+    "elementary_count": 9
+  },
+  {
+    "term": "appeal",
+    "g2": 17.488787097038838,
+    "graduate_count": 32,
+    "elementary_count": 7
+  },
+  {
+    "term": "demand",
+    "g2": 17.488787097038838,
+    "graduate_count": 32,
+    "elementary_count": 7
+  },
+  {
+    "term": "balance",
+    "g2": 17.404922936535804,
+    "graduate_count": 97,
+    "elementary_count": 48
+  },
+  {
+    "term": "effective communication",
+    "g2": 17.282703099849776,
+    "graduate_count": 17,
+    "elementary_count": 1
+  },
+  {
+    "term": "exploitation",
+    "g2": 17.162298621167707,
+    "graduate_count": 20,
+    "elementary_count": 2
+  },
+  {
+    "term": "measures",
+    "g2": 17.162298621167707,
+    "graduate_count": 20,
+    "elementary_count": 2
+  },
+  {
+    "term": "frameworks",
+    "g2": 17.025958216207215,
+    "graduate_count": 25,
+    "elementary_count": 4
+  },
+  {
+    "term": "complexity",
+    "g2": 16.957399860564497,
+    "graduate_count": 53,
+    "elementary_count": 19
+  },
+  {
+    "term": "expectations",
+    "g2": 16.957399860564497,
+    "graduate_count": 53,
+    "elementary_count": 19
+  },
+  {
+    "term": "elements",
+    "g2": 16.831968160187827,
+    "graduate_count": 148,
+    "elementary_count": 87
+  },
+  {
+    "term": "competition",
+    "g2": 16.788975500320884,
+    "graduate_count": 39,
+    "elementary_count": 11
+  },
+  {
+    "term": "network",
+    "g2": 16.725402092534647,
+    "graduate_count": 27,
+    "elementary_count": 5
+  },
+  {
+    "term": "psychology",
+    "g2": 16.725402092534647,
+    "graduate_count": 27,
+    "elementary_count": 5
+  },
+  {
+    "term": "population",
+    "g2": 16.716645953244363,
+    "graduate_count": 46,
+    "elementary_count": 15
+  },
+  {
+    "term": "resistance",
+    "g2": 16.677396865074687,
+    "graduate_count": 51,
+    "elementary_count": 18
+  },
+  {
+    "term": "complex process",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "human condition",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "social identity",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "social influence",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "societal structures",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "degradation",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "introduction",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "optimization",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "summary",
+    "g2": 16.66560755289371,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "historical context",
+    "g2": 16.56122837439236,
+    "graduate_count": 29,
+    "elementary_count": 6
+  },
+  {
+    "term": "social interactions",
+    "g2": 16.554807757708584,
+    "graduate_count": 35,
+    "elementary_count": 9
+  },
+  {
+    "term": "learning",
+    "g2": 16.554807757708584,
+    "graduate_count": 35,
+    "elementary_count": 9
+  },
+  {
+    "term": "societal values",
+    "g2": 16.493544441123095,
+    "graduate_count": 31,
+    "elementary_count": 7
+  },
+  {
+    "term": "shift",
+    "g2": 16.493544441123095,
+    "graduate_count": 31,
+    "elementary_count": 7
+  },
+  {
+    "term": "powers",
+    "g2": 16.386711758103417,
+    "graduate_count": 22,
+    "elementary_count": 3
+  },
+  {
+    "term": "transfer",
+    "g2": 16.386711758103417,
+    "graduate_count": 22,
+    "elementary_count": 3
+  },
+  {
+    "term": "lack",
+    "g2": 16.382251089057412,
+    "graduate_count": 125,
+    "elementary_count": 70
+  },
+  {
+    "term": "basis",
+    "g2": 16.17466815281154,
+    "graduate_count": 52,
+    "elementary_count": 19
+  },
+  {
+    "term": "multifaceted interplay",
+    "g2": 16.141155361130473,
+    "graduate_count": 47,
+    "elementary_count": 16
+  },
+  {
+    "term": "social relationships",
+    "g2": 16.007631235597252,
+    "graduate_count": 16,
+    "elementary_count": 1
+  },
+  {
+    "term": "accumulation",
+    "g2": 16.007631235597252,
+    "graduate_count": 16,
+    "elementary_count": 1
+  },
+  {
+    "term": "legitimacy",
+    "g2": 16.007631235597252,
+    "graduate_count": 16,
+    "elementary_count": 1
+  },
+  {
+    "term": "economic development",
+    "g2": 15.963982159516071,
+    "graduate_count": 19,
+    "elementary_count": 2
+  },
+  {
+    "term": "fundamental aspect",
+    "g2": 15.963982159516071,
+    "graduate_count": 19,
+    "elementary_count": 2
+  },
+  {
+    "term": "dissemination",
+    "g2": 15.963982159516071,
+    "graduate_count": 19,
+    "elementary_count": 2
+  },
+  {
+    "term": "opportunity",
+    "g2": 15.963982159516071,
+    "graduate_count": 19,
+    "elementary_count": 2
+  },
+  {
+    "term": "pursuit",
+    "g2": 15.933550829334653,
+    "graduate_count": 24,
+    "elementary_count": 4
+  },
+  {
+    "term": "threat",
+    "g2": 15.933550829334653,
+    "graduate_count": 24,
+    "elementary_count": 4
+  },
+  {
+    "term": "tendency",
+    "g2": 15.893720827516255,
+    "graduate_count": 38,
+    "elementary_count": 11
+  },
+  {
+    "term": "security",
+    "g2": 15.781616243010287,
+    "graduate_count": 70,
+    "elementary_count": 31
+  },
+  {
+    "term": "platforms",
+    "g2": 15.7417943175492,
+    "graduate_count": 36,
+    "elementary_count": 10
+  },
+  {
+    "term": "economic conditions",
+    "g2": 15.675790133339634,
+    "graduate_count": 26,
+    "elementary_count": 5
+  },
+  {
+    "term": "blend",
+    "g2": 15.621391576150339,
+    "graduate_count": 34,
+    "elementary_count": 9
+  },
+  {
+    "term": "equation",
+    "g2": 15.621391576150339,
+    "graduate_count": 34,
+    "elementary_count": 9
+  },
+  {
+    "term": "interpretation",
+    "g2": 15.547611830079692,
+    "graduate_count": 28,
+    "elementary_count": 6
+  },
+  {
+    "term": "governance",
+    "g2": 15.54058947781842,
+    "graduate_count": 32,
+    "elementary_count": 8
+  },
+  {
+    "term": "performance",
+    "g2": 15.54058947781842,
+    "graduate_count": 32,
+    "elementary_count": 8
+  },
+  {
+    "term": "preference",
+    "g2": 15.54058947781842,
+    "graduate_count": 32,
+    "elementary_count": 8
+  },
+  {
+    "term": "neurotransmitters",
+    "g2": 15.510615699083075,
+    "graduate_count": 30,
+    "elementary_count": 7
+  },
+  {
+    "term": "cultural norms",
+    "g2": 15.333389068692522,
+    "graduate_count": 46,
+    "elementary_count": 16
+  },
+  {
+    "term": "stress",
+    "g2": 15.319245791894346,
+    "graduate_count": 119,
+    "elementary_count": 67
+  },
+  {
+    "term": "human activities",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "potential threats",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "affordability",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "agency",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "interventions",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "regimes",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "sodium",
+    "g2": 15.274504229657445,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "inability",
+    "g2": 15.253936283148791,
+    "graduate_count": 21,
+    "elementary_count": 3
+  },
+  {
+    "term": "trauma",
+    "g2": 15.253936283148791,
+    "graduate_count": 21,
+    "elementary_count": 3
+  },
+  {
+    "term": "hormones",
+    "g2": 15.107727615281952,
+    "graduate_count": 49,
+    "elementary_count": 18
+  },
+  {
+    "term": "meaning",
+    "g2": 15.08608004578457,
+    "graduate_count": 63,
+    "elementary_count": 27
+  },
+  {
+    "term": "product",
+    "g2": 15.010710425860012,
+    "graduate_count": 37,
+    "elementary_count": 11
+  },
+  {
+    "term": "legacy",
+    "g2": 14.853479780764227,
+    "graduate_count": 23,
+    "elementary_count": 4
+  },
+  {
+    "term": "evidence",
+    "g2": 14.841129529626762,
+    "graduate_count": 35,
+    "elementary_count": 10
+  },
+  {
+    "term": "models",
+    "g2": 14.841129529626762,
+    "graduate_count": 35,
+    "elementary_count": 10
+  },
+  {
+    "term": "management",
+    "g2": 14.77612487210634,
+    "graduate_count": 18,
+    "elementary_count": 2
+  },
+  {
+    "term": "markets",
+    "g2": 14.77612487210634,
+    "graduate_count": 18,
+    "elementary_count": 2
+  },
+  {
+    "term": "stress anxiety",
+    "g2": 14.740346657454609,
+    "graduate_count": 15,
+    "elementary_count": 1
+  },
+  {
+    "term": "competitiveness",
+    "g2": 14.740346657454609,
+    "graduate_count": 15,
+    "elementary_count": 1
+  },
+  {
+    "term": "multifaceted phenomenon",
+    "g2": 14.639015989673478,
+    "graduate_count": 25,
+    "elementary_count": 5
+  },
+  {
+    "term": "accountability",
+    "g2": 14.639015989673478,
+    "graduate_count": 25,
+    "elementary_count": 5
+  },
+  {
+    "term": "adoption",
+    "g2": 14.639015989673478,
+    "graduate_count": 25,
+    "elementary_count": 5
+  },
+  {
+    "term": "reproduction",
+    "g2": 14.639015989673478,
+    "graduate_count": 25,
+    "elementary_count": 5
+  },
+  {
+    "term": "audience",
+    "g2": 14.597054573815777,
+    "graduate_count": 31,
+    "elementary_count": 8
+  },
+  {
+    "term": "preservation",
+    "g2": 14.597054573815777,
+    "graduate_count": 31,
+    "elementary_count": 8
+  },
+  {
+    "term": "composition",
+    "g2": 14.547030567577213,
+    "graduate_count": 27,
+    "elementary_count": 6
+  },
+  {
+    "term": "contrast",
+    "g2": 14.547030567577213,
+    "graduate_count": 27,
+    "elementary_count": 6
+  },
+  {
+    "term": "needs",
+    "g2": 14.404666343356809,
+    "graduate_count": 108,
+    "elementary_count": 60
+  },
+  {
+    "term": "areas",
+    "g2": 14.30092043245083,
+    "graduate_count": 117,
+    "elementary_count": 67
+  },
+  {
+    "term": "media",
+    "g2": 14.240534229125181,
+    "graduate_count": 97,
+    "elementary_count": 52
+  },
+  {
+    "term": "cortisol",
+    "g2": 14.133499395523057,
+    "graduate_count": 20,
+    "elementary_count": 3
+  },
+  {
+    "term": "connection",
+    "g2": 14.052090812507686,
+    "graduate_count": 98,
+    "elementary_count": 53
+  },
+  {
+    "term": "organisms",
+    "g2": 13.953592328877793,
+    "graduate_count": 34,
+    "elementary_count": 10
+  },
+  {
+    "term": "motion",
+    "g2": 13.89223477044126,
+    "graduate_count": 49,
+    "elementary_count": 19
+  },
+  {
+    "term": "cognitive bias",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "complex ways",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "identity formation",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "social mobility",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "solar radiation",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "structured summary",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "aggression",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "realm",
+    "g2": 13.883820453086264,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "alignment",
+    "g2": 13.78672402578224,
+    "graduate_count": 22,
+    "elementary_count": 4
+  },
+  {
+    "term": "effort",
+    "g2": 13.78672402578224,
+    "graduate_count": 22,
+    "elementary_count": 4
+  },
+  {
+    "term": "mobility",
+    "g2": 13.78672402578224,
+    "graduate_count": 22,
+    "elementary_count": 4
+  },
+  {
+    "term": "participation",
+    "g2": 13.78672402578224,
+    "graduate_count": 22,
+    "elementary_count": 4
+  },
+  {
+    "term": "wide range",
+    "g2": 13.746828186596783,
+    "graduate_count": 39,
+    "elementary_count": 13
+  },
+  {
+    "term": "consequences",
+    "g2": 13.746828186596783,
+    "graduate_count": 39,
+    "elementary_count": 13
+  },
+  {
+    "term": "studies",
+    "g2": 13.746828186596783,
+    "graduate_count": 39,
+    "elementary_count": 13
+  },
+  {
+    "term": "success",
+    "g2": 13.729759822284844,
+    "graduate_count": 61,
+    "elementary_count": 27
+  },
+  {
+    "term": "pressures",
+    "g2": 13.667183478753936,
+    "graduate_count": 30,
+    "elementary_count": 8
+  },
+  {
+    "term": "emotional responses",
+    "g2": 13.599815434561929,
+    "graduate_count": 17,
+    "elementary_count": 2
+  },
+  {
+    "term": "credibility",
+    "g2": 13.599815434561929,
+    "graduate_count": 17,
+    "elementary_count": 2
+  },
+  {
+    "term": "imbalances",
+    "g2": 13.599815434561929,
+    "graduate_count": 17,
+    "elementary_count": 2
+  },
+  {
+    "term": "orientation",
+    "g2": 13.599815434561929,
+    "graduate_count": 17,
+    "elementary_count": 2
+  },
+  {
+    "term": "origins",
+    "g2": 13.599815434561929,
+    "graduate_count": 17,
+    "elementary_count": 2
+  },
+  {
+    "term": "forces",
+    "g2": 13.583660858155582,
+    "graduate_count": 47,
+    "elementary_count": 18
+  },
+  {
+    "term": "harmony",
+    "g2": 13.583660858155582,
+    "graduate_count": 47,
+    "elementary_count": 18
+  },
+  {
+    "term": "diversity",
+    "g2": 13.576920424622806,
+    "graduate_count": 78,
+    "elementary_count": 39
+  },
+  {
+    "term": "justice",
+    "g2": 13.560348247973224,
+    "graduate_count": 26,
+    "elementary_count": 6
+  },
+  {
+    "term": "human societies",
+    "g2": 13.48183336069177,
+    "graduate_count": 14,
+    "elementary_count": 1
+  },
+  {
+    "term": "social networks",
+    "g2": 13.48183336069177,
+    "graduate_count": 14,
+    "elementary_count": 1
+  },
+  {
+    "term": "crucial",
+    "g2": 13.48183336069177,
+    "graduate_count": 14,
+    "elementary_count": 1
+  },
+  {
+    "term": "extent",
+    "g2": 13.48183336069177,
+    "graduate_count": 14,
+    "elementary_count": 1
+  },
+  {
+    "term": "lattice",
+    "g2": 13.48183336069177,
+    "graduate_count": 14,
+    "elementary_count": 1
+  },
+  {
+    "term": "suppression",
+    "g2": 13.48183336069177,
+    "graduate_count": 14,
+    "elementary_count": 1
+  },
+  {
+    "term": "conflicts",
+    "g2": 13.385712340810272,
+    "graduate_count": 59,
+    "elementary_count": 26
+  },
+  {
+    "term": "communities",
+    "g2": 13.104527468174815,
+    "graduate_count": 73,
+    "elementary_count": 36
+  },
+  {
+    "term": "action",
+    "g2": 13.079853469130503,
+    "graduate_count": 33,
+    "elementary_count": 10
+  },
+  {
+    "term": "discovery",
+    "g2": 13.026541940647835,
+    "graduate_count": 19,
+    "elementary_count": 3
+  },
+  {
+    "term": "retention",
+    "g2": 13.026541940647835,
+    "graduate_count": 19,
+    "elementary_count": 3
+  },
+  {
+    "term": "techniques",
+    "g2": 12.93163657433583,
+    "graduate_count": 38,
+    "elementary_count": 13
+  },
+  {
+    "term": "kinetic energy",
+    "g2": 12.900348220092116,
+    "graduate_count": 31,
+    "elementary_count": 9
+  },
+  {
+    "term": "compounds",
+    "g2": 12.900348220092116,
+    "graduate_count": 31,
+    "elementary_count": 9
+  },
+  {
+    "term": "unit",
+    "g2": 12.734388745997663,
+    "graduate_count": 21,
+    "elementary_count": 4
+  },
+  {
+    "term": "several key factors",
+    "g2": 12.643353523584146,
+    "graduate_count": 27,
+    "elementary_count": 7
+  },
+  {
+    "term": "decline",
+    "g2": 12.643353523584146,
+    "graduate_count": 27,
+    "elementary_count": 7
+  },
+  {
+    "term": "priorities",
+    "g2": 12.643353523584146,
+    "graduate_count": 27,
+    "elementary_count": 7
+  },
+  {
+    "term": "symptoms",
+    "g2": 12.643353523584146,
+    "graduate_count": 27,
+    "elementary_count": 7
+  },
+  {
+    "term": "autonomy",
+    "g2": 12.588520802194877,
+    "graduate_count": 25,
+    "elementary_count": 6
+  },
+  {
+    "term": "issues",
+    "g2": 12.568757778611314,
+    "graduate_count": 145,
+    "elementary_count": 92
+  },
+  {
+    "term": "actions",
+    "g2": 12.552708109308035,
+    "graduate_count": 65,
+    "elementary_count": 31
+  },
+  {
+    "term": "mirror neuron system",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "cell types",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "emotional needs",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "immune function",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "interpersonal relationships",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "memory formation",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "neuron system",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "nucleic acids",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "releasing dopamine",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "social context",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "technological factors",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "attempt",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "biomolecules",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "inadequacy",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "nanometers",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "rome",
+    "g2": 12.493555960085171,
+    "graduate_count": 9,
+    "elementary_count": 0
+  },
+  {
+    "term": "community",
+    "g2": 12.467510374678959,
+    "graduate_count": 126,
+    "elementary_count": 77
+  },
+  {
+    "term": "economic growth",
+    "g2": 12.44108559475833,
+    "graduate_count": 34,
+    "elementary_count": 11
+  },
+  {
+    "term": "confirmation bias",
+    "g2": 12.436330143072773,
+    "graduate_count": 16,
+    "elementary_count": 2
+  },
+  {
+    "term": "conclusion",
+    "g2": 12.436330143072773,
+    "graduate_count": 16,
+    "elementary_count": 2
+  },
+  {
+    "term": "distinction",
+    "g2": 12.436330143072773,
+    "graduate_count": 16,
+    "elementary_count": 2
+  },
+  {
+    "term": "strength",
+    "g2": 12.429169098503905,
+    "graduate_count": 47,
+    "elementary_count": 19
+  },
+  {
+    "term": "satisfaction",
+    "g2": 12.405734641183507,
+    "graduate_count": 39,
+    "elementary_count": 14
+  },
+  {
+    "term": "government policies",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "group cohesion",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "high levels",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "nuanced understanding",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "aesthetics",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "contradictions",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "degree",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "socialization",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "triggers",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "voltage",
+    "g2": 12.233286907930642,
+    "graduate_count": 13,
+    "elementary_count": 1
+  },
+  {
+    "term": "productivity",
+    "g2": 12.223327366908869,
+    "graduate_count": 42,
+    "elementary_count": 16
+  },
+  {
+    "term": "exploration",
+    "g2": 12.220638645963394,
+    "graduate_count": 32,
+    "elementary_count": 10
+  },
+  {
+    "term": "wavelength",
+    "g2": 12.220638645963394,
+    "graduate_count": 32,
+    "elementary_count": 10
+  },
+  {
+    "term": "social media",
+    "g2": 12.130290016708756,
+    "graduate_count": 37,
+    "elementary_count": 13
+  },
+  {
+    "term": "definition",
+    "g2": 12.10847229227716,
+    "graduate_count": 45,
+    "elementary_count": 18
+  },
+  {
+    "term": "personality traits",
+    "g2": 12.022184876942847,
+    "graduate_count": 30,
+    "elementary_count": 9
+  },
+  {
+    "term": "critical role",
+    "g2": 11.934377271993322,
+    "graduate_count": 18,
+    "elementary_count": 3
+  },
+  {
+    "term": "economic systems",
+    "g2": 11.934377271993322,
+    "graduate_count": 18,
+    "elementary_count": 3
+  },
+  {
+    "term": "intervention",
+    "g2": 11.934377271993322,
+    "graduate_count": 18,
+    "elementary_count": 3
+  },
+  {
+    "term": "isolation",
+    "g2": 11.86538287292963,
+    "graduate_count": 35,
+    "elementary_count": 12
+  },
+  {
+    "term": "property",
+    "g2": 11.84793284876347,
+    "graduate_count": 61,
+    "elementary_count": 29
+  },
+  {
+    "term": "energy",
+    "g2": 11.842688548760655,
+    "graduate_count": 194,
+    "elementary_count": 134
+  },
+  {
+    "term": "array",
+    "g2": 11.697728081591082,
+    "graduate_count": 20,
+    "elementary_count": 4
+  },
+  {
+    "term": "operation",
+    "g2": 11.697728081591082,
+    "graduate_count": 20,
+    "elementary_count": 4
+  },
+  {
+    "term": "cultural practices",
+    "g2": 11.632610110815156,
+    "graduate_count": 24,
+    "elementary_count": 6
+  },
+  {
+    "term": "construction",
+    "g2": 11.632610110815156,
+    "graduate_count": 24,
+    "elementary_count": 6
+  },
+  {
+    "term": "explanation",
+    "g2": 11.615553107142063,
+    "graduate_count": 22,
+    "elementary_count": 5
+  },
+  {
+    "term": "interpretations",
+    "g2": 11.615553107142063,
+    "graduate_count": 22,
+    "elementary_count": 5
+  },
+  {
+    "term": "vision",
+    "g2": 11.615553107142063,
+    "graduate_count": 22,
+    "elementary_count": 5
+  },
+  {
+    "term": "infrastructure",
+    "g2": 11.613225715820858,
+    "graduate_count": 33,
+    "elementary_count": 11
+  },
+  {
+    "term": "sources",
+    "g2": 11.613225715820858,
+    "graduate_count": 33,
+    "elementary_count": 11
+  },
+  {
+    "term": "standards",
+    "g2": 11.374223442225531,
+    "graduate_count": 53,
+    "elementary_count": 24
+  },
+  {
+    "term": "memory",
+    "g2": 11.347262965170522,
+    "graduate_count": 50,
+    "elementary_count": 22
+  },
+  {
+    "term": "adaptability",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "contraction",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "identification",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "masses",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "reactivity",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "sensitivity",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "transitions",
+    "g2": 11.287178712652056,
+    "graduate_count": 15,
+    "elementary_count": 2
+  },
+  {
+    "term": "expressions",
+    "g2": 11.159836681597964,
+    "graduate_count": 29,
+    "elementary_count": 9
+  },
+  {
+    "term": "identities",
+    "g2": 11.159836681597964,
+    "graduate_count": 29,
+    "elementary_count": 9
+  },
+  {
+    "term": "one key factor",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "social identity theory",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "attachment theory",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "belief system",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "chronic stress",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "emotional significance",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "evolutionary perspective",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "group identity",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "identity theory",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "marginalized groups",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "own emotions",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "significant impact",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "universal gravitation",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "altruism",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "categories",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "cognitive",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "gravitation",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "implementation",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "manifestation",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "novelty",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "observation",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "observations",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "perpetuation",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "physiology",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "quest",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "similarity",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "stages",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "uncertainties",
+    "g2": 11.103710487817363,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "roots",
+    "g2": 11.066616769657443,
+    "graduate_count": 34,
+    "elementary_count": 12
+  },
+  {
+    "term": "belief systems",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "brain regions",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "emotional bonds",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "human behavior",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "several purposes",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "backbone",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "conditioning",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "conventions",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "resulting",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "strain",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "susceptibility",
+    "g2": 10.99617980902531,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "integrity",
+    "g2": 10.967954722317812,
+    "graduate_count": 27,
+    "elementary_count": 8
+  },
+  {
+    "term": "biological factors",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "complex issue",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "cultural context",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "configuration",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "conversion",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "disruption",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "entities",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "era",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "simplicity",
+    "g2": 10.858527952883563,
+    "graduate_count": 17,
+    "elementary_count": 3
+  },
+  {
+    "term": "trait",
+    "g2": 10.808808288383425,
+    "graduate_count": 25,
+    "elementary_count": 7
+  },
+  {
+    "term": "series",
+    "g2": 10.800947147020075,
+    "graduate_count": 32,
+    "elementary_count": 11
+  },
+  {
+    "term": "force",
+    "g2": 10.732697273596582,
+    "graduate_count": 73,
+    "elementary_count": 39
+  },
+  {
+    "term": "genes",
+    "g2": 10.685822808588625,
+    "graduate_count": 43,
+    "elementary_count": 18
+  },
+  {
+    "term": "fundamental concept",
+    "g2": 10.678173238512164,
+    "graduate_count": 19,
+    "elementary_count": 4
+  },
+  {
+    "term": "imbalance",
+    "g2": 10.678173238512164,
+    "graduate_count": 19,
+    "elementary_count": 4
+  },
+  {
+    "term": "accessibility",
+    "g2": 10.640578816672505,
+    "graduate_count": 21,
+    "elementary_count": 5
+  },
+  {
+    "term": "aids",
+    "g2": 10.640578816672505,
+    "graduate_count": 21,
+    "elementary_count": 5
+  },
+  {
+    "term": "organizations",
+    "g2": 10.640578816672505,
+    "graduate_count": 21,
+    "elementary_count": 5
+  },
+  {
+    "term": "roles",
+    "g2": 10.626203938671619,
+    "graduate_count": 59,
+    "elementary_count": 29
+  },
+  {
+    "term": "periods",
+    "g2": 10.571732100550346,
+    "graduate_count": 35,
+    "elementary_count": 13
+  },
+  {
+    "term": "generations",
+    "g2": 10.531903094549968,
+    "graduate_count": 78,
+    "elementary_count": 43
+  },
+  {
+    "term": "outcomes",
+    "g2": 10.527763615301815,
+    "graduate_count": 56,
+    "elementary_count": 27
+  },
+  {
+    "term": "events",
+    "g2": 10.522176181943998,
+    "graduate_count": 129,
+    "elementary_count": 83
+  },
+  {
+    "term": "focus",
+    "g2": 10.432151714575259,
+    "graduate_count": 38,
+    "elementary_count": 15
+  },
+  {
+    "term": "ions",
+    "g2": 10.341643458996923,
+    "graduate_count": 47,
+    "elementary_count": 21
+  },
+  {
+    "term": "methods",
+    "g2": 10.330878877290893,
+    "graduate_count": 44,
+    "elementary_count": 19
+  },
+  {
+    "term": "causes",
+    "g2": 10.314253556349158,
+    "graduate_count": 28,
+    "elementary_count": 9
+  },
+  {
+    "term": "radiation",
+    "g2": 10.283625603755155,
+    "graduate_count": 33,
+    "elementary_count": 12
+  },
+  {
+    "term": "shorter wavelengths",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "social behavior",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "social isolation",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "consolidation",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "detection",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "mates",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "neurotransmitter",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "revenue",
+    "g2": 10.154164983724577,
+    "graduate_count": 14,
+    "elementary_count": 2
+  },
+  {
+    "term": "depth",
+    "g2": 10.101558945665474,
+    "graduate_count": 26,
+    "elementary_count": 8
+  },
+  {
+    "term": "industries",
+    "g2": 10.101558945665474,
+    "graduate_count": 26,
+    "elementary_count": 8
+  },
+  {
+    "term": "intensity",
+    "g2": 10.101558945665474,
+    "graduate_count": 26,
+    "elementary_count": 8
+  },
+  {
+    "term": "relaxation",
+    "g2": 10.005087094973915,
+    "graduate_count": 31,
+    "elementary_count": 11
+  },
+  {
+    "term": "cycle",
+    "g2": 9.935258917496185,
+    "graduate_count": 62,
+    "elementary_count": 32
+  },
+  {
+    "term": "commitment",
+    "g2": 9.917844294890974,
+    "graduate_count": 24,
+    "elementary_count": 7
+  },
+  {
+    "term": "conservation",
+    "g2": 9.917844294890974,
+    "graduate_count": 24,
+    "elementary_count": 7
+  },
+  {
+    "term": "validation",
+    "g2": 9.917844294890974,
+    "graduate_count": 24,
+    "elementary_count": 7
+  },
+  {
+    "term": "abilities",
+    "g2": 9.815943186817048,
+    "graduate_count": 34,
+    "elementary_count": 13
+  },
+  {
+    "term": "metabolism",
+    "g2": 9.80077279369569,
+    "graduate_count": 16,
+    "elementary_count": 3
+  },
+  {
+    "term": "predispositions",
+    "g2": 9.80077279369569,
+    "graduate_count": 16,
+    "elementary_count": 3
+  },
+  {
+    "term": "ideologies",
+    "g2": 9.77341749046998,
+    "graduate_count": 22,
+    "elementary_count": 6
+  },
+  {
+    "term": "cognitive function",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "covalent bonds",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "economic stability",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "external factors",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "physics engineering",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "social groups",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "allocation",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "ambiguity",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "deviations",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "efficacy",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "emergence",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "membrane",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "nostalgia",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "openness",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "portion",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "refers",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "stressors",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "transparency",
+    "g2": 9.772354302476199,
+    "graduate_count": 11,
+    "elementary_count": 1
+  },
+  {
+    "term": "cardiovascular disease",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "cognitive processes",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "comprehensive understanding",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "cultural knowledge",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "demographic factors",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "emotional factors",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "employment opportunities",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "energy differences",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "environmental impact",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "excess energy",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "fertility rates",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "genetic mutations",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "genetic variations",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "governance structures",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "gravitational interaction",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "group norms",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "individual factors",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "islamic architecture",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "muscle contraction",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "neural connections",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "oxidative stress",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "physiological factors",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "physiological processes",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "political system",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "reproductive success",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "situational factors",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "social validation",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "widespread adoption",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "aversion",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "declaration",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "inflation",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "intimacy",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "marginalization",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "mediums",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "myriad",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "nuances",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "oxides",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "plasticity",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "proliferation",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "resonance",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "retribution",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "unemployment",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "vitality",
+    "g2": 9.71428377370177,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "depression",
+    "g2": 9.7093296372298,
+    "graduate_count": 37,
+    "elementary_count": 15
+  },
+  {
+    "term": "amygdala",
+    "g2": 9.684358347434914,
+    "graduate_count": 20,
+    "elementary_count": 5
+  },
+  {
+    "term": "architecture",
+    "g2": 9.684358347434914,
+    "graduate_count": 20,
+    "elementary_count": 5
+  },
+  {
+    "term": "collaboration",
+    "g2": 9.684358347434914,
+    "graduate_count": 20,
+    "elementary_count": 5
+  },
+  {
+    "term": "landscape",
+    "g2": 9.684358347434914,
+    "graduate_count": 20,
+    "elementary_count": 5
+  },
+  {
+    "term": "retina",
+    "g2": 9.677367576635657,
+    "graduate_count": 18,
+    "elementary_count": 4
+  },
+  {
+    "term": "standard",
+    "g2": 9.677367576635657,
+    "graduate_count": 18,
+    "elementary_count": 4
+  },
+  {
+    "term": "associations",
+    "g2": 9.662077300003045,
+    "graduate_count": 40,
+    "elementary_count": 17
+  },
+  {
+    "term": "contributes",
+    "g2": 9.662077300003045,
+    "graduate_count": 40,
+    "elementary_count": 17
+  },
+  {
+    "term": "skills",
+    "g2": 9.661136599110492,
+    "graduate_count": 97,
+    "elementary_count": 59
+  },
+  {
+    "term": "differences",
+    "g2": 9.63415184503188,
+    "graduate_count": 102,
+    "elementary_count": 63
+  },
+  {
+    "term": "perspectives",
+    "g2": 9.441158966103366,
+    "graduate_count": 85,
+    "elementary_count": 50
+  },
+  {
+    "term": "concerns",
+    "g2": 9.390826879445221,
+    "graduate_count": 35,
+    "elementary_count": 14
+  },
+  {
+    "term": "variation",
+    "g2": 9.390826879445221,
+    "graduate_count": 35,
+    "elementary_count": 14
+  },
+  {
+    "term": "traditions",
+    "g2": 9.364564082419555,
+    "graduate_count": 131,
+    "elementary_count": 87
+  },
+  {
+    "term": "society",
+    "g2": 9.244504044853905,
+    "graduate_count": 163,
+    "elementary_count": 114
+  },
+  {
+    "term": "technologies",
+    "g2": 9.076854405357393,
+    "graduate_count": 33,
+    "elementary_count": 13
+  },
+  {
+    "term": "multiple purposes",
+    "g2": 9.046132817125994,
+    "graduate_count": 23,
+    "elementary_count": 7
+  },
+  {
+    "term": "tensions",
+    "g2": 9.046132817125994,
+    "graduate_count": 23,
+    "elementary_count": 7
+  },
+  {
+    "term": "atmospheric pressure",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "chemical properties",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "specific wavelengths",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "calculation",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "construct",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "demands",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "depletion",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "gene",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "opposition",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "oxytocin",
+    "g2": 9.039468778565887,
+    "graduate_count": 13,
+    "elementary_count": 2
+  },
+  {
+    "term": "aspects",
+    "g2": 9.023832233185406,
+    "graduate_count": 59,
+    "elementary_count": 31
+  },
+  {
+    "term": "storage",
+    "g2": 8.945830814291734,
+    "graduate_count": 28,
+    "elementary_count": 10
+  },
+  {
+    "term": "cultural significance",
+    "g2": 8.87295324213927,
+    "graduate_count": 21,
+    "elementary_count": 6
+  },
+  {
+    "term": "genetic factors",
+    "g2": 8.87295324213927,
+    "graduate_count": 21,
+    "elementary_count": 6
+  },
+  {
+    "term": "receptors",
+    "g2": 8.87295324213927,
+    "graduate_count": 21,
+    "elementary_count": 6
+  },
+  {
+    "term": "practice",
+    "g2": 8.777570028252885,
+    "graduate_count": 46,
+    "elementary_count": 22
+  },
+  {
+    "term": "living organisms",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "cues",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "effectiveness",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "hippocampus",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "persistence",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "relevance",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "respiration",
+    "g2": 8.763207936037814,
+    "graduate_count": 15,
+    "elementary_count": 3
+  },
+  {
+    "term": "cultural contexts",
+    "g2": 8.748579727576734,
+    "graduate_count": 19,
+    "elementary_count": 5
+  },
+  {
+    "term": "achievement",
+    "g2": 8.748579727576734,
+    "graduate_count": 19,
+    "elementary_count": 5
+  },
+  {
+    "term": "fears",
+    "g2": 8.748579727576734,
+    "graduate_count": 19,
+    "elementary_count": 5
+  },
+  {
+    "term": "intelligence",
+    "g2": 8.748579727576734,
+    "graduate_count": 19,
+    "elementary_count": 5
+  },
+  {
+    "term": "certain types",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "coping mechanism",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "cornerstone",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "dignity",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "functionality",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "globalization",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "hormone",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "proportion",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "reduction",
+    "g2": 8.697210876280057,
+    "graduate_count": 17,
+    "elementary_count": 4
+  },
+  {
+    "term": "confidence",
+    "g2": 8.677651409895356,
+    "graduate_count": 26,
+    "elementary_count": 9
+  },
+  {
+    "term": "occurs",
+    "g2": 8.677651409895356,
+    "graduate_count": 26,
+    "elementary_count": 9
+  },
+  {
+    "term": "components",
+    "g2": 8.677128522407221,
+    "graduate_count": 34,
+    "elementary_count": 14
+  },
+  {
+    "term": "design",
+    "g2": 8.659490339645117,
+    "graduate_count": 40,
+    "elementary_count": 18
+  },
+  {
+    "term": "brain structure",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "cone cells",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "economic interests",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "health benefits",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "personal identity",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "political factors",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "primary reasons",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "conductivity",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "convenience",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "diffusion",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "endorsements",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "photoreceptors",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "representations",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "stimulus",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "trend",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "vulnerability",
+    "g2": 8.564157601292633,
+    "graduate_count": 10,
+    "elementary_count": 1
+  },
+  {
+    "term": "arises",
+    "g2": 8.466339645577097,
+    "graduate_count": 29,
+    "elementary_count": 11
+  },
+  {
+    "term": "location",
+    "g2": 8.466339645577097,
+    "graduate_count": 29,
+    "elementary_count": 11
+  },
+  {
+    "term": "points",
+    "g2": 8.42914021981463,
+    "graduate_count": 44,
+    "elementary_count": 21
+  },
+  {
+    "term": "social interaction",
+    "g2": 8.425661676168378,
+    "graduate_count": 24,
+    "elementary_count": 8
+  },
+  {
+    "term": "ideals",
+    "g2": 8.425661676168378,
+    "graduate_count": 24,
+    "elementary_count": 8
+  },
+  {
+    "term": "quantity",
+    "g2": 8.425661676168378,
+    "graduate_count": 24,
+    "elementary_count": 8
+  },
+  {
+    "term": "default mode network",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "fast food chains",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "aging populations",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "allowing researchers",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "alternative perspectives",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "cellular respiration",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "certain diets",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "cingulate cortex",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "concise breakdown",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "consumer behavior",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "cuddle hormone",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "deeper appreciation",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "direct consequence",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "dopamine serotonin",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "economic contexts",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "elected officials",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "environmental degradation",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "error detection",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "ethical standards",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "fatty acids",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "human culture",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "mathematical framework",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "mode network",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "mortality rates",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "multifaceted process",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "muscle cells",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "necessary conditions",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "parallel postulate",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "perspective humans",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "physiological responses",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "pivotal role",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "power imbalances",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "practical applications",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "primary function",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "psychological perspective",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "psychological response",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "pull factors",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "push factors",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "real numbers",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "repeated exposure",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "several mechanisms",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "significant increase",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "social changes",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "social comparison",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "social functions",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "social hierarchy",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "specific context",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "stress levels",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "traumatic experiences",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "unequal distribution",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "unique characteristics",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "valence electrons",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "zero equals",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "acetylcholine",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "advent",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "adversity",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "aiding",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "anticipation",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "attire",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "axioms",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "cognition",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "contractions",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "contradiction",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "contribution",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "delay",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "dependency",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "desirability",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "diagnosis",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "dreaming",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "filaments",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "glycolysis",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "grievances",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "incentive",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "inhibition",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "interdependence",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "islam",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "labour",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "microbiome",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "mindfulness",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "mitochondria",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "modeling",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "notion",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "obligation",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "parasites",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "populace",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "postulate",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "solidarity",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "superstition",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "transpiration",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "vulnerabilities",
+    "g2": 8.325275555413228,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "varies",
+    "g2": 8.312498625644231,
+    "graduate_count": 35,
+    "elementary_count": 15
+  },
+  {
+    "term": "reactions",
+    "g2": 8.276981700543715,
+    "graduate_count": 48,
+    "elementary_count": 24
+  },
+  {
+    "term": "types",
+    "g2": 8.239363898982862,
+    "graduate_count": 90,
+    "elementary_count": 56
+  },
+  {
+    "term": "expansion",
+    "g2": 8.195148370040227,
+    "graduate_count": 22,
+    "elementary_count": 7
+  },
+  {
+    "term": "engineering",
+    "g2": 8.037813726892601,
+    "graduate_count": 30,
+    "elementary_count": 12
+  },
+  {
+    "term": "costs",
+    "g2": 7.994093762217222,
+    "graduate_count": 20,
+    "elementary_count": 6
+  },
+  {
+    "term": "failure",
+    "g2": 7.994093762217222,
+    "graduate_count": 20,
+    "elementary_count": 6
+  },
+  {
+    "term": "requirements",
+    "g2": 7.994093762217222,
+    "graduate_count": 20,
+    "elementary_count": 6
+  },
+  {
+    "term": "enzymes",
+    "g2": 7.981016930485387,
+    "graduate_count": 33,
+    "elementary_count": 14
+  },
+  {
+    "term": "boundaries",
+    "g2": 7.978408973731167,
+    "graduate_count": 36,
+    "elementary_count": 16
+  },
+  {
+    "term": "foundation",
+    "g2": 7.978408973731167,
+    "graduate_count": 36,
+    "elementary_count": 16
+  },
+  {
+    "term": "chronic diseases",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "environmental conditions",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "mutual respect",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "national security",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "commentary",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "dissent",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "fluctuations",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "routines",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "severity",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "transport",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "validity",
+    "g2": 7.94575843377528,
+    "graduate_count": 12,
+    "elementary_count": 2
+  },
+  {
+    "term": "traits",
+    "g2": 7.94113986705695,
+    "graduate_count": 57,
+    "elementary_count": 31
+  },
+  {
+    "term": "predictability",
+    "g2": 7.889040146660236,
+    "graduate_count": 25,
+    "elementary_count": 9
+  },
+  {
+    "term": "advantage",
+    "g2": 7.83517667749547,
+    "graduate_count": 18,
+    "elementary_count": 5
+  },
+  {
+    "term": "advantages",
+    "g2": 7.83517667749547,
+    "graduate_count": 18,
+    "elementary_count": 5
+  },
+  {
+    "term": "considerations",
+    "g2": 7.83517667749547,
+    "graduate_count": 18,
+    "elementary_count": 5
+  },
+  {
+    "term": "deeper understanding",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "genetic predispositions",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "other words",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "social support",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "unique combination",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "abundance",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "advances",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "barriers",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "hierarchy",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "membranes",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "option",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "origin",
+    "g2": 7.748327354832783,
+    "graduate_count": 14,
+    "elementary_count": 3
+  },
+  {
+    "term": "different wavelengths",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "diverse perspectives",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "media platforms",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "visible spectrum",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "disparities",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "europe",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "worldview",
+    "g2": 7.739915835526305,
+    "graduate_count": 16,
+    "elementary_count": 4
+  },
+  {
+    "term": "goals",
+    "g2": 7.734005117368881,
+    "graduate_count": 40,
+    "elementary_count": 19
+  },
+  {
+    "term": "consistency",
+    "g2": 7.7255219192195685,
+    "graduate_count": 28,
+    "elementary_count": 11
+  },
+  {
+    "term": "issue",
+    "g2": 7.671079454780587,
+    "graduate_count": 37,
+    "elementary_count": 17
+  },
+  {
+    "term": "rotation",
+    "g2": 7.6522787135305315,
+    "graduate_count": 31,
+    "elementary_count": 13
+  },
+  {
+    "term": "example",
+    "g2": 7.635507832563725,
+    "graduate_count": 150,
+    "elementary_count": 107
+  },
+  {
+    "term": "comparison",
+    "g2": 7.618896896291208,
+    "graduate_count": 23,
+    "elementary_count": 8
+  },
+  {
+    "term": "motivation",
+    "g2": 7.618896896291208,
+    "graduate_count": 23,
+    "elementary_count": 8
+  },
+  {
+    "term": "resolution",
+    "g2": 7.618896896291208,
+    "graduate_count": 23,
+    "elementary_count": 8
+  },
+  {
+    "term": "content",
+    "g2": 7.595356661631463,
+    "graduate_count": 55,
+    "elementary_count": 30
+  },
+  {
+    "term": "challenges",
+    "g2": 7.509944091083597,
+    "graduate_count": 68,
+    "elementary_count": 40
+  },
+  {
+    "term": "period",
+    "g2": 7.483408988749893,
+    "graduate_count": 48,
+    "elementary_count": 25
+  },
+  {
+    "term": "model",
+    "g2": 7.419691725499343,
+    "graduate_count": 26,
+    "elementary_count": 10
+  },
+  {
+    "term": "opportunities",
+    "g2": 7.408233206634762,
+    "graduate_count": 93,
+    "elementary_count": 60
+  },
+  {
+    "term": "temperature",
+    "g2": 7.390759436836692,
+    "graduate_count": 88,
+    "elementary_count": 56
+  },
+  {
+    "term": "improved living standards",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "making informed decisions",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "cultural diversity",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "economic benefits",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "historical periods",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "key role",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "multiple factors",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "organic compounds",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "physical properties",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "proper functioning",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "social contexts",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "visual system",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "assistance",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "barrier",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "bases",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "certainty",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "compassion",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "craftsmanship",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "infection",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "intersection",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "mindset",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "occupation",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "officials",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "passage",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "profession",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "rayleigh",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "reassurance",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "reciprocity",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "spirituality",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "toxicity",
+    "g2": 7.374645318683827,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "molecules",
+    "g2": 7.369883325735309,
+    "graduate_count": 110,
+    "elementary_count": 74
+  },
+  {
+    "term": "individual rights",
+    "g2": 7.366546997022132,
+    "graduate_count": 21,
+    "elementary_count": 7
+  },
+  {
+    "term": "serotonin",
+    "g2": 7.366546997022132,
+    "graduate_count": 21,
+    "elementary_count": 7
+  },
+  {
+    "term": "tolerance",
+    "g2": 7.366546997022132,
+    "graduate_count": 21,
+    "elementary_count": 7
+  },
+  {
+    "term": "addition",
+    "g2": 7.328017501330828,
+    "graduate_count": 35,
+    "elementary_count": 16
+  },
+  {
+    "term": "loneliness",
+    "g2": 7.1387553375274955,
+    "graduate_count": 19,
+    "elementary_count": 6
+  },
+  {
+    "term": "species",
+    "g2": 7.135189675519545,
+    "graduate_count": 46,
+    "elementary_count": 24
+  },
+  {
+    "term": "informed decisions",
+    "g2": 7.122040683350441,
+    "graduate_count": 24,
+    "elementary_count": 9
+  },
+  {
+    "term": "circumstances",
+    "g2": 6.986019357680243,
+    "graduate_count": 33,
+    "elementary_count": 15
+  },
+  {
+    "term": "consumers",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "fabric",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "gap",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "photons",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "prosperity",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "responsibilities",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "serves",
+    "g2": 6.946378983917869,
+    "graduate_count": 17,
+    "elementary_count": 5
+  },
+  {
+    "term": "anterior cingulate cortex",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "complex social situations",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "fundamental attribution error",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "system releasing dopamine",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "various cell types",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "aesthetic appeal",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "ancient rome",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "anxiety disorders",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "attribution error",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "authoritarian regimes",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "bacterial growth",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "balanced approach",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "broad audience",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "cognitive decline",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "collectivist cultures",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "critical functions",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "crucial component",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "cultural roots",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "democratic governance",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "diverse groups",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "dominant narratives",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "dynamic nature",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "economic impact",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "elected representatives",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "electrical conductivity",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "electrostatic repulsion",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "emotional investment",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "emotional resonance",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "energy source",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "equitable society",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "established theorems",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "european powers",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "experiences emotions",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "family friends",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "fourier series",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "global events",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "global popularity",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "gold standard",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "group harmony",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "growth rates",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "historical continuity",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "historical experiences",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "historical precedents",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "identical twins",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "immune cells",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "inanimate objects",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "individuals process",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "international agreements",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "life cycle",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "life satisfaction",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "major component",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "mathematical models",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "minority groups",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "moral obligation",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "negative aspects",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "new trends",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "numerous applications",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "nutrient absorption",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "olfactory system",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "oxygen supply",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "ozone layer",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "perceived threat",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "photoreceptor cells",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "physiological response",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "power structures",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "primary motivations",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "primary purpose",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "psychological theories",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "religious institutions",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "resource scarcity",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "several types",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "signaling pathways",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "single gene",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "social hierarchies",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "sociocultural factors",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "socioeconomic factors",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "sociological factors",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "spiritual growth",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "synaptic plasticity",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "tangible links",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "therapeutic effects",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "underlying mechanisms",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "values attitudes",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "visual cues",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "abandonment",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "actors",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "affiliation",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "audio",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "biological",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "caregivers",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "catalysts",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "catharsis",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "circuitry",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "citizenship",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "civilization",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "collecting",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "compensation",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "correction",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "creators",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "dehumanization",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "despair",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "dictators",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "discrepancies",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "disruptions",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "doctrines",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "euphoria",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "excitation",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "extension",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "extraversion",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "feature",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "gains",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "gradient",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "heating",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "hue",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "hypotheses",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "impossibility",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "impurities",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "incandescence",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "incongruity",
+    "g2": 6.936685570882688,
+    "graduate_count": 5,
+    "elementary_count": 0
+  }
+]

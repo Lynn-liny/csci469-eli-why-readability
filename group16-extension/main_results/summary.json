@@ -1,0 +1,142 @@
+{
+  "corpus": "eliwhy",
+  "input_name": "eli_why_1200q.jsonl",
+  "input_sha256": "eae0ef62528d4b50a337326024a5afa1462f2ecce076a5edb6bec222826a651f",
+  "seed": 469,
+  "level_order": [
+    "Elementary",
+    "High School",
+    "Graduate"
+  ],
+  "splits": {
+    "dev": {
+      "rows": 2880,
+      "questions": 240
+    },
+    "test": {
+      "rows": 4320,
+      "questions": 360
+    },
+    "train": {
+      "rows": 7200,
+      "questions": 600
+    }
+  },
+  "evaluated": [
+    "dev",
+    "test"
+  ],
+  "target_counts": [
+    {
+      "target": "intended",
+      "split": "train",
+      "n": 7200,
+      "questions": 600,
+      "support": [
+        2400,
+        2400,
+        2400
+      ],
+      "generators": "GPT-4;Llama-3.2;Qwen-2.5;R1-Distilled-Llama"
+    },
+    {
+      "target": "intended",
+      "split": "dev",
+      "n": 2880,
+      "questions": 240,
+      "support": [
+        960,
+        960,
+        960
+      ],
+      "generators": "GPT-4;Llama-3.2;Qwen-2.5;R1-Distilled-Llama"
+    },
+    {
+      "target": "intended",
+      "split": "test",
+      "n": 4320,
+      "questions": 360,
+      "support": [
+        1440,
+        1440,
+        1440
+      ],
+      "generators": "GPT-4;Llama-3.2;Qwen-2.5;R1-Distilled-Llama"
+    },
+    {
+      "target": "perceived",
+      "split": "train",
+      "n": 600,
+      "questions": 200,
+      "support": [
+        158,
+        353,
+        89
+      ],
+      "generators": "GPT-4"
+    },
+    {
+      "target": "perceived",
+      "split": "dev",
+      "n": 240,
+      "questions": 80,
+      "support": [
+        63,
+        128,
+        49
+      ],
+      "generators": "GPT-4"
+    },
+    {
+      "target": "perceived",
+      "split": "test",
+      "n": 360,
+      "questions": 120,
+      "support": [
+        103,
+        213,
+        44
+      ],
+      "generators": "GPT-4"
+    }
+  ],
+  "term_summary": {
+    "graduate_documents": 2400,
+    "elementary_documents": 2400,
+    "candidate_inventory": 2527,
+    "retained": 1000
+  },
+  "human_ranking": {
+    "dev": {
+      "perceived_generators": [
+        "GPT-4"
+      ],
+      "cross_generator_human_ranking_estimable": false
+    },
+    "test": {
+      "perceived_generators": [
+        "GPT-4"
+      ],
+      "cross_generator_human_ranking_estimable": false
+    }
+  },
+  "bootstrap_replicates": 500,
+  "exact_text_duplicates_across_splits": 0,
+  "packages": {
+    "textstat": "0.7.13",
+    "nltk": "3.9.2",
+    "wordfreq": "3.1.1",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "smog_lt_30_sentence_rows": 14394,
+  "error_flags_status": "automatic triage indicators, not human-reviewed categories",
+  "error_flag_cutoffs_train_only": {
+    "short": 17.25,
+    "long": 22.5,
+    "high_terms": 0.16666666666666666,
+    "easy": 0.12658227848101267
+  }
+}

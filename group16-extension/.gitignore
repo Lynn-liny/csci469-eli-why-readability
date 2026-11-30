@@ -1,0 +1,10 @@
+/data/
+/local_runs/
+/.venv/
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/paper.pdf
+/talk/.build/
+/talk/node_modules/
+/talk/output/
