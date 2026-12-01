@@ -7,7 +7,8 @@ This is the standalone extension of the team's existing [CSCI-469 repository](ht
 - `paper/paper.tex` and `paper/table_*.tex` are the editable report. The [compiled PDF](deliverables/Group16_ELI-Why_Paper.pdf) and the [editable talk](deliverables/Group16_ELI-Why_Talk.pptx) are also included.
 - `main_results/` holds the 14,400-text ELI-Why extension. Its per-row predictions are stored as `predictions.csv.gz` (`pandas.read_csv` reads this directly). `control_results/` holds the separately calibrated OneStopEnglish control. `results/team_reproduction/` holds the unchanged team evaluator's one-time output on the released GPT-4 subset. These are separate experiments with distinct implementations.
 - `judge_results/` holds inference metadata and individual predictions from a fixed-prompt SmolLM2 comparator. It is not a mathematical upper bound.
-- `results/annotation/sheet_B_AI_reference.csv` contains 100 AI-only ratings and brief rationales aligned with the original template's rows by item ID. It is not the second-human annotation requested by the research design. Keep it separate from `annotation/sheet_B.csv` and do not give it or the gold key to the independent human annotator before they finish.
+- `judge_llama/`, `robustness_results/` and `robustness_analyses.py` hold four robustness analyses: a Llama-3.1-8B fixed-prompt judge, generator profiles with a sentence-length check against OneStopEnglish, Spearman ρ after partialling out word count, and a proportion-matched calibration check of the elementary-bias result. `robustness_analyses.py` refits this package's predictors and stops unless the refit reproduces every archived held-out metric. It then writes `robustness_results/`, `paper/robustness_generated.tex` and `paper/figure_profiles.pdf`. These analyses were applied after the one-time test run and change no frozen measure or decision rule. See `JUDGE.md` for the judge.
+- `results/annotation/sheet_B_AI_reference.csv` contains 100 AI-only ratings and brief rationales aligned with the original template's rows by item ID. It is not the second-human annotation requested by the research design. The human Sheet B labels are in `results/annotation/sheet_B_human.csv`, and `annotation_sheet_b.py` computes their agreement (`agreement_sheet_b.json`). Keep it separate from `annotation/sheet_B.csv` and do not give it or the gold key to the independent human annotator before they finish.
 - `DATA.md` and `manifests/` record sources, checksums, and splits. The public source data and model are downloaded on demand rather than embedded.
 
 ## Reproduce
@@ -22,11 +23,13 @@ python -m nltk.downloader averaged_perceptron_tagger_eng
 python prepare_data.py --download --data-dir data
 python experiment.py --input data/eli_why_1200q.jsonl --output local_runs/main --evaluate dev test
 python control.py --input data/onestopenglish_189q.jsonl --output local_runs/control
+python robustness_analyses.py
+python -m unittest -v test_experiment test_robustness_analyses
 ```
 
 Use `--evaluate dev` only during further feature development. The released test is fixed and has already been used for this package. Further method iteration on it would require a fresh holdout for confirmatory claims. Every version of an ELI-Why question and every edition of a control article stays in its source group. Single-feature cutoffs are train fitted. Multivariate calibration choices are made on dev, not test.
 
-The report tables are regenerated from the archived result folders with `python paper/build_tables.py`. Then run `pdflatex -interaction=nonstopmode -halt-on-error paper.tex` twice from `paper/` to resolve citations. Preserve the interpretation files when regenerating the same archived tables. Raw texts are not embedded in the public results bundle. Reproducing `dev_errors.csv` locally restores the full text from the source input.
+The report tables are regenerated from the archived result folders with `python paper/build_tables.py`; when `robustness_results/` exists, Table 1 also gets the Llama judge rows and the length-controlled ρ column. Then run `pdflatex -interaction=nonstopmode -halt-on-error paper.tex` twice from `paper/` to resolve citations. Preserve the interpretation files when regenerating the same archived tables. Raw texts are not embedded in the public results bundle. Reproducing `dev_errors.csv` locally restores the full text from the source input.
 
 ### Fixed-prompt LLM comparator
 
@@ -37,6 +40,10 @@ python judge.py --model data/smollm2-360m-instruct-q8_0.gguf \
   --perceived data/eli_why_perceived_raw.jsonl --splits legacy_human_question_splits.json \
   --out local_runs/judge --threads 8
 ```
+
+### Talk
+
+`talk/build_talk.mjs` builds the seven-slide deck. `talk/add_robustness_slides.py` then adds the Llama judge rows, a slide on generator profiles and calibration, and the qualified closing takeaway from `robustness_results/` (see `talk/README.md`). The deck in `deliverables/` includes these changes.
 
 ### Original team comparison and annotation check
 

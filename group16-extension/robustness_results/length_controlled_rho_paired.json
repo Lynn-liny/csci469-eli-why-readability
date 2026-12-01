@@ -1,0 +1,14 @@
+{
+  "judge_llama_minus_flesch_kincaid": [
+    -0.08080611197738978,
+    0.13395503368007092
+  ],
+  "judge_llama_minus_m4_add_terminology": [
+    -0.0779685327493882,
+    0.13648102621584662
+  ],
+  "judge_llama_minus_m4_formulas": [
+    -0.08023106883382176,
+    0.13468420663495306
+  ]
+}

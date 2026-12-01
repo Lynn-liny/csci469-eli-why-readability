@@ -1,0 +1,23 @@
+{
+ "role": "fixed-prompt LLM judge (second comparator); the proposal's upper-bound judge",
+ "model": {
+  "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+  "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+  "file": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+  "family": "Llama-3.1-8B-Instruct",
+  "quantization": "Q4_K_M (4-bit)"
+ },
+ "runtime": "llama-cpp-python 0.3.16, CPU (4 threads)",
+ "prompt_system": "You are an experienced educator who judges which readers an explanation is written for.",
+ "prompt_user_template": "You will read a \"Why\" question and an explanation of it. Decide which educational background the explanation is most appropriate for. Judge the explanation itself (its vocabulary, the background knowledge it assumes, and its level of detail), not the topic of the question.\n\nThe three educational backgrounds (U.S. education system):\nA. Elementary School: content up to U.S. Grade 4. A reader with this education level may have limited theoretical knowledge of individual disciplines.\nB. High School: extends through U.S. Grade 12 to approximately the sophomore year of undergraduate studies. A reader at this level has a foundational grasp of academic subjects but may still struggle with discipline-specific terminology.\nC. Graduate School: follows a bachelor's degree, offering advanced, specialized education. A reader with this education has few knowledge gaps and expertise in specific areas without needing foundational instruction.\n\nQuestion: {question}\n\nExplanation: {explanation}\n\nWhich educational background is this explanation most appropriate for? Answer with one letter: A, B or C.",
+ "decoding": "no sampling; next-token probabilities of the letters A/B/C after the assistant header, renormalized over the three letters",
+ "inputs_shown": "question and explanation (no intended level, perceived label, generator or split)",
+ "coverage": {
+  "train": 300,
+  "dev": 240,
+  "test": 360
+ },
+ "train_subset": "100 of the 200 training questions (50 STEM, 50 non-STEM, fixed random order, seed 469), used only to fit cutoffs",
+ "row_id": "sha256(question + NUL + explanation), as in judge.py",
+ "prompt_frozen": "prompt committed before any judge output was seen; never changed"
+}
