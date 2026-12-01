@@ -303,6 +303,9 @@ def ranking_table(res, split, nums):
         nq = None
         for n, v in sub.items():
             nums[f"subtau-{n}"] = f"{v['tau_with_llm']:+.2f}"
+            nums[f"subtaucal-{n}"] = f"{v.get('tau_with_llm_cal', float('nan')):+.2f}"
+            for g in GENERATORS:
+                nums[f"sub-{n}-{g}"] = pct(v["success"][g], 0)
         llm_n = res["ranking"]["human"].get("llm_judge", {}).get("n")
         if llm_n:
             nums["llm-g-n"] = str(llm_n)

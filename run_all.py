@@ -304,13 +304,14 @@ def subset_ranking(corpus, table, names, split):
         vec[name] = [float((pred[gens == g] == gold[gens == g]).mean()) for g in GENERATORS]
     lines = [f"### Rankings on the LLM-judged subset of G {split} ({len(g_rows)} texts, "
              f"{len({r['group'] for r in g_rows})} questions; human calibration)", "",
-             "| Measure | " + " | ".join(GENERATORS) + " | τ with llm_judge |",
-             "| --- |" + " ---: |" * len(GENERATORS) + " ---: |"]
+             "| Measure | " + " | ".join(GENERATORS) + " | τ with llm_judge | τ with llm_judge_cal |",
+             "| --- |" + " ---: |" * len(GENERATORS) + " ---: | ---: |"]
     out = {}
     for name, v in vec.items():
         t = ev.kendall(v, vec["llm_judge"]) if "llm_judge" in vec else float("nan")
-        out[name] = {"success": dict(zip(GENERATORS, v)), "tau_with_llm": t}
-        lines.append(f"| {name} | " + " | ".join(f"{x:.1%}" for x in v) + f" | {t:+.2f} |")
+        tc = ev.kendall(v, vec["llm_judge_cal"]) if "llm_judge_cal" in vec else float("nan")
+        out[name] = {"success": dict(zip(GENERATORS, v)), "tau_with_llm": t, "tau_with_llm_cal": tc}
+        lines.append(f"| {name} | " + " | ".join(f"{x:.1%}" for x in v) + f" | {t:+.2f} | {tc:+.2f} |")
     return out, "\n".join(lines)
 
 
