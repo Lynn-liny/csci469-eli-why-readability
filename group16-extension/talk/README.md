@@ -21,3 +21,14 @@ The builder uses the bundled Artifact Tool and presentation validators. By
 default, it writes `output/Group16_ELI-Why_Talk.pptx` within the talk directory.
 It preserves existing output files. To rebuild without overwriting, set
 `ELIWHY_TALK_OUTPUT` to a new path within the talk directory.
+
+## Added slides
+
+`build_talk.mjs` needs a presentation toolkit that is not part of this package. After building, add the results of `robustness_analyses.py` to the built deck with python-pptx (`pip install python-pptx matplotlib`). From the package root:
+
+```bash
+python talk/add_robustness_slides.py --input talk/output/Group16_ELI-Why_Talk.pptx \
+  --output deliverables/Group16_ELI-Why_Talk.pptx
+```
+
+It adds two Llama-3.1-8B judge rows to the results table (slide 4), inserts slide 6 on generator profiles, sentence length and proportion-matched calibration, and qualifies the elementary takeaway and the judge note on the closing slide. Every number comes from `robustness_results/`. The script copies the styles of the existing slides and refuses a deck that already has the new slide.
