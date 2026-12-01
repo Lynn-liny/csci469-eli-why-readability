@@ -18,6 +18,13 @@ Features (higher = harder unless noted):
   noun_share, adj_share, verb_share   share of tokens with that POS
   mean_np_length          mean length of noun chunks found by a regular-
                           expression chunker over POS tags
+  parse_depth             mean over sentences of the deepest token's
+                          distance to the root of the spaCy dependency parse
+  clauses_per_sentence    subordinate and complement clauses per sentence
+                          (spaCy labels advcl, relcl, ccomp, xcomp, acl,
+                          csubj, csubjpass)
+The two parse features need spaCy 3.8 and en_core_web_sm 3.8.0. Each M1
+sentence is parsed on its own, so all features share the same sentences.
 """
 
 import json
@@ -25,7 +32,6 @@ import re
 from functools import lru_cache
 from statistics import mean
 
-from common import LEVELS, evaluate_measure, load_split
 from m1_flesch_kincaid import SENTENCE_END, WORDS
 
 MATTR_WINDOW = 50
@@ -54,7 +60,7 @@ def sentences(text):
     return [words for words in result if words]
 
 
-@lru_cache(maxsize=4096)
+@lru_cache(maxsize=None)
 def tagged(text):
     """POS tags per sentence (Penn tags), cached because several features use them."""
     from nltk import pos_tag
@@ -141,6 +147,55 @@ def mean_np_length(text):
     return mean(len(c) for c in chunks) if chunks else 0.0
 
 
+CLAUSAL = frozenset({"advcl", "relcl", "ccomp", "xcomp", "acl", "csubj", "csubjpass"})
+
+
+@lru_cache(maxsize=1)
+def _nlp():
+    import spacy
+
+    return spacy.load("en_core_web_sm", disable=["ner", "lemmatizer"])
+
+
+def sentence_strings(text):
+    return [chunk.strip() for chunk in SENTENCE_END.split(text) if WORDS.search(chunk)]
+
+
+def _parse_stats(doc):
+    depth = 0
+    for token in doc:
+        d, node = 0, token
+        while node.head.i != node.i:
+            node, d = node.head, d + 1
+        depth = max(depth, d)
+    return depth, sum(token.dep_ in CLAUSAL for token in doc)
+
+
+def parse_features(texts, batch_size=256):
+    """{text: (parse_depth, clauses_per_sentence)} for many texts in one spaCy pass."""
+    texts = list(dict.fromkeys(texts))
+    owners, chunks = [], []
+    for i, text in enumerate(texts):
+        for sentence in sentence_strings(text):
+            owners.append(i)
+            chunks.append(sentence)
+    depth = [[] for _ in texts]
+    clauses = [[] for _ in texts]
+    for owner, doc in zip(owners, _nlp().pipe(chunks, batch_size=batch_size)):
+        d, c = _parse_stats(doc)
+        depth[owner].append(d)
+        clauses[owner].append(c)
+    return {text: (mean(depth[i]), mean(clauses[i])) for i, text in enumerate(texts)}
+
+
+def parse_depth(text):
+    return parse_features([text])[text][0]
+
+
+def clauses_per_sentence(text):
+    return parse_features([text])[text][1]
+
+
 # name -> (function of text, higher_means_easier)
 FEATURES = {
     "mean_word_length": (mean_word_length, False),
@@ -153,18 +208,16 @@ FEATURES = {
     "adj_share": (adj_share, False),
     "verb_share": (verb_share, True),
     "mean_np_length": (mean_np_length, False),
+    "parse_depth": (parse_depth, False),
+    "clauses_per_sentence": (clauses_per_sentence, False),
 }
+PARSE_FEATURES = ("parse_depth", "clauses_per_sentence")
 
 
 def main():
-    _, train, dev, _, digest = load_split()
-    results = {"level_order": LEVELS, "source_sha256": digest}
-    for name, (feature, easier) in FEATURES.items():
-        results[name] = evaluate_measure(
-            train, dev, lambda row, f=feature: f(row["Explanation"]),
-            higher_means_easier=easier,
-        )
-    print(json.dumps(results, indent=2))
+    import run_all
+
+    run_all.quick_report([name for name in FEATURES])
 
 
 if __name__ == "__main__":

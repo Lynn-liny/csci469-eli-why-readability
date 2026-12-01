@@ -1,7 +1,8 @@
 """Check our M1 formula implementations against textstat 0.7.13.
 
 Run: python validate_textstat.py
-Uses 100 training explanations sampled with seed 469. textstat is used only
+Uses 100 P-train explanations sampled with seed 469 (normalized text, as
+scored by every measure). textstat is used only
 for this check, never for the scores we report. Differences are expected
 because textstat counts syllables with a dictionary and splits sentences
 differently; the check is that scores agree closely in rank (Spearman rho)
@@ -14,19 +15,21 @@ from statistics import mean
 
 from textstat import textstat
 
-from common import SEED, load_split, spearman
+import corpora
+from evaluation import spearman
 from m1_ari import automated_readability_index
 from m1_dale_chall import dale_chall
 from m1_flesch_kincaid import grade_level
 from m1_flesch_reading_ease import reading_ease
 from m1_smog_coleman_liau import coleman_liau, smog
-from measures import _easy_words
+from measures import easy_words as _easy_words
 
 
 def main():
     textstat.set_lang("en_US")
-    _, train, _, _, digest = load_split()
-    sample = [row["Explanation"] for row in random.Random(SEED).sample(train, 100)]
+    rows, _, digest = corpora.load_p()
+    train = [r for r in rows if r["split"] == "train"]
+    sample = [row["text"] for row in random.Random(corpora.SEED).sample(train, 100)]
     easy_words = _easy_words()
     pairs = {
         "flesch_kincaid": (grade_level, textstat.flesch_kincaid_grade),
@@ -36,7 +39,7 @@ def main():
         "smog": (smog, textstat.smog_index),
         "coleman_liau": (coleman_liau, textstat.coleman_liau_index),
     }
-    results = {"n": len(sample), "seed": SEED, "source_sha256": digest}
+    results = {"n": len(sample), "seed": corpora.SEED, "source_sha256": digest}
     for name, (ours, theirs) in pairs.items():
         a = [ours(text) for text in sample]
         b = [theirs(text) for text in sample]

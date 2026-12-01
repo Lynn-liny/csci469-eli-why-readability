@@ -11,20 +11,20 @@ import csv
 import random
 from pathlib import Path
 
-from common import LABEL_FIELDS, LEVELS, SEED, load_split, question_index, row_id
+import corpora
+from corpora import LEVELS, SEED
 
 OUT = Path("annotation")
 SIZES = {"Elementary": 34, "High School": 33, "Graduate": 33}
 
 
 def main():
-    splits, train, dev, _, _ = load_split()
-    index = question_index(splits)
+    rows, _, _ = corpora.load_p()
     rng = random.Random(SEED)
-    pool = sorted(train + dev, key=lambda r: row_id(r, index))
+    pool = sorted((r for r in rows if r["split"] in ("train", "dev")), key=lambda r: r["id"])
     sample = []
-    for level in LEVELS:
-        candidates = [r for r in pool if r[LABEL_FIELDS["intended"]] == level]
+    for k, level in enumerate(LEVELS):
+        candidates = [r for r in pool if r["intended"] == k]
         sample += rng.sample(candidates, SIZES[level])
     rng.shuffle(sample)
     OUT.mkdir(exist_ok=True)
@@ -33,13 +33,13 @@ def main():
             writer = csv.writer(handle)
             writer.writerow(["item", "question", "explanation", "level", "notes"])
             for i, row in enumerate(sample, start=1):
-                writer.writerow([i, row["Question"], row["Explanation"], "", ""])
+                writer.writerow([i, row["question"], row["raw"], "", ""])
     with (OUT / "key.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow(["item", "id", "intended", "perceived"])
         for i, row in enumerate(sample, start=1):
-            writer.writerow([i, row_id(row, index), row[LABEL_FIELDS["intended"]],
-                             row[LABEL_FIELDS["perceived"]]])
+            writer.writerow([i, row["id"].removeprefix("P-"), LEVELS[row["intended"]],
+                             LEVELS[row["perceived"]]])
     print(f"Wrote {len(sample)} items to {OUT}/")
 
 

@@ -3,7 +3,11 @@
 Run: python m3_terminology.py   (needs the M2 requirements)
 
 Term inventory. Candidates are noun and adjective unigrams plus noun-chunk
-n-grams (2-3 words, determiners removed) from the M2 chunker. Termhood is a
+n-grams (2-3 words, determiners removed) from the M2 chunker. A candidate
+must contain at least one word of three or more letters that is not on the
+Dale-Chall list of words familiar to 4th graders, so everyday words that
+happen to be commoner in Graduate texts ("such", "due", "high", "use") are
+not terms. (Filter added after inspecting the first G-train inventory.) Termhood is a
 log-likelihood ratio (Dunning's G2) on document frequency, contrasting the
 explanations written for Graduate readers (foreground) with those written for
 Elementary readers (background). Because every question has one explanation
@@ -12,10 +16,20 @@ is vocabulary that the generators reserve for expert readers. A candidate is
 a term when G2 >= 10.83 (p < 0.001), it is more frequent in the foreground,
 and it occurs in at least MIN_DOCS foreground texts.
 
+Which texts build the inventory: the train split of the corpus being scored
+(P-train for the perceived set, G-train for the generator sample, OSE-train
+for OneStopEnglish; Advanced vs Elementary there). The human-calibrated
+generator ranking applies the P-train inventory to G texts, so that its
+cutoffs (fit on P-train) and the G scores are on the same scale. A dev
+comparison of the two ELI-Why inventories is in the paper: the large
+G-train inventory (849 terms, much general academic vocabulary) tracks the
+intended level as well as the small P-train one (41 terms) but tracks the
+perceived level clearly worse.
+
 Leakage control. The inventory is built from train only. Train scores, which
-are used to fit cutoffs, are cross-fitted: each train explanation is scored
-with an inventory built from the other folds of train questions, so a text
-never helps choose its own terms. Dev and test use the full-train inventory.
+are used to fit cutoffs, are cross-fitted: each train text is scored with an
+inventory built from the other folds of train questions, so a text never
+helps choose its own terms. Dev and test use the full-train inventory.
 
 Scores per explanation:
   term_density             share of tokens inside an inventory term
@@ -25,7 +39,10 @@ Scores per explanation:
   defined_term_ratio       share of distinct terms that the text defines at
                            least once, via patterns such as "X is a ...",
                            "X, which means ...", "X (...)", "called X"
-                           (higher = easier; 1.0 when the text has no terms)
+                           (higher = easier). Revised after the first dev
+                           pass: smoothed as (defined + 1) / (terms + 2), so
+                           a text without terms scores 0.5 instead of 1.0
+                           and one undefined term no longer means 0.0.
   undefined_term_density   rare_term_density counting only undefined terms
 """
 
@@ -36,14 +53,14 @@ import re
 from collections import Counter
 from functools import lru_cache
 
-from common import LABEL_FIELDS, LEVELS, SEED, evaluate_measure, load_split
+from m1_dale_chall import easy_words
 from m2_features import _zipf, noun_chunks, tagged
 
+SEED = 469
 G2_CUTOFF = 10.83
 MIN_DOCS = 3
 RARE_TERM_ZIPF = 3.0
 FOLDS = 5
-INTENDED = LABEL_FIELDS["intended"]
 
 AFTER_TERM = re.compile(
     r"^(?:"
@@ -66,19 +83,23 @@ def _norm(word):
     return word.lower().replace("’", "'")
 
 
-@lru_cache(maxsize=4096)
+@lru_cache(maxsize=None)
 def candidates(text):
     """Distinct candidate terms (tuples of lowercased words) in one text."""
+    familiar = easy_words()
+    is_term_word = lambda w: w.isalpha() and len(w) >= 3 and w not in familiar
     found = set()
     for sent in tagged(text):
         for word, tag in sent:
-            if tag.startswith(("NN", "JJ")) and word.isalpha():
+            if tag.startswith(("NN", "JJ")) and is_term_word(_norm(word)):
                 found.add((_norm(word),))
     for chunk in noun_chunks(text):
         words = tuple(_norm(w) for w, t in chunk if t != "DT")
         for n in (2, 3):
             for i in range(len(words) - n + 1):
-                found.add(words[i:i + n])
+                gram = words[i:i + n]
+                if any(map(is_term_word, gram)):
+                    found.add(gram)
     return frozenset(found)
 
 
@@ -97,10 +118,11 @@ def g2(a, b, n_fg, n_bg):
 
 
 def build_inventory(rows):
-    fg = [r for r in rows if r[INTENDED] == "Graduate"]
-    bg = [r for r in rows if r[INTENDED] == "Elementary"]
-    df_fg = Counter(t for r in fg for t in candidates(r["Explanation"]))
-    df_bg = Counter(t for r in bg for t in candidates(r["Explanation"]))
+    """Terms whose document frequency is significantly higher at level 2 than level 0."""
+    fg = [r for r in rows if r["intended"] == 2]
+    bg = [r for r in rows if r["intended"] == 0]
+    df_fg = Counter(t for r in fg for t in candidates(r["text"]))
+    df_bg = Counter(t for r in bg for t in candidates(r["text"]))
     inventory = {}
     for term, a in df_fg.items():
         b = df_bg[term]
@@ -163,8 +185,10 @@ def score_text(text, inventory):
     return {
         "term_density": inv_tokens / total,
         "rare_term_density": rare_tokens / total,
-        "defined_term_ratio": len(defined) / len(terms) if terms else 1.0,
+        "defined_term_ratio": (len(defined) + 1) / (len(terms) + 2),
         "undefined_term_density": undefined_tokens / total,
+        "n_terms": len(terms),
+        "n_defined": len(defined),
     }
 
 
@@ -177,45 +201,30 @@ SCORES = {
 }
 
 
-def key(row):
-    return row["Question"], row[INTENDED]
-
-
 def score_splits(train, others):
     """Cross-fitted train scores and full-inventory scores for other rows.
 
-    Returns {(question, intended level): score dict} and the full-train inventory.
+    Returns {row id: score dict} and the full-train inventory.
     """
-    questions = sorted({r["Question"] for r in train})
-    random.Random(SEED).shuffle(questions)
-    fold_of = {q: i % FOLDS for i, q in enumerate(questions)}
+    groups = sorted({r["group"] for r in train})
+    random.Random(SEED).shuffle(groups)
+    fold_of = {g: i % FOLDS for i, g in enumerate(groups)}
     scores = {}
     for fold in range(FOLDS):
-        inventory = build_inventory([r for r in train if fold_of[r["Question"]] != fold])
+        inventory = build_inventory([r for r in train if fold_of[r["group"]] != fold])
         for r in train:
-            if fold_of[r["Question"]] == fold:
-                scores[key(r)] = score_text(r["Explanation"], inventory)
+            if fold_of[r["group"]] == fold:
+                scores[r["id"]] = score_text(r["text"], inventory)
     full = build_inventory(train)
     for r in others:
-        scores[key(r)] = score_text(r["Explanation"], full)
+        scores[r["id"]] = score_text(r["text"], full)
     return scores, full
 
 
 def main():
-    _, train, dev, test, digest = load_split()
-    scores, inventory = score_splits(train, dev + test)
-    top = sorted(inventory.items(), key=lambda kv: -kv[1])[:40]
-    results = {
-        "level_order": LEVELS,
-        "source_sha256": digest,
-        "inventory_size": len(inventory),
-        "top_terms_by_g2": [[" ".join(t), round(s, 1)] for t, s in top],
-    }
-    for name, easier in SCORES.items():
-        results[name] = evaluate_measure(
-            train, dev, lambda row, n=name: scores[key(row)][n], higher_means_easier=easier
-        )
-    print(json.dumps(results, indent=2))
+    import run_all
+
+    run_all.quick_report(list(SCORES))
 
 
 if __name__ == "__main__":

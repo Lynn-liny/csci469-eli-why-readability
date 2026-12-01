@@ -1,0 +1,134 @@
+id,manual_category,note,measure_verdict
+P-dev-000-2,undefined_terms,"groups, rings, fields, algebraic geometry without definitions",
+P-dev-002-0,familiar_vocab,"charismatic, manipulation flagged as terms",
+P-dev-004-0,familiar_vocab,"justification: basic English; measure flags psychological, genetics",
+P-dev-004-2,undefined_terms,"mirror neurons, dopamine, oxytocin, Self Determination Theory",
+P-dev-006-0,familiar_vocab,"symbolize, unity candle flagged",
+P-dev-007-0,familiar_vocab,one rare word (inhospitable) in a simple text,
+P-dev-008-0,analogy,like how different families have different rules,
+P-dev-008-1,familiar_vocab,"school-level social studies terms (capitalist, socialism) counted as technical",
+P-dev-009-2,undefined_terms,"scalar, vector calculus, Maxwell's equations",
+P-dev-010-2,undefined_terms,"Huygens' principle, wavefront, superposition",
+P-dev-011-1,undefined_terms,"Goedel, NP-hard, nonlinear dynamics; numbered list",
+P-dev-011-2,undefined_terms,"Halting Problem, Abel's impossibility theorem, radicals",
+P-dev-012-1,undefined_terms,"quantum tunnelling, electron shells",
+P-dev-012-2,undefined_terms,"Pauli Exclusion Principle, fermions",
+P-dev-013-0,familiar_vocab,repeated name Homo sapiens counted as rare term,
+P-dev-014-0,long_sent_common,"25-word sentences, everyday words",
+P-dev-016-2,undefined_terms,"mitosis, meiosis, haploid, diploid, zygote",
+P-dev-017-0,questionable_label,justification: one word (exploitative) made it Graduate,
+P-dev-018-2,undefined_terms,"Social Identity Theory, normative influence",
+P-dev-019-1,list_formatting,justification: bullets read as a casual overview,
+P-dev-020-2,abstract_register,"socio-cultural structure, societal hierarchy, worldviews",
+P-dev-021-0,familiar_vocab,"savannah, necking (explained)",
+P-dev-023-1,familiar_vocab,"intrigue, unravel, innate: literary, not technical",
+P-dev-024-2,undefined_terms,"cortisol, oxytocin, sociocultural standpoint",
+P-dev-025-1,depth_topic,justification: explains all the whys and functions,
+P-dev-025-2,undefined_terms,"hydrolysis, homeostasis, turgor pressure",
+P-dev-026-0,familiar_vocab,meteoroids; friction is explained,
+P-dev-027-2,familiar_vocab,"justification: zeitgeist is explained, ideas easy",
+P-dev-031-2,undefined_terms,"phenylethylamine, endorphins, theobromine",
+P-dev-032-1,long_text_plain,171 words of everyday vocabulary,
+P-dev-033-0,undefined_terms,"Riemann zeta, Prime Number Theorem in a short text",
+P-dev-033-1,undefined_terms,"Euler product, complex plane, despite 'music of the primes' analogy",
+P-dev-033-2,undefined_terms,"complex analysis, Euler product, formula",
+P-dev-035-2,abstract_register,"existential, empirical, tenets; numbered list",
+P-dev-038-2,familiar_vocab,"population density, recreational, feasible",
+P-dev-039-2,depth_topic,"justification: does not explain the complex theories, so simple",
+P-dev-040-0,familiar_vocab,"individuality, renewal",
+P-dev-040-1,familiar_vocab,"self-expression, self-esteem, societal shifts",
+P-dev-042-1,long_text_plain,"justification: simple common words, short sentences",
+P-dev-042-2,long_text_plain,"justification: somewhat long, but the words are short",
+P-dev-043-1,undefined_terms,Rayleigh scattering named in an otherwise easy text,
+P-dev-043-2,undefined_terms,Rayleigh scattering principle,
+P-dev-044-1,undefined_terms,"Central Limit Theorem, i.i.d., ANOVA; numbered list",
+P-dev-045-2,undefined_terms,"ideal gas law, kinetic molecular theory, mole",
+P-dev-046-0,short_sent_technical,Magnus effect in short sentences,
+P-dev-046-1,short_sent_technical,Magnus effect in short sentences,
+P-dev-047-0,short_sent_technical,"point of tangency, intersects",
+P-dev-047-1,short_sent_technical,"perpendicular, radius, secant line",
+P-dev-048-1,undefined_terms,"semiprime, RSA, cryptography",
+P-dev-050-0,undefined_terms,"justification: terms such as free electron, atoms",
+P-dev-051-2,undefined_terms,"auditory cortex, amygdala, hippocampus",
+P-dev-052-2,undefined_terms,"Social Learning Theory, prefrontal cortex",
+P-dev-053-2,undefined_terms,"bulk modulus, compressibility, propagation",
+P-dev-054-1,undefined_terms,"quanta, photons, Planck's hypothesis",
+P-dev-054-2,undefined_terms,"threshold frequency, Planck's constant; numbered list",
+P-dev-055-2,other,"mostly easy words; celestial, designate",
+P-dev-056-0,undefined_terms,"justification: technical language (voltage, resistance), depth",
+P-dev-056-2,undefined_terms,"Ohm's law, Kirchhoff's Current Law",
+P-dev-057-2,abstract_register,"inscrutable, permutations, human condition",
+P-dev-058-2,familiar_vocab,justification: in depth but no sophisticated vocabulary,
+P-dev-060-1,other,plain text; learned measure error,
+P-dev-061-0,long_sent_common,"23-word sentences, everyday words",
+P-dev-061-1,long_sent_common,"long sentences; altruism, unconditional",
+P-dev-061-2,abstract_register,"sociological perspective, societal dynamics",
+P-dev-062-0,familiar_vocab,"anxiety, depression, self-esteem",
+P-dev-063-0,familiar_vocab,"osteoporosis (explained), enzymes",
+P-dev-063-1,familiar_vocab,"osteoporosis, contractions, enzymes",
+P-dev-063-2,undefined_terms,"vasodilation, hemostasis, coagulation cascade",
+P-dev-064-0,familiar_vocab,"chemical bonds, organic compounds in a 60-word text",
+P-dev-064-2,undefined_terms,"tetravalency, covalent bonds; numbered list",
+P-dev-066-0,long_sent_common,"30-word sentences, everyday words",
+P-dev-068-1,other,plain text; learned measure error,
+P-dev-070-2,list_formatting,justification: numbered as if it were a research paper,
+P-dev-071-0,familiar_vocab,an enzyme called amylase (explained),
+P-dev-072-0,undefined_terms,"Central Limit Theorem, random variables in a short text",
+P-dev-072-2,undefined_terms,"CLT, i.i.d., moments, Gaussian noise",
+P-dev-074-1,familiar_vocab,justification: simplicity of the words; terms defined in parentheses,
+P-dev-074-2,undefined_terms,"Fourier transform, uncertainty principle, transcendental",
+P-dev-075-2,undefined_terms,"senescence, Hayflick limit, telomeres, apoptosis",
+P-dev-076-2,long_sent_common,"one long sentence with numbers, everyday words",
+P-dev-077-0,depth_topic,"justification: difficult subject, high level topic",
+P-dev-077-2,undefined_terms,"factorial formula, combinatorics",
+P-dev-078-1,abstract_register,"positivity bias, social desirability bias, revisionism",
+P-dev-078-2,abstract_register,"cognitive sociology, confirmation bias",
+P-dev-079-0,abstract_register,"justification: abstract, not vivid",
+P-dev-079-2,abstract_register,"delineate, social stratum, power structures",
+G-dev-012-R1_Distilled_Llama-0,list_formatting,"bold numbered list, 247 words",plausible
+G-dev-014-R1_Distilled_Llama-0,list_formatting,"bold numbered list, 215 words",plausible
+G-dev-019-R1_Distilled_Llama-0,abstract_register,"multifaceted interplay, cognitive appraisal",plausible
+G-dev-020-R1_Distilled_Llama-0,list_formatting,"conscientiousness, executive functioning in a list",plausible
+G-dev-025-R1_Distilled_Llama-0,abstract_register,"monetary systems, economic sovereignty",plausible
+G-dev-026-GPT4-0,abstract_register,"historical context, societal norms",plausible
+G-dev-032-R1_Distilled_Llama-2,other,46-word plain Graduate text: generator did not adapt,plausible
+G-dev-038-R1_Distilled_Llama-0,abstract_register,"Enlightenment rationalism, existential dread",plausible
+G-dev-041-R1_Distilled_Llama-0,abstract_register,"foundational, optimization, computational",plausible
+G-dev-048-R1_Distilled_Llama-0,list_formatting,bold numbered list,plausible
+G-dev-054-R1_Distilled_Llama-0,abstract_register,"linguistic evolution, multifaceted interactions",plausible
+G-dev-055-R1_Distilled_Llama-0,abstract_register,one sentence of abstract nouns,plausible
+G-dev-063-R1_Distilled_Llama-0,undefined_terms,"free radicals, oxidative stress, telomeres; list",plausible
+G-dev-066-R1_Distilled_Llama-0,familiar_vocab,oxytocin glossed as a feel-good hormone,too harsh
+G-dev-073-R1_Distilled_Llama-0,abstract_register,"complex interplay, self-perception",plausible
+G-dev-082-Qwen2.5-0,long_sent_common,two long sentences of everyday words,too harsh
+G-dev-096-R1_Distilled_Llama-0,list_formatting,329-word bold list,plausible
+G-dev-097-R1_Distilled_Llama-0,abstract_register,"endorphins, multifaceted phenomenon",plausible
+G-dev-102-R1_Distilled_Llama-0,abstract_register,"complex interplay, transcend",plausible
+G-dev-103-R1_Distilled_Llama-0,list_formatting,anthropomorphism in a bold list,plausible
+G-dev-107-R1_Distilled_Llama-0,list_formatting,repositories of personal history; bold list,plausible
+G-dev-119-R1_Distilled_Llama-0,abstract_register,one 30-word sentence of nominalizations,plausible
+G-dev-124-R1_Distilled_Llama-0,abstract_register,"sustainability, architectural insights",plausible
+G-dev-130-Llama3.2-0,long_sent_common,one 51-word sentence in plain words,too harsh
+G-dev-134-R1_Distilled_Llama-0,undefined_terms,"binary fission, confer resistance",plausible
+G-dev-146-R1_Distilled_Llama-0,abstract_register,"neuroplasticity, maturation; list",plausible
+G-dev-150-R1_Distilled_Llama-0,list_formatting,"systemic barriers, economic mobility; bold list",plausible
+G-dev-159-Qwen2.5-2,other,70-word plain Graduate text (Rayleigh scattering): generator did not adapt,plausible
+G-dev-167-GPT4-2,other,64-word plain Graduate text: generator did not adapt,plausible
+G-dev-167-Qwen2.5-2,other,55-word plain Graduate text: generator did not adapt,plausible
+G-dev-169-R1_Distilled_Llama-0,undefined_terms,"deoxyribose, phosphodiester bonds, antiparallel",plausible
+G-dev-182-R1_Distilled_Llama-0,abstract_register,"resilient, cohesive, inclusive",plausible
+G-dev-183-R1_Distilled_Llama-0,list_formatting,"integrity, compliance in a bold list",plausible
+G-dev-186-GPT4-0,abstract_register,economic integration and interdependence,plausible
+G-dev-189-Qwen2.5-0,long_sent_common,one 69-word sentence with everyday examples,too harsh
+G-dev-199-R1_Distilled_Llama-0,undefined_terms,"Fourier transforms, segmentation; list",plausible
+G-dev-200-R1_Distilled_Llama-0,abstract_register,"cornerstone, societal advancement",plausible
+G-dev-201-R1_Distilled_Llama-0,abstract_register,one long abstract sentence,plausible
+G-dev-203-R1_Distilled_Llama-0,list_formatting,bold numbered list,plausible
+G-dev-204-R1_Distilled_Llama-0,list_formatting,"decommissioning, uranium; bold list",plausible
+G-dev-205-R1_Distilled_Llama-0,abstract_register,socioeconomic conditions in one sentence,plausible
+G-dev-212-R1_Distilled_Llama-0,long_sent_common,one 34-word sentence of fairly plain words,too harsh
+G-dev-216-R1_Distilled_Llama-0,abstract_register,"categorize, algebraic structures",plausible
+G-dev-218-R1_Distilled_Llama-0,list_formatting,bold numbered list,plausible
+G-dev-232-R1_Distilled_Llama-0,abstract_register,"resource allocation, power dynamics",plausible
+G-dev-235-R1_Distilled_Llama-0,list_formatting,carbon footprint; bold list,plausible
+G-dev-238-R1_Distilled_Llama-0,abstract_register,"ambiguity, standardized, facilitates",plausible

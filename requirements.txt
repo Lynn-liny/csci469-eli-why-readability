@@ -6,3 +6,12 @@ textstat==0.7.13
 #   python -m nltk.downloader averaged_perceptron_tagger_eng cmudict
 wordfreq==3.1.1
 nltk==3.10.4
+# M2 parse features: spaCy and its small English model
+#   pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+spacy==3.8.7
+# Evaluation, bootstrap, M4 logistic regression
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+# LLM judge only (llm_judge.py; CPU inference with llama.cpp)
+llama-cpp-python==0.3.16

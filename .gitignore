@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 m0_outputs/
 models/
+outputs/scores/

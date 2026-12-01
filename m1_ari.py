@@ -1,11 +1,9 @@
-"""Evaluate the Automated Readability Index on the ELI-Why dev split."""
+"""M1 Automated Readability Index (Kincaid et al. 1975), with the shared M1 counts.
 
-import json
-from urllib.request import urlopen
+Run: python m1_ari.py   (prints dev metrics)
+"""
 
-from m0_majority import LABEL_FIELDS, LEVELS, SOURCE, split_by_question
 from m1_flesch_kincaid import SENTENCE_END, WORDS
-from m1_flesch_reading_ease import evaluate
 
 
 def automated_readability_index(text):
@@ -19,15 +17,9 @@ def automated_readability_index(text):
 
 
 def main():
-    with urlopen(SOURCE, timeout=60) as response:
-        rows = [json.loads(line) for line in response if line.strip()]
-    _, train, dev = split_by_question(rows)
-    results = {"level_order": LEVELS}
-    for name, field in LABEL_FIELDS.items():
-        results[name] = evaluate(
-            train, dev, field, lambda row: automated_readability_index(row["Explanation"])
-        )
-    print(json.dumps(results, indent=2))
+    import run_all
+
+    run_all.quick_report(['ari'])
 
 
 if __name__ == "__main__":

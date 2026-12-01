@@ -1,7 +1,7 @@
 """LLM judge, used only as an upper bound: one open-weight model, one frozen prompt.
 
 Run:  python llm_judge.py --corpus P --splits dev test train
-      python llm_judge.py --corpus G --splits test --questions 60
+      python llm_judge.py --corpus G --splits test --questions 40
 Needs llama-cpp-python and the GGUF file in MODEL (downloaded on first use to
 models/, git-ignored). Writes outputs/llm_judge/<corpus>.jsonl, one line per
 text, and resumes where it stopped.
@@ -127,19 +127,27 @@ class Judge:
 
 
 def select(rows, splits, questions=None):
+    """Rows of the given splits; optionally a subset of N questions per split.
+
+    The subset takes the first N/2 STEM and N/2 non-STEM questions of each
+    split in a fixed random order (seed 469), so it is domain-balanced and
+    does not depend on alphabetical order.
+    """
+    import random
+
     chosen = [r for r in rows if r["split"] in splits]
     if questions:
         keep = set()
-        by_split = {}
-        for r in chosen:
-            by_split.setdefault(r["split"], [])
-            if r["group"] not in by_split[r["split"]]:
-                by_split[r["split"]].append(r["group"])
-        for split, groups in by_split.items():
-            keep |= set(groups[:questions])
+        for split in splits:
+            for domain in ("STEM", "non-STEM"):
+                groups = sorted({r["group"] for r in chosen
+                                 if r["split"] == split and r["domain"] == domain})
+                random.Random(469).shuffle(groups)
+                keep |= set(groups[: questions // 2])
         chosen = [r for r in chosen if r["group"] in keep]
     order = {s: i for i, s in enumerate(splits)}
-    return sorted(chosen, key=lambda r: (order[r["split"]], r["id"]))
+    # Keep the texts of one question together (prefix cache) but mix generators.
+    return sorted(chosen, key=lambda r: (order[r["split"]], r["group"], r["id"]))
 
 
 def main():
@@ -148,7 +156,7 @@ def main():
     parser.add_argument("--corpus", choices=("P", "G"), required=True)
     parser.add_argument("--splits", nargs="+", default=["dev", "test"])
     parser.add_argument("--questions", type=int,
-                        help="Only the first N questions (by sorted question id) of each split.")
+                        help="Only N questions per split (half STEM, half non-STEM, fixed random order).")
     parser.add_argument("--threads", type=int, default=4)
     parser.add_argument("--limit", type=int, help="Stop after N new texts (for timing).")
     args = parser.parse_args()

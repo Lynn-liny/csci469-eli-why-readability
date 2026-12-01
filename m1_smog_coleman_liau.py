@@ -5,9 +5,6 @@ Both reuse the word, sentence and syllable rules from m1_flesch_kincaid.py,
 so differences from the other M1 formulas come from the formula only.
 """
 
-import json
-
-from common import LEVELS, evaluate_measure, load_split
 from m1_flesch_kincaid import SENTENCE_END, WORDS, syllables
 
 
@@ -35,11 +32,9 @@ def coleman_liau(text):
 
 
 def main():
-    _, train, dev, _, digest = load_split()
-    results = {"level_order": LEVELS, "source_sha256": digest}
-    for name, formula in (("smog", smog), ("coleman_liau", coleman_liau)):
-        results[name] = evaluate_measure(train, dev, lambda row, f=formula: f(row["Explanation"]))
-    print(json.dumps(results, indent=2))
+    import run_all
+
+    run_all.quick_report(['smog', 'coleman_liau'])
 
 
 if __name__ == "__main__":

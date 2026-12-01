@@ -12,7 +12,7 @@ import argparse
 import csv
 import json
 
-from common import LEVELS
+from evaluation import LEVELS
 
 ALIASES = {"e": 0, "elementary": 0, "h": 1, "hs": 1, "high school": 1,
            "g": 2, "graduate": 2}
