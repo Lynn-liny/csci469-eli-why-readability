@@ -21,6 +21,30 @@ evaluated on dev, frozen, and evaluated once on test; the paper draft is in
 | One run on test | done once, see `outputs/test/TEST_RUN_LOG.json` | `final_test.py` |
 | Paper (≤ 8 pages + references) | draft | `paper/` |
 
+## Key results (test, evaluated once at commit 2f11f88)
+
+1. **Length dominates the perceived level.** Word count: ρ = 0.59 [0.52, 0.65], accuracy
+   65.6% (majority class 59.2%). No formula or single feature correlates more strongly;
+   five of six formulas are significantly lower (Flesch–Kincaid 0.51 is n.s.).
+2. **Only a learned combination with length is clearly better**: logistic regression over
+   all M1–M3 scores + log word count reaches 70.8% accuracy (+5.2 points [+0.6, +10.3]
+   over word count), macro-F1 0.56, ρ 0.62.
+3. **The LLM judge** answers "High School" for 99% of texts (direct accuracy 59.2%); used
+   as a score with calibrated cutoffs it reaches 67.2% accuracy, ρ 0.57: competitive, not an
+   upper bound above the learned measure.
+4. **LLMs do not shorten sentences.** Sentence length orders the three audience versions
+   barely above chance on G and has ρ 0.18 with the intended level, but ρ 0.60 on OneStopEnglish,
+   where editors shorten sentences. Generators adapt length (Llama), vocabulary (Qwen),
+   both (GPT-4), or hardly at all (R1-Distill).
+5. **Rankings depend on the measure** (mean Kendall τ 0.50): Flesch–Kincaid, Dale–Chall
+   and SMOG rank Qwen2.5-14B first; word count, terminology, LogReg + length and the
+   calibrated LLM judge rank Llama-3.2-3B first; R1-Distill is last for 23 of 26 measures.
+6. **Length-based measures over-estimate GPT-4's level-control success** (49% per human
+   judgments) by about 9 points; the classic formulas are within ±3 points overall.
+7. **Negative result:** M3 (our terminology measure) was the best length-independent
+   signal on dev (ρ given length 0.35) but only 0.13 on test. Dev has 80 questions, and
+   M3's inventory source was chosen on dev; the paper reports this.
+
 ## Still for the team
 
 1. **100-item self-annotation and weighted κ** (proposal 3a). This needs two of you;
@@ -34,7 +58,8 @@ evaluated on dev, frozen, and evaluated once on test; the paper draft is in
    (Claude) after reading each text and the annotators' justifications; please
    spot-check them. The paper's Acknowledgments disclose the AI assistance; edit as
    your course requires.
-3. Talk (Dec 3–10): a slide deck based on the paper is linked in the hand-over message.
+3. Talk (Dec 3–10): a 14-slide deck based on the paper (private Claude artifact, linked in the
+   hand-over message; it can be downloaded as PowerPoint or PDF and shared from its page).
 
 ## Decisions taken on dev (all before the test run)
 

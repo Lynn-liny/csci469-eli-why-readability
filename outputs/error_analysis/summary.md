@@ -33,6 +33,7 @@ Top 50 errors per measure. A text can carry several heuristic tags. too_easy = t
 | m4_logreg_len | M4 | 33 | 17 | 11 | 13 | 4 | 5 | 20 | 13 |
 | unigram_lm | M4 | 34 | 16 | 13 | 13 | 6 | 5 | 24 | 7 |
 | llm_judge | LLM | 2 | 48 | 5 | 18 | 1 | 6 | 5 | 22 |
+| llm_judge_cal | LLM | 28 | 22 | 12 | 13 | 3 | 4 | 21 | 12 |
 
 Manual categories (texts categorized by hand; see the docstring):
 
@@ -65,6 +66,7 @@ Manual categories (texts categorized by hand; see the docstring):
 | m4_logreg_len | 50 | 5 | 0 | 3 | 7 | 2 | 3 | 3 | 2 | 1 | 3 | 21 |
 | unigram_lm | 43 | 8 | 0 | 2 | 7 | 2 | 2 | 0 | 0 | 1 | 1 | 20 |
 | llm_judge | 27 | 0 | 1 | 2 | 13 | 1 | 4 | 3 | 2 | 1 | 0 | 0 |
+| llm_judge_cal | 38 | 6 | 0 | 3 | 6 | 2 | 1 | 1 | 1 | 1 | 1 | 16 |
 
 ## G dev, intended level
 

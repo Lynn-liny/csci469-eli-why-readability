@@ -13,7 +13,20 @@ syntactic features (M2), our own terminology measure (M3), learned combinations
 - **(d) breakdowns** by domain, generator and level pair, and the OneStopEnglish control.
 
 The paper draft is `paper/main.pdf` (source `paper/main.tex`); every number in it
-comes from `outputs/test/metrics.json` through `paper/make_tables.py`.
+comes from `outputs/test/metrics.json` through `paper/make_tables.py`. The test
+splits were evaluated once, at commit `2f11f88` (`outputs/test/TEST_RUN_LOG.json`).
+
+## Headline results (test split, evaluated once)
+
+| Finding | Numbers |
+| --- | --- |
+| Word count predicts the human-perceived level as well as any single formula or feature | Spearman ρ 0.59 [0.52, 0.65]; Flesch–Kincaid 0.51 (n.s. lower), the other five formulas significantly lower |
+| Only a learned combination with length is clearly better | logistic regression + length: 70.8% accuracy vs 65.6% for word count (+5.2 [+0.6, +10.3]), ρ 0.62 |
+| The LLM judge (Llama-3.1-8B, frozen prompt) answers "High School" for 99% of texts | direct 59.2% (= majority); with calibrated cutoffs 67.2%, ρ 0.57 |
+| LLMs do not shorten sentences for younger readers; editors do | sentence length ρ 0.60 on OneStopEnglish vs 0.18 (G intended) and 0.31 (P perceived) |
+| Measures disagree on which generator controls reading level best | mean Kendall τ 0.50; formulas rank Qwen2.5-14B first, word count and the learned/LLM measures Llama-3.2-3B; R1-Distill last for 23 of 26 measures |
+| Length-based measures over-estimate GPT-4's level-control success | humans 49%; word count +9 points [+4, +15], LogReg + length +9, classic formulas within ±3 |
+| Our terminology measure (M3) did not replicate | best length-independent signal on dev (ρ given length 0.35), 0.13 on test |
 
 ## Results at a glance
 

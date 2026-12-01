@@ -7,25 +7,26 @@
 \toprule
 Measure & Elementary & High School & Graduate & All \\
 \midrule
-Human (perceived) & 51 & 69 & 41 & 54 \\
+Human (perceived) & 55 & 66 & 27 & 49 \\
 \midrule
-Word count & +9 & +5 & -10 & +1 \\
-Flesch--Kincaid & -5 & -5 & -16$^{*}$ & -9$^{*}$ \\
-Flesch Reading Ease & -6 & -1 & -18$^{*}$ & -8$^{*}$ \\
-Dale--Chall & -4 & +0 & -25$^{*}$ & -10$^{*}$ \\
-SMOG & +0 & +5 & -19$^{*}$ & -5 \\
-Sentence length & -21$^{*}$ & -5 & -18$^{*}$ & -15$^{*}$ \\
-Rare-word share & +4 & -6 & -11 & -5 \\
-Parse depth & -17$^{*}$ & -12 & -19$^{*}$ & -16$^{*}$ \\
-Rare-term density & -14 & -10 & +5 & -6 \\
-Undefined-term density & -16$^{*}$ & -7 & +4 & -7 \\
-Unigram LM ratio & +9 & -11 & -11 & -5 \\
-LogReg (M1--M3) & +8 & -3 & -10 & -2 \\
-LogReg + length & +11 & +5 & -10 & +2 \\
-LLM judge & -51$^{*}$ & +31$^{*}$ & -35$^{*}$ & -18$^{*}$ \\
+Word count & +7 & +12$^{*}$ & +9 & +9$^{*}$ \\
+Flesch--Kincaid & +1 & -7 & +2 & -1 \\
+Flesch Reading Ease & -6 & -3 & +3 & -2 \\
+Dale--Chall & +3 & +1 & +4 & +3 \\
+SMOG & +1 & -8 & -2 & -3 \\
+Sentence length & -23$^{*}$ & -8 & -3 & -11$^{*}$ \\
+Rare-word share & -4 & +5 & -5 & -1 \\
+Parse depth & -17$^{*}$ & -7 & -5 & -10$^{*}$ \\
+Rare-term density & -16$^{*}$ & -6 & +13$^{*}$ & -3 \\
+Undefined-term density & -11 & -8 & +9 & -3 \\
+Unigram LM ratio & +2 & -11$^{*}$ & +4 & -1 \\
+LogReg (M1--M3) & +2 & -1 & +7 & +3 \\
+LogReg + length & +9$^{*}$ & +5 & +12$^{*}$ & +9$^{*}$ \\
+LLM judge & -55$^{*}$ & +34$^{*}$ & -25$^{*}$ & -15$^{*}$ \\
+LLM judge, calibrated & +7 & +4 & +15$^{*}$ & +9$^{*}$ \\
 \bottomrule
 \end{tabular}
 }
-\caption{Level-control success of GPT-4 on P dev: the human rate (perceived = intended, first row) and each measure's error in estimating it, in percentage points (positive = over-estimates). Cutoffs reproduce the perceived-level proportions of P-train. $^{*}$95\% bootstrap CI excludes 0.}
+\caption{Level-control success of GPT-4 on P test: the human rate (perceived = intended, first row) and each measure's error in estimating it, in percentage points (positive = over-estimates). Cutoffs reproduce the perceived-level proportions of P-train. $^{*}$95\% bootstrap CI excludes 0.}
 \label{tab:estimation}
 \end{table}

@@ -8,41 +8,42 @@
 \cmidrule(lr){3-6}\cmidrule(lr){7-10}\cmidrule(lr){11-11}
 Measure & Ver. & Acc. & F1 & $\rho$ & $\rho|$len & Acc. & F1 & $\rho$ & $\rho|$len & $\rho$ \\
 \midrule
-Majority class & M0 & 53.3 & 0.23 & -- & -- & 33.3 & 0.17 & -- & -- & -- \\
-Word count & M0 & 57.9 & 0.38 & 0.52 & -- & 53.2 & 0.47 & 0.54 & -- & 0.69 \\
+Majority class & M0 & 59.2 & 0.25 & -- & -- & 33.3 & 0.17 & -- & -- & -- \\
+Word count & M0 & 65.6 & 0.42 & 0.59 & -- & 52.5 & 0.47 & 0.53 & -- & 0.65 \\
 \midrule
-Flesch--Kincaid & M1 & 54.6 & 0.36 & 0.38$^{\downarrow}$ & 0.18 & 51.4 & 0.51 & 0.44 & 0.35 & 0.61 \\
-Flesch Reading Ease & M1 & 54.6 & 0.34 & 0.37$^{\downarrow}$ & 0.16 & 51.0 & 0.51 & 0.43 & 0.35 & 0.55 \\
-ARI & M1 & 56.7 & 0.41 & 0.35$^{\downarrow}$ & 0.17 & 50.1 & 0.49 & 0.40 & 0.33 & 0.62 \\
-Dale--Chall & M1 & 57.1 & 0.39 & 0.42 & 0.21 & 51.7 & 0.51 & 0.45 & 0.37 & 0.47 \\
-SMOG & M1 & 55.8 & 0.35 & 0.37$^{\downarrow}$ & 0.17 & 51.2 & 0.51 & 0.43 & 0.34 & 0.59 \\
-Coleman--Liau & M1 & 51.2 & 0.27 & 0.33$^{\downarrow}$ & 0.13 & 48.0 & 0.48 & 0.37 & 0.32 & 0.46 \\
+Flesch--Kincaid & M1 & 67.8 & 0.44 & 0.51 & 0.28 & 49.1 & 0.49 & 0.42 & 0.33 & 0.58 \\
+Flesch Reading Ease & M1 & 66.1 & 0.44 & 0.46$^{\downarrow}$ & 0.22 & 49.1 & 0.49 & 0.41 & 0.34 & 0.49 \\
+ARI & M1 & 64.7 & 0.47 & 0.48$^{\downarrow}$ & 0.25 & 48.2 & 0.47 & 0.38 & 0.31 & 0.57 \\
+Dale--Chall & M1 & 63.1 & 0.43 & 0.45$^{\downarrow}$ & 0.20 & 50.6 & 0.50 & 0.44 & 0.37 & 0.36 \\
+SMOG & M1 & 68.1 & 0.47 & 0.49$^{\downarrow}$ & 0.25 & 50.2 & 0.50 & 0.42 & 0.33 & 0.52 \\
+Coleman--Liau & M1 & 61.1 & 0.36 & 0.36$^{\downarrow}$ & 0.15 & 45.9 & 0.46 & 0.34 & 0.29 & 0.41 \\
 \midrule
-Word length & M2 & 52.1 & 0.29 & 0.31$^{\downarrow}$ & 0.12 & 47.1 & 0.47 & 0.35 & 0.30 & 0.38 \\
-Sentence length & M2 & 52.1 & 0.24 & 0.21$^{\downarrow}$ & 0.15 & 40.8 & 0.36 & 0.19 & 0.12 & 0.59 \\
-MATTR & M2 & 53.3 & 0.26 & 0.05$^{\downarrow}$ & -0.01 & 39.2 & 0.31 & 0.13 & -0.02 & 0.40 \\
-Mean Zipf frequency & M2 & 53.8 & 0.39 & 0.32$^{\downarrow}$ & 0.13 & 46.9 & 0.47 & 0.36 & 0.33 & 0.35 \\
-Outside top 5,000 & M2 & 56.7 & 0.33 & 0.33$^{\downarrow}$ & 0.21 & 50.1 & 0.50 & 0.40 & 0.36 & 0.39 \\
-Rare-word share & M2 & 53.3 & 0.34 & 0.35$^{\downarrow}$ & 0.24 & 47.6 & 0.46 & 0.34 & 0.29 & 0.29 \\
-Noun share & M2 & 54.2 & 0.30 & 0.23$^{\downarrow}$ & 0.10 & 43.8 & 0.41 & 0.28 & 0.22 & 0.04 \\
-Adjective share & M2 & 53.3 & 0.27 & 0.13$^{\downarrow}$ & -0.03 & 43.2 & 0.40 & 0.25 & 0.18 & 0.04 \\
-Verb share & M2 & 54.6 & 0.29 & 0.26$^{\downarrow}$ & 0.17 & 45.4 & 0.44 & 0.31 & 0.19 & 0.03 \\
-Noun-chunk length & M2 & 51.2 & 0.32 & 0.29$^{\downarrow}$ & 0.10 & 43.8 & 0.40 & 0.27 & 0.19 & 0.24 \\
-Parse depth & M2 & 54.2 & 0.26 & 0.15$^{\downarrow}$ & 0.10 & 41.3 & 0.39 & 0.20 & 0.16 & 0.59 \\
-Clauses per sentence & M2 & 53.3 & 0.24 & -0.05$^{\downarrow}$ & 0.06 & 33.5 & 0.18 & -0.19 & -0.13 & 0.41 \\
+Word length & M2 & 60.3 & 0.35 & 0.33$^{\downarrow}$ & 0.12 & 45.1 & 0.45 & 0.32 & 0.28 & 0.33 \\
+Sentence length & M2 & 61.4 & 0.32 & 0.31$^{\downarrow}$ & 0.20 & 40.1 & 0.36 & 0.18 & 0.11 & 0.60 \\
+MATTR & M2 & 59.7 & 0.28 & 0.09$^{\downarrow}$ & 0.03 & 39.1 & 0.32 & 0.13 & 0.01 & 0.35 \\
+Mean Zipf frequency & M2 & 56.4 & 0.40 & 0.31$^{\downarrow}$ & 0.14 & 44.7 & 0.45 & 0.34 & 0.31 & 0.31 \\
+Outside top 5,000 & M2 & 60.6 & 0.34 & 0.32$^{\downarrow}$ & 0.20 & 49.6 & 0.49 & 0.39 & 0.34 & 0.39 \\
+Rare-word share & M2 & 61.1 & 0.38 & 0.29$^{\downarrow}$ & 0.19 & 46.8 & 0.45 & 0.33 & 0.26 & 0.39 \\
+Noun share & M2 & 60.0 & 0.33 & 0.21$^{\downarrow}$ & 0.07 & 42.7 & 0.40 & 0.25 & 0.16 & 0.01 \\
+Adjective share & M2 & 60.6 & 0.31 & 0.25$^{\downarrow}$ & 0.08 & 42.2 & 0.39 & 0.25 & 0.17 & 0.00 \\
+Verb share & M2 & 60.3 & 0.30 & 0.29$^{\downarrow}$ & 0.14 & 45.5 & 0.44 & 0.31 & 0.18 & 0.04 \\
+Noun-chunk length & M2 & 61.7 & 0.40 & 0.27$^{\downarrow}$ & 0.08 & 43.4 & 0.40 & 0.27 & 0.18 & 0.21 \\
+Parse depth & M2 & 58.9 & 0.25 & 0.28$^{\downarrow}$ & 0.16 & 41.1 & 0.39 & 0.19 & 0.16 & 0.53 \\
+Clauses per sentence & M2 & 58.6 & 0.26 & -0.15$^{\downarrow}$ & -0.05 & 33.0 & 0.17 & -0.18 & -0.12 & 0.39 \\
 \midrule
-Term density & M3 & 54.6 & 0.43 & 0.36$^{\downarrow}$ & 0.18 & 48.1 & 0.46 & 0.40 & 0.30 & 0.33 \\
-Rare-term density & M3 & 56.7 & 0.43 & 0.49 & \textbf{0.35} & 50.0 & 0.48 & 0.44 & 0.34 & 0.12 \\
-Defined-term ratio & M3 & 57.1 & 0.41 & 0.40 & 0.18 & 44.8 & 0.36 & 0.34 & 0.25 & 0.25 \\
-Undefined-term density & M3 & 55.4 & 0.40 & 0.47 & 0.32 & 49.2 & 0.47 & 0.42 & 0.34 & 0.13 \\
+Term density & M3 & 61.1 & 0.47 & 0.34$^{\downarrow}$ & 0.12 & 45.7 & 0.43 & 0.36 & 0.27 & 0.41 \\
+Rare-term density & M3 & 58.3 & 0.43 & 0.33$^{\downarrow}$ & 0.13 & 47.6 & 0.45 & 0.40 & 0.30 & 0.15 \\
+Defined-term ratio & M3 & 58.1 & 0.42 & 0.35$^{\downarrow}$ & 0.07 & 43.7 & 0.35 & 0.31 & 0.24 & 0.34 \\
+Undefined-term density & M3 & 58.6 & 0.44 & 0.34$^{\downarrow}$ & 0.13 & 46.2 & 0.44 & 0.37 & 0.30 & 0.18 \\
 \midrule
-Unigram LM ratio & M4 & 53.3 & 0.36 & 0.40$^{\downarrow}$ & 0.21 & 60.1 & 0.60 & 0.61 & 0.48 & 0.78 \\
-LogReg (M1--M3) & M4 & 58.3 & 0.44 & 0.52 & 0.32 & 60.7 & 0.60 & 0.61 & 0.45 & 0.74 \\
-LogReg + length & M4 & \textbf{59.2} & 0.49 & \textbf{0.59} & 0.34 & \textbf{63.1} & 0.62 & \textbf{0.67} & 0.48 & \textbf{0.84} \\
+Unigram LM ratio & M4 & 66.4 & 0.44 & 0.50 & \textbf{0.30} & 57.8 & 0.57 & 0.60 & 0.46 & 0.75 \\
+LogReg (M1--M3) & M4 & 67.8 & 0.52 & 0.55 & 0.29 & 60.2 & 0.59 & 0.59 & 0.43 & 0.79 \\
+LogReg + length & M4 & \textbf{70.8} & 0.56 & \textbf{0.62} & 0.28 & \textbf{62.1} & 0.61 & \textbf{0.65} & 0.45 & \textbf{0.84} \\
 \midrule
-LLM judge & LLM & 53.8 & 0.27 & 0.58 & 0.37 & -- & -- & -- & -- & -- \\
+LLM judge & LLM & 59.2 & 0.26 & 0.57 & 0.30 & 34.2$^{\dagger}$ & 0.18 & 0.64$^{\dagger}$ & 0.47 & -- \\
+LLM judge, calibrated & LLM & 67.2 & 0.52 & 0.57 & 0.30 & -- & -- & -- & -- & -- \\
 \bottomrule
 \end{tabular}
-\caption{All measures on the dev splits: (a) the human-perceived level of the 240 P texts (primary), (b) the intended level of the 2880 G texts (four generators), and Spearman $\rho$ with the level on OneStopEnglish (114 texts). Acc.\ and macro-F1 use cutoffs fit on the matching train split; $\rho|$len is Spearman $\rho$ with word count partialled out. $^{\uparrow}$/$^{\downarrow}$: $\rho$ significantly above/below word count (paired bootstrap over questions, 95\%). Bold: best non-LLM value. }
+\caption{All measures on the test splits: (a) the human-perceived level of the 360 P texts (primary), (b) the intended level of the 4320 G texts (four generators), and Spearman $\rho$ with the level on OneStopEnglish (168 texts). Acc.\ and macro-F1 use cutoffs fit on the matching train split; $\rho|$len is Spearman $\rho$ with word count partialled out. $^{\uparrow}$/$^{\downarrow}$: $\rho$ significantly above/below word count (paired bootstrap over questions, 95\%). Bold: best non-LLM value. $^{\dagger}$LLM judge on a 360-text subset of G. }
 \label{tab:main}
 \end{table*}
