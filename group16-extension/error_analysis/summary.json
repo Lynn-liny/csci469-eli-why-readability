@@ -16,10 +16,10 @@
  },
  "codes": {
   "B": {
-   "over": 7
+   "over": 6
   },
   "C": {
-   "under": 12
+   "under": 11
   },
   "D": {
    "under": 5,
@@ -29,19 +29,19 @@
    "over": 2
   },
   "L": {
-   "over": 4
+   "over": 2
   },
   "P": {
-   "over": 16
+   "over": 20
   },
   "S": {
-   "over": 6
+   "over": 5
   },
   "T": {
    "under": 35
   },
   "V": {
-   "under": 12
+   "under": 13
   }
  },
  "also_wrong_for_word_count_and_flesch_kincaid": 71,
@@ -63,5 +63,5 @@
  "graduate_gold": 49,
  "graduate_predicted": 10,
  "graduate_gold_expected_class_over_1": 39,
- "coding_status": "AI-drafted first pass; see README for review status"
+ "coding_status": "AI-drafted, reviewed by one author (see README)"
 }

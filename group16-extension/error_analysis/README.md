@@ -5,7 +5,7 @@ This folder holds the qualitative error analysis behind Section 6 of the paper.
 - **Scope.** All 100 development errors of the full feature model (`m4_add_terminology`, formulas + linguistic + terminology) on the human-perceived target. These are 100 of 240 development explanations. No test item was opened.
 - **Unit.** Each error has one primary code. Coding used the explanation text and the released annotator justifications. Model scores were visible during coding, but feature values were not.
 - **Files.** `manual_codes_dev.csv` lists one row per error with its labels, predictions and code. Raw texts are left out, following the rest of the bundle. `manual_error_analysis.py` restores the texts from the pinned companion file, checks that the code list matches the current predictions exactly, and writes `summary.json` and `../paper/table_errors.tex`.
-- **Review status.** The first-pass codes were drafted with AI assistance for Tony Dong. They must be reviewed by a group member before the paper claims manual coding. When reviewing, change the `code` column and set `coder` to the reviewer's name, then rerun the script.
+- **Review status.** The first-pass codes were drafted with AI assistance. Tony Dong reviewed all 100 on 2026-12-01: 85 kept, 7 changed and 8 marked uncertain (drafted code retained). `ai_draft_code` keeps the draft, `code` is the final code, and `review` and `review_note` record the verdict.
 
 > The review sheet shows published labels for 9 items that are also in the 100-item blind annotation. Finish the blind Sheet B labels before opening it.
 

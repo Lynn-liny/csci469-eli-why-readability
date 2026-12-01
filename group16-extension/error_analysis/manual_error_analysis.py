@@ -101,7 +101,7 @@ def main():
         mean_expected_class_by_perceived={LEVELS[k]: round(float(v), 3) for k, v in model.groupby("observed").score.mean().items()},
         graduate_gold=int(len(grad)), graduate_predicted=int((model.predicted == 2).sum()),
         graduate_gold_expected_class_over_1=int((grad.score > 1.0).sum()),
-        coding_status="AI-drafted first pass; see README for review status",
+        coding_status="AI-drafted, reviewed by one author (see README)",
     )
     (HERE / "summary.json").write_text(json.dumps(summary, indent=1) + "\n")
 
