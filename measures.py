@@ -53,6 +53,9 @@ MEASURES = {
     "m4_logreg_len": ("M4", False, "classifier"),
     "unigram_lm": ("M4", False, "score"),
     "llm_judge": ("LLM", False, "classifier"),
+    # The same judge used as a score: its expected level with train-fitted
+    # cutoffs, like every other score measure (needs judge outputs on train).
+    "llm_judge_cal": ("LLM", False, "score"),
 }
 TARGETS = ("perceived", "intended")
 
@@ -181,6 +184,8 @@ def column(name, target):
     """Column holding measure `name` when evaluated against `target`."""
     if name in LEARNED or name in M3:
         return f"{name}|{target}"
+    if name == "llm_judge_cal":
+        return "llm_judge"
     return name
 
 

@@ -32,7 +32,39 @@ Top 50 errors per measure. A text can carry several heuristic tags. too_easy = t
 | m4_logreg | M4 | 32 | 18 | 12 | 15 | 5 | 7 | 21 | 9 |
 | m4_logreg_len | M4 | 33 | 17 | 11 | 13 | 4 | 5 | 20 | 13 |
 | unigram_lm | M4 | 34 | 16 | 13 | 13 | 6 | 5 | 24 | 7 |
-| llm_judge | LLM | 10 | 14 | 6 | 8 | 2 | 2 | 11 | 4 |
+| llm_judge | LLM | 2 | 48 | 5 | 18 | 1 | 6 | 5 | 22 |
+
+Manual categories (texts categorized by hand; see the docstring):
+
+| Measure | categorized | abstract_register | analogy | depth_topic | familiar_vocab | list_formatting | long_sent_common | long_text_plain | other | questionable_label | short_sent_technical | undefined_terms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| word_count | 50 | 8 | 0 | 2 | 1 | 2 | 0 | 3 | 0 | 1 | 1 | 32 |
+| flesch_kincaid | 50 | 5 | 0 | 3 | 3 | 2 | 5 | 0 | 0 | 1 | 2 | 29 |
+| flesch_reading_ease | 45 | 2 | 1 | 3 | 7 | 2 | 4 | 0 | 1 | 1 | 1 | 23 |
+| ari | 46 | 2 | 1 | 3 | 6 | 2 | 5 | 0 | 1 | 1 | 1 | 24 |
+| dale_chall | 50 | 4 | 0 | 3 | 8 | 2 | 0 | 0 | 1 | 1 | 4 | 27 |
+| smog | 44 | 2 | 1 | 3 | 7 | 2 | 4 | 0 | 1 | 1 | 1 | 22 |
+| coleman_liau | 46 | 3 | 1 | 3 | 8 | 2 | 1 | 0 | 1 | 1 | 1 | 25 |
+| mean_word_length | 48 | 6 | 1 | 3 | 7 | 2 | 1 | 0 | 1 | 1 | 1 | 25 |
+| mean_sentence_length | 47 | 7 | 0 | 2 | 2 | 1 | 4 | 0 | 0 | 1 | 1 | 29 |
+| mattr | 36 | 0 | 1 | 2 | 13 | 1 | 3 | 1 | 1 | 0 | 1 | 13 |
+| mean_zipf | 46 | 5 | 0 | 3 | 9 | 2 | 0 | 1 | 2 | 1 | 3 | 20 |
+| oov_5000 | 46 | 6 | 0 | 3 | 5 | 1 | 1 | 1 | 0 | 1 | 1 | 27 |
+| rare_word_share | 46 | 8 | 0 | 3 | 6 | 1 | 0 | 2 | 0 | 1 | 0 | 25 |
+| noun_share | 43 | 7 | 1 | 1 | 4 | 2 | 0 | 0 | 0 | 1 | 1 | 26 |
+| adj_share | 44 | 4 | 1 | 3 | 5 | 1 | 0 | 0 | 1 | 1 | 1 | 27 |
+| verb_share | 39 | 4 | 1 | 2 | 8 | 2 | 3 | 1 | 1 | 1 | 0 | 16 |
+| mean_np_length | 48 | 8 | 0 | 2 | 3 | 2 | 0 | 0 | 0 | 1 | 1 | 31 |
+| parse_depth | 45 | 5 | 1 | 3 | 4 | 1 | 3 | 0 | 0 | 1 | 1 | 26 |
+| clauses_per_sentence | 41 | 6 | 0 | 2 | 3 | 1 | 3 | 0 | 0 | 0 | 1 | 25 |
+| term_density | 50 | 2 | 1 | 2 | 9 | 2 | 1 | 0 | 1 | 1 | 1 | 30 |
+| rare_term_density | 50 | 3 | 1 | 3 | 15 | 2 | 1 | 0 | 0 | 1 | 1 | 23 |
+| defined_term_ratio | 38 | 1 | 1 | 3 | 14 | 1 | 2 | 2 | 2 | 0 | 0 | 12 |
+| undefined_term_density | 50 | 3 | 1 | 3 | 12 | 2 | 1 | 0 | 0 | 1 | 1 | 26 |
+| m4_logreg | 47 | 5 | 0 | 3 | 8 | 2 | 4 | 1 | 1 | 1 | 2 | 20 |
+| m4_logreg_len | 50 | 5 | 0 | 3 | 7 | 2 | 3 | 3 | 2 | 1 | 3 | 21 |
+| unigram_lm | 43 | 8 | 0 | 2 | 7 | 2 | 2 | 0 | 0 | 1 | 1 | 20 |
+| llm_judge | 27 | 0 | 1 | 2 | 13 | 1 | 4 | 3 | 2 | 1 | 0 | 0 |
 
 ## G dev, intended level
 
@@ -67,7 +99,7 @@ Top 50 errors per measure. A text can carry several heuristic tags. too_easy = t
 
 Generators among the worst errors:
 
-| Measure | GPT4 | Llama3.2 | R1_Distilled_Llama |
+| Measure | GPT4 | Llama3.2 | Qwen2.5 | R1_Distilled_Llama |
 | --- | ---: | ---: | ---: | ---: |
 | word_count | 4 | 5 | 0 | 41 |
 | flesch_kincaid | 1 | 5 | 5 | 39 |
@@ -95,4 +127,35 @@ Generators among the worst errors:
 | m4_logreg | 5 | 1 | 5 | 39 |
 | m4_logreg_len | 2 | 3 | 7 | 38 |
 | unigram_lm | 2 | 1 | 1 | 46 |
+
+Manual categories (texts categorized by hand; see the docstring):
+
+| Measure | categorized | abstract_register | familiar_vocab | list_formatting | long_sent_common | other | undefined_terms | measure plausible | too harsh |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| word_count | 17 | 2 | 0 | 12 | 0 | 1 | 2 | 17 | 0 |
+| flesch_kincaid | 23 | 15 | 0 | 3 | 4 | 0 | 1 | 19 | 4 |
+| flesch_reading_ease | 23 | 15 | 0 | 5 | 1 | 0 | 2 | 22 | 1 |
+| ari | 20 | 13 | 0 | 2 | 4 | 0 | 1 | 16 | 4 |
+| dale_chall | 22 | 15 | 0 | 4 | 0 | 0 | 3 | 22 | 0 |
+| smog | 21 | 13 | 0 | 4 | 1 | 1 | 2 | 20 | 1 |
+| coleman_liau | 24 | 17 | 0 | 4 | 1 | 0 | 2 | 23 | 1 |
+| mean_word_length | 24 | 17 | 0 | 4 | 1 | 0 | 2 | 23 | 1 |
+| mean_sentence_length | 5 | 2 | 0 | 0 | 3 | 0 | 0 | 2 | 3 |
+| mattr | 3 | 1 | 1 | 0 | 0 | 1 | 0 | 2 | 1 |
+| mean_zipf | 12 | 6 | 0 | 3 | 0 | 0 | 3 | 12 | 0 |
+| oov_5000 | 6 | 3 | 0 | 1 | 0 | 0 | 2 | 6 | 0 |
+| rare_word_share | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
+| noun_share | 12 | 3 | 0 | 5 | 2 | 1 | 1 | 10 | 2 |
+| adj_share | 12 | 8 | 0 | 2 | 1 | 0 | 1 | 11 | 1 |
+| verb_share | 5 | 3 | 0 | 1 | 1 | 0 | 0 | 4 | 1 |
+| mean_np_length | 14 | 9 | 0 | 1 | 3 | 0 | 1 | 11 | 3 |
+| parse_depth | 5 | 2 | 0 | 1 | 1 | 0 | 1 | 4 | 1 |
+| clauses_per_sentence | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
+| term_density | 23 | 16 | 1 | 5 | 1 | 0 | 0 | 21 | 2 |
+| rare_term_density | 21 | 16 | 1 | 4 | 0 | 0 | 0 | 20 | 1 |
+| defined_term_ratio | 7 | 5 | 1 | 0 | 0 | 1 | 0 | 6 | 1 |
+| undefined_term_density | 18 | 15 | 1 | 2 | 0 | 0 | 0 | 17 | 1 |
+| m4_logreg | 17 | 8 | 0 | 4 | 0 | 3 | 2 | 17 | 0 |
+| m4_logreg_len | 23 | 4 | 0 | 12 | 0 | 4 | 3 | 23 | 0 |
+| unigram_lm | 10 | 5 | 0 | 2 | 0 | 0 | 3 | 10 | 0 |
 

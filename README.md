@@ -1,47 +1,91 @@
 # csci469-eli-why-readability
-CSCI 469 Group 16 project evaluating readability measures on ELI-Why explanations.
 
-## Quick start
+CSCI 469 Group 16 (Mark Zhang, Charlie He, Tony Dong, Lynn He): which readability
+measures recover the audience level of LLM-generated explanations?
+
+We score every ELI-Why explanation with classic formulas (M1), single lexical and
+syntactic features (M2), our own terminology measure (M3), learned combinations
+(M4) and an LLM judge (upper bound), and evaluate them against
+
+- **(a) the human-perceived level** of 1,200 GPT-4 explanations (primary),
+- **(b) the intended level** of 14,400 explanations by four generators (secondary),
+- **(c) the ranking of the four generators** that each measure implies,
+- **(d) breakdowns** by domain, generator and level pair, and the OneStopEnglish control.
+
+The paper draft is `paper/main.pdf` (source `paper/main.tex`); every number in it
+comes from `outputs/test/metrics.json` through `paper/make_tables.py`.
+
+## Results at a glance
+
+| File | Contents |
+| --- | --- |
+| `outputs/test/main_tables.md` | (a), (b) and OSE: accuracy, macro-F1, ρ, ρ given length, bootstrap CIs, for every measure (test, evaluated once) |
+| `outputs/test/ordering.md` | within-question ordering of the three audience versions |
+| `outputs/test/generator_ranking.md` | (c) level-control success per generator, Kendall τ, over/under-estimation against human judgments, generator profiles |
+| `outputs/test/breakdowns.md` | (d) domain and generator breakdowns, OSE vs ELI-Why |
+| `outputs/dev/` | the same tables on dev (used for all development) |
+| `outputs/error_analysis/` | worst 50 dev errors per measure, heuristic tags, manual categories |
+| `outputs/llm_judge/` | raw LLM-judge outputs (probabilities per text) |
+| `PROGRESS.md` | status, key findings, what is left for the team |
+
+## Reproduce
+
+Python 3.10+ (tested with 3.13).
 
 ```sh
 python -m pip install -r requirements.txt
-python -m nltk.downloader averaged_perceptron_tagger_eng cmudict
-python run_all.py                   # scores every measure, writes outputs/
-python error_analysis.py            # 50 worst dev errors per measure, pre-tagged
-python secondary_analysis.py        # within-question ordering, bootstrap CIs
-python validate_textstat.py         # checks our M1 formulas against textstat
+python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+NLTK_ALLOW_PROXIED_URLOPEN=1 python -m nltk.downloader averaged_perceptron_tagger_eng cmudict
+python corpora.py            # downloads ELI-Why (2 files, Hugging Face) and OneStopEnglish (GitHub), writes outputs/splits.json
+python run_all.py            # scores every measure, writes outputs/scores/ and outputs/dev/  (~5 min)
+python error_analysis.py     # outputs/error_analysis/
+python m3_inventory_check.py # dev check behind the M3 inventory choice
+python validate_textstat.py  # our M1 formulas vs textstat 0.7.13
+python paper/make_tables.py  # LaTeX tables, numbers and figures for the paper
+cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main
 ```
 
-The data is the pinned ELI-Why perceived-background-match JSONL (1,200
-explanations, 400 questions). It is downloaded once and cached in `data/`
-(git-ignored). Questions are split 200/80/120 into train/dev/test with seed
-469; `outputs/question_splits.json` records the split.
+The LLM judge needs `llama-cpp-python` and downloads a 4.9 GB GGUF model on first
+use; on 4 CPU cores it takes about 13 s per text, so run it in the background:
 
-## Layout
+```sh
+python llm_judge.py --corpus P --splits dev test
+python llm_judge.py --corpus G --splits dev --questions 20
+python llm_judge.py --corpus G --splits test --questions 40
+```
+
+`final_test.py --confirm-final` evaluates the test splits and refuses to run a
+second time (`outputs/test/TEST_RUN_LOG.json` records the commit and time).
+
+## Data and splits
+
+| Corpus | Texts | Unit | Train / dev / test | Labels |
+| --- | --- | --- | --- | --- |
+| P: ELI-Why perceived-background-match | 1,200 GPT-4 explanations | 400 questions | 200 / 80 / 120 questions | intended + perceived |
+| G: ELI-Why generator sample | 14,400 (4 generators x 3 levels) | 1,200 questions, none in P | 600 / 240 / 360 questions | intended |
+| OSE: OneStopEnglish | 567 | 189 articles | 95 / 38 / 56 articles | Ele / Int / Adv |
+
+Seed 469 everywhere; the split lists, source URLs (pinned revisions) and SHA-256
+hashes are in `outputs/splits.json`. Texts are normalized before scoring
+(markdown removed, each line a sentence; see `corpora.normalize`).
+
+## Code layout
 
 | File | Purpose |
 | --- | --- |
-| `common.py` | Data loading and cache, question split, shared evaluation (train-only cutoffs, accuracy, macro-F1, ordinal error, Spearman ρ) |
-| `measures.py` | Registry of all measures. Add a new measure here and `run_all.py` includes it |
-| `run_all.py` | Writes `outputs/scores.jsonl` (every score for every explanation), `outputs/dev_metrics.json` and `outputs/dev_summary.md` |
-| `validate_textstat.py` | Compares each M1 formula with textstat 0.7.13 on 100 train texts |
-| `m0_*.py` | M0 baselines: majority class, word count |
-| `m1_*.py` | M1 classic formulas: Flesch–Kincaid, Flesch Reading Ease, ARI, New Dale–Chall, SMOG, Coleman–Liau |
-| `m2_features.py` | M2 single lexical and syntactic features (word length, MATTR, word frequency, POS shares, noun-chunk length) |
-| `m3_terminology.py` | M3 terminology measure: G² term inventory from train (cross-fitted), term density, defined-term ratio |
-| `error_analysis.py` | Writes `outputs/error_analysis_<target>.csv` (worst 50 dev errors per measure, with heuristic tags and an empty `manual_category` column) and a summary table |
-| `secondary_analysis.py` | Within-question ordering of the three intended versions, perceived-level pairs, bootstrap CIs over questions with paired differences vs word count |
-| `make_annotation_sheet.py`, `kappa.py`, `annotation/` | 100-item blind self-annotation sheets, guideline, weighted Cohen's κ |
-| `final_test.py` | One-time test-split evaluation (refuses a second run). Not run yet |
-| `M1_REPRODUCTION.md` | Per-formula notes and expected dev numbers |
-| `M2_M3_RESULTS.md` | M2/M3 method notes, dev results and first error-analysis findings |
-| `SECONDARY_RESULTS.md` | Ordering, bootstrap and annotation notes |
-| `PROGRESS.md` | Overall progress, findings, open team decisions and plan |
+| `corpora.py` | loads and splits P, G and OSE into one row format; text normalization |
+| `m0_*.py`, `m1_*.py` | M0 baselines and the six M1 formulas (our implementations) |
+| `m2_features.py` | M2 single features, including spaCy parse depth and clauses per sentence |
+| `m3_terminology.py` | M3 terminology measure: G² term inventory (train only, cross-fitted), term density, rare-term density, defined-term ratio, undefined-term density |
+| `m4_learned.py` | M4 logistic regression over M1–M3 (with and without length), unigram LM ratio |
+| `llm_judge.py` | LLM judge (Llama-3.1-8B-Instruct, frozen prompt, llama.cpp on CPU) |
+| `measures.py` | registry of all measures; scores every text of every corpus |
+| `evaluation.py` | cutoffs, metrics, ordering, bootstrap, Kendall τ |
+| `run_all.py` | all evaluation tables for one split |
+| `final_test.py` | one-time test evaluation |
+| `error_analysis.py` | dev error analysis |
+| `make_annotation_sheet.py`, `kappa.py`, `annotation/` | 100-item self-annotation kit and weighted κ |
+| `paper/` | LaTeX paper (ACL style), generated tables and figures |
 
-The individual `m0_*.py` and `m1_*.py` scripts still run on their own and
-print the same numbers as before.
-
-## Current dev results
-
-See `outputs/dev_summary.md`. Test-split rows are scored in
-`outputs/scores.jsonl` for later use but are not evaluated.
+Each `m*.py` module still runs on its own and prints its dev numbers
+(`python m1_dale_chall.py`, for example).

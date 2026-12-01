@@ -98,10 +98,13 @@ def worst(name, target, train, dev, table, top=TOP):
     score, pred, mask = predictions(name, target, train, dev, table)
     gold = np.array([r[target] for r in dev])
     kind = MEASURES[name][2]
+    if not mask.any():
+        return []
     if kind == "score":
         sign = -1 if MEASURES[name][1] else 1
-        fit = [sign * table[r["id"]][measures.column(name, target)] for r in train]
-        low, high = ev.fit_cutoffs(fit, [r[target] for r in train])
+        col = measures.column(name, target)
+        fit = [r for r in train if col in table[r["id"]]]
+        low, high = ev.fit_cutoffs([sign * table[r["id"]][col] for r in fit], [r[target] for r in fit])
     items = []
     for i, r in enumerate(dev):
         if not mask[i] or pred[i] == gold[i]:
@@ -144,6 +147,8 @@ def main():
                 if not any(measures.column(name, target) in table[r["id"]] for r in dev):
                     continue
                 chosen = worst(name, target, train, dev, table)
+                if not chosen:
+                    continue
                 counts[name], directions[name] = Counter(), Counter()
                 manual_counts[name], gens[name], plausible[name] = Counter(), Counter(), Counter()
                 for rank, (r, pred, score) in enumerate(chosen, 1):

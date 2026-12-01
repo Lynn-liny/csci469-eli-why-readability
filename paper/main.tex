@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+% \usepackage{inconsolata}  % not needed: no typewriter text
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\input{numbers}
+
+\title{Do Readability Measures Recover the Audience Level\\of LLM Explanations? An Evaluation on ELI-Why}
+
+\author{Mark Zhang \and Charlie He \and Tony Dong \and Lynn He \\
+  New York University \\
+  CSCI-UA 469 Natural Language Processing, Group 16}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Language models are routinely asked to explain things for a particular audience, and readability formulas are routinely used to check that they did. We test whether readability measures actually recover the audience level of LLM explanations. Our primary benchmark is the ELI-Why set of 1,200 GPT-4 explanations whose educational level was judged by readers who did not know the intended audience; a further 14,400 explanations written for elementary, high-school and graduate readers by four LLMs serve for the intended level and for ranking the generators, and OneStopEnglish serves as a human-edited control. We compare six classic formulas, twelve lexical and syntactic features, a terminology measure of our own, learned combinations, and an LLM judge as an upper bound. Text length alone predicts the perceived level about as well as any formula (Spearman $\rho=\num{P-rho-word_count}$). Beyond length, terminology carries the most signal. Formulas driven by sentence length fail, because LLMs, unlike human editors, hardly shorten their sentences for younger readers. The measures also disagree on which generator controls reading level best (mean Kendall $\tau=\num{tau-mean-human}$ between their rankings). Reading-level control should therefore not be evaluated with a single classic formula.
+\end{abstract}
+
+\section{Introduction}
+
+A user who asks a language model to explain why the sky is blue ``for a ten-year-old'' expects a different text than a physics graduate student does. Whether a model meets such a request is usually checked automatically, with readability formulas such as Flesch--Kincaid \citep{kincaid-etal-1975-derivation}: \citet{ribeiro-etal-2023-generating}, for instance, evaluate summaries generated at controlled reading levels with exactly this formula. The formulas, however, were designed for and tested on human-written graded text. ELI-Why \citep{joshi-etal-2025-eli} shows why this matters: in its human study, GPT-4 explanations written for a given educational level were perceived at that level only about half of the time, against 79\% for curated human explanations. An automatic check that does not track human perception would hide exactly this gap.
+
+We therefore evaluate the measures themselves. Each measure maps an explanation to a score and, with cutoffs fit on training data, to one of three levels (Elementary, High School, Graduate). We ask (I) how well it recovers the level \emph{perceived} by human readers, our primary criterion; (II) how well it recovers the \emph{intended} level, the audience the model was asked to write for; and (III) whether different measures rank four generators the same way. We built the measures in versions that each add one kind of information: length (M0), classic formulas (M1), single lexical and syntactic features (M2), a terminology measure (M3), learned combinations (M4), and an LLM judge as an upper bound.
+
+Our hypothesis was that LLMs change surface style (sentence length, syllables) more easily than content difficulty (technical terms, assumed background), so that surface formulas would over-estimate how well generators reach the elementary level and would rank generators differently from terminology-aware measures. The results support the second half and contradict the first:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \textbf{Length dominates perception.} Word count predicts the perceived level as well as any formula; no classic formula is significantly better, and most are significantly worse (Table~\ref{tab:main}).
+\item \textbf{Terminology adds the most beyond length.} With word count partialled out, rare-term density keeps the highest correlation of any single measure.
+\item \textbf{LLMs do not shorten sentences.} Across audiences, all four generators keep their sentence length almost constant (Figure~\ref{fig:profiles}), so sentence-length formulas order the three versions of an explanation barely above chance, while the same formulas work on human-edited OneStopEnglish (Figure~\ref{fig:corpora}).
+\item \textbf{Rankings depend on the measure.} Word count, Flesch--Kincaid and the terminology measures crown different generators (Table~\ref{tab:ranking}); they agree only that R1-Distill-Llama-8B adapts least.
+\end{itemize}
+Code, splits and all outputs are in our repository.\footnote{\url{https://github.com/Lynn-liny/csci469-eli-why-readability}}
+
+\section{Related Work}
+
+\paragraph{Readability measures.} Classic formulas combine sentence length with word length in syllables or letters \citep{flesch-1948-new,kincaid-etal-1975-derivation,mclaughlin-1969-smog,coleman-liau-1975-computer} or with the share of words outside a list of familiar words \citep{dale-chall-1948-formula,chall-dale-1995-readability}. Feature-based assessment adds lexical and syntactic features and finds that formulas do worse than such features \citep{feng-etal-2010-comparison}; lexical richness and phrase complexity from second-language acquisition research help further \citep{vajjala-meurers-2012-improving}. \citet{collins-thompson-callan-2004-language} predict difficulty with per-grade unigram language models, and \citet{martinc-etal-2021-supervised} compare neural approaches and report reference results on OneStopEnglish \citep{vajjala-lucic-2018-onestopenglish}. \citet{xia-etal-2016-text} show that readability models transfer poorly between reader populations, which is why we break results down by domain and generator.
+
+\paragraph{Reading level of generated text.} \citet{ribeiro-etal-2023-generating} control the readability of LLM summaries and evaluate the control with Flesch--Kincaid; our question is whether such an evaluation is valid. ELI-Why \citep{joshi-etal-2025-eli} collects explanations of ``Why'' questions for three educational levels and observes that readability scores of different levels overlap heavily (``interpretation collapse''); we quantify how well many measures do against human judgments. LLM-RUBRIC \citep{hashemi-etal-2024-llm} calibrates an LLM judge to human ratings; we use one uncalibrated, fixed-prompt LLM judge only as an upper bound.
+
+\paragraph{Terminology.} Term extraction contrasts a foreground with a background corpus, as in the Termolator \citep{meyers-etal-2018-termolator}; we use Dunning's log-likelihood ratio \citep{dunning-1993-accurate} between texts written for graduate and for elementary readers.
+
+\section{Data}
+\label{sec:data}
+
+\paragraph{Perceived set (P).} The ELI-Why perceived-background-match release contains 1,200 GPT-4 explanations: 400 questions (200 STEM, 200 non-STEM) $\times$ the three intended levels. Each explanation was judged by three crowd annotators who took the role of an educator, did not know the intended level, and wrote a justification; the label is their majority \citep{joshi-etal-2025-eli}. Perceived levels are unbalanced: 27\% Elementary, 58\% High School, 15\% Graduate. We split the 400 questions 200/80/120 into train, dev and test (seed 469).
+
+\paragraph{Generator sample (G).} From the full ELI-Why release (13,392 questions) we drew 1,200 further questions, 600 STEM and 600 non-STEM, none of them in P, and took the Elementary, High School and Graduate explanations of all four generators (GPT-4, Llama-3.2-3B-Instruct, Qwen2.5-14B-Instruct, DeepSeek-R1-Distill-Llama-8B): 14,400 texts. Questions with a degenerate generation of fewer than ten words (15 of 12,992) were not eligible. The questions are split 600/240/360 (balanced by domain). G has intended levels only.
+
+\paragraph{Control (OSE).} OneStopEnglish \citep{vajjala-lucic-2018-onestopenglish} has 189 news articles, each rewritten by editors at Elementary, Intermediate and Advanced level (567 texts), mapped to our three levels and split 95/38/56 by article.
+
+\paragraph{Preprocessing.} R1-Distill writes markdown lists in 27\% of its G texts (the other generators in at most 11\%). Before any measure, we remove markdown symbols and list markers and treat each line as a sentence, so that list items do not merge into one long ``sentence''. All development, including every design decision below, used train and dev only; each test split was evaluated once, at the end.
+
+\section{Measures}
+\label{sec:measures}
+
+\paragraph{M0 baselines.} The majority class of the training labels, and word count.
+
+\paragraph{M1 classic formulas.} We implemented Flesch Reading Ease, Flesch--Kincaid grade, ARI, New Dale--Chall (with the 3,000-word list), SMOG and Coleman--Liau with one shared tokenizer, sentence splitter and heuristic syllable counter. On 100 training texts their scores agree with textstat 0.7.13 with Spearman $\rho\geq0.95$.
+
+\paragraph{M2 single features.} Mean word length, mean sentence length, moving-average type--token ratio (MATTR, window 50; \citealp{covington-mcfall-2010-cutting}), mean Zipf word frequency \citep{speer-2022-wordfreq}, share of words outside the 5,000 most frequent, share of rare words (Zipf $<3.5$), noun, adjective and verb shares (NLTK tagger; \citealp{bird-etal-2009-natural}), mean noun-chunk length (a regular-expression chunker over the tags), and mean dependency-parse depth and clauses per sentence (spaCy; \citealp{honnibal-etal-2020-spacy}). Each feature is scored alone.
+
+\paragraph{M3 terminology (ours).} Candidate terms are noun and adjective unigrams and 2--3-word noun-chunk n-grams that contain at least one word of three or more letters outside the Dale--Chall list. Termhood is Dunning's $G^2$ on document frequency between the Graduate-intended and the Elementary-intended training texts. Because every question has a version at each level, topic words occur on both sides and cancel; what remains is vocabulary the generators reserve for expert readers. A term needs $G^2\geq10.83$ ($p<0.001$), a higher foreground rate and three or more foreground texts. Each corpus uses its own training split (P: \num{inv-P} terms, G: \num{inv-G}), and training texts are scored with inventories built on the other four folds. On dev, the large G-train inventory tracked the intended level as well as the small P-train one ($\rho=\num{invcheck-G-G}$ vs.\ \num{invcheck-P-G} for rare-term density) but the perceived level clearly worse (\num{invcheck-G-P} vs.\ \num{invcheck-P-P}): much of what the generators reserve for graduate readers is academic register (\emph{factors}, \emph{interplay}, \emph{multifaceted}) that readers do not perceive as difficult. From the inventory we compute \emph{term density} (share of tokens inside terms), \emph{rare-term density} (terms plus nouns and adjectives with Zipf $<3$, so that topic words unseen in training still count), \emph{undefined-term density} (rare-term density counting only terms the text never defines, by patterns such as ``X is a\dots'', ``X, which means\dots'', ``called X''), and the \emph{defined-term ratio} $(d+1)/(t+2)$ for $t$ distinct terms of which $d$ are defined.
+
+\paragraph{M4 learned measures.} A multinomial logistic regression over the 22 M1--M3 scores, with the regularization strength chosen on dev, once without and once with log word count; and a unigram language-model ratio in the spirit of \citet{collins-thompson-callan-2004-language}: the mean per-token log-likelihood ratio between Dirichlet-smoothed models of the hardest and the easiest training level. Each is trained on the training split and labels of the evaluation in question.
+
+\paragraph{LLM judge (upper bound).} Llama-3.1-8B-Instruct \citep{grattafiori-etal-2024-llama3} (4-bit quantized, run on CPU with llama.cpp) reads the question and the explanation and answers with one letter for the level. The prompt gives the educator role and the ELI-Why definitions of the three levels; it was written once and committed before any output was seen, and never tuned. We read the next-token probabilities of the three letters: the most probable letter is the prediction, the expected level the score. For CPU time reasons the judge covers all P dev and test texts but only a domain-balanced subset of G (\num{llm-g-questions} test questions, \num{llm-g-n} texts).
+
+\section{Evaluation}
+\label{sec:evaluation}
+
+\paragraph{(a) Perceived level (primary)} on P. Score measures become level predictors through two cutoffs that maximize training accuracy; M4 and the LLM judge predict a level directly. We report accuracy, macro-F1, Spearman $\rho$ between score and level, and $\rho$ with word count partialled out ($\rho|$len), which shows what a measure tells us beyond ``longer reads as harder''. Confidence intervals come from 1,000 bootstrap resamples of questions \citep{efron-tibshirani-1993-bootstrap}, keeping all versions of a question together; differences from word count are paired.
+
+\paragraph{(b) Intended level} on G (all four generators), with the same metrics and cutoffs fit on G-train. We also test, without any cutoffs, whether a measure scores the three versions of the same explanation in the order Elementary $<$ High School $<$ Graduate.
+
+\paragraph{(c) Generator ranking.} Each measure estimates every generator's level-control success: the share of its texts whose predicted level equals the intended one. Here cutoffs reproduce the level proportions of the perceived training labels (``human calibration''), so every measure predicts each level about as often as the annotators did; accuracy-maximizing cutoffs almost never predict Graduate, which would turn every estimate into a statement about base rates. We compare the rankings with Kendall's $\tau$ \citep{kendall-1938-new}. A human ranking is not possible, because the perceived labels cover GPT-4 only; on P we can, however, compare each measure's estimate of GPT-4's success with the human one.
+
+\paragraph{(d) Breakdowns} by domain, generator and level pair, and the OneStopEnglish control.
+
+\section{Results}
+\label{sec:results}
+
+All numbers in this section are on the test splits.
+
+\input{tables/main}
+
+\subsection{The perceived level}
+
+Table~\ref{tab:main}(a) answers our main question. The majority class reaches \num{P-acc-majority}\% accuracy, and word count \num{P-acc-word_count}\% with $\rho=\num{P-rho-word_count}$ \num{P-rhoci-word_count}. No classic formula beats word count: their correlations range from \num{P-rho-coleman_liau} (Coleman--Liau) to \num{P-rho-dale_chall} (Dale--Chall), and \todo{state which are significantly below WC on test}. The same holds for the single M2 features. All measures but the learned ones and the LLM judge almost never predict Graduate correctly (Graduate F1 of word count \num{P-f1G-word_count}).
+
+Length is not the whole story, though. With word count partialled out, the terminology measures keep the highest correlations (rare-term density $\rho|$len $=\num{P-rholen-rare_term_density}$, undefined-term density \num{P-rholen-undefined_term_density}), ahead of the best formula, Dale--Chall (\num{P-rholen-dale_chall}), and far ahead of sentence length (\num{P-rholen-mean_sentence_length}) and parse depth (\num{P-rholen-parse_depth}). Combining everything helps: the logistic regression with length reaches $\rho=\num{P-rho-m4_logreg_len}$ and macro-F1 \num{P-f1-m4_logreg_len}. The LLM judge, our upper bound, reaches $\rho=\num{P-rho-llm_judge}$ and \num{P-acc-llm_judge}\% accuracy. \todo{compare LLM vs M4 on test}
+
+\subsection{The intended level}
+
+On G (Table~\ref{tab:main}(b)) the classes are balanced and every measure clears the 33\% majority baseline, but the picture is the same: word count ($\rho=\num{G-rho-word_count}$) is ahead of every formula and single feature, and only the learned measures beat it (logistic regression with length: $\rho=\num{G-rho-m4_logreg_len}$, \num{G-acc-m4_logreg_len}\% accuracy). Sentence length ($\rho=\num{G-rho-mean_sentence_length}$) and parse depth (\num{G-rho-parse_depth}) carry little information, and clauses per sentence is even negatively correlated with the intended level.
+
+\input{tables/ordering}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/profiles.pdf}
+\caption{How each generator changes its explanations across intended levels (G test means): length (left) and terminology (right) grow with the level, sentence length (middle) hardly moves. R1-Distill-Llama-8B barely adapts at all.}
+\label{fig:profiles}
+\end{figure*}
+
+The ordering test (Table~\ref{tab:ordering}) shows why. Word count puts the Elementary version below the Graduate version for \num{ordG-dist-word_count} of all distant pairs, and the three versions in the fully correct order for \num{ordG-full-word_count} of the question--generator triples; mean sentence length manages only \num{ordG-full-mean_sentence_length} (chance 0.17). Figure~\ref{fig:profiles} shows the generators' strategies: Llama-3.2-3B adapts mainly through length (\num{prof-Llama3.2-word_count-E} words for Elementary, \num{prof-Llama3.2-word_count-G} for Graduate), Qwen2.5-14B mainly through vocabulary, GPT-4 through both, and none of them through sentence length (GPT-4: \num{prof-GPT4-mean_sentence_length-E} vs.\ \num{prof-GPT4-mean_sentence_length-G} words per sentence). R1-Distill-Llama-8B hardly changes anything except length; for its texts every measure orders the versions close to chance (Flesch--Kincaid fully ordered: \num{ordG-full-R1_Distilled_Llama-flesch_kincaid}).
+
+\input{tables/ranking}
+
+\subsection{Ranking the generators}
+
+Table~\ref{tab:ranking} shows that the choice of measure decides which generator ``controls reading level best''. Word count crowns \num{rank-top-word_count}, Flesch--Kincaid and Dale--Chall crown \num{rank-top-flesch_kincaid}, and the terminology measures \num{rank-top-rare_term_density}. Across all \num{tau-n-measures} measures, the mean Kendall $\tau$ between two rankings is only \num{tau-mean-human}; word count and Flesch--Kincaid have $\tau=\num{tau-word_count-flesch_kincaid}$. The only point of agreement is the bottom: \num{rank-r1-last} of the \num{tau-n-measures} measures rank R1-Distill-Llama-8B last. Because humans judged only GPT-4 texts, we cannot say which ranking is right, but we can check each measure's estimate for GPT-4 against the human one.
+
+\input{tables/estimation}
+
+\subsection{Do measures over-estimate level control?}
+
+Annotators perceived \num{est-human-E}\% of GPT-4's Elementary explanations as Elementary, \num{est-human-H}\% of its High School ones as High School and \num{est-human-G}\% of its Graduate ones as Graduate (Table~\ref{tab:estimation}). \todo{describe over/under-estimation on test: word count E \num{est-d-word_count-E}, FK E \num{est-d-flesch_kincaid-E}, rare-term E \num{est-d-rare_term_density-E}}
+
+\subsection{Domains and the OneStopEnglish control}
+
+\input{tables/domain}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/corpora.pdf}
+\caption{Spearman $\rho$ between score and level on the three test sets. Sentence-based measures work on human-edited OneStopEnglish but not on LLM explanations; terminology works only on the latter.}
+\label{fig:corpora}
+\end{figure}
+
+\todo{domain results on test: P STEM vs non-STEM for FK and rare-term density; G STEM vs non-STEM.}
+
+On OneStopEnglish the formulas work markedly better than on ELI-Why (Figure~\ref{fig:corpora}): Flesch--Kincaid reaches $\rho=\num{O-rho-flesch_kincaid}$ there against \num{G-rho-flesch_kincaid} on G and \num{P-rho-flesch_kincaid} on P. The difference is sentence length: human editors shorten sentences when they simplify (sentence length $\rho=\num{O-rho-mean_sentence_length}$, parse depth \num{O-rho-parse_depth}), LLMs do not. Terminology, in turn, separates the OneStopEnglish levels poorly (rare-term density \num{O-rho-rare_term_density}): the editors keep the news vocabulary and simplify the syntax. The corpora also differ in genre and length, so we do not attribute the whole difference to LLM generation.
+
+\section{Error Analysis}
+\label{sec:errors}
+
+\input{tables/errors}
+
+On dev, we read the union of the 50 worst perceived-level errors of five representative measures (\num{ea-P-total} texts) and the 12 worst intended-level errors per measure on G (\num{ea-G-total} texts), together with the annotators' justifications released with P, and sorted them into categories (Table~\ref{tab:errors}).
+
+\paragraph{Perceived level.} The largest category (\num{ea-P-undefined_terms} texts) is \emph{undefined technical terms}: texts perceived as Graduate because they name concepts without explaining them (``Pauli Exclusion Principle'', ``haploid'', ``Kirchhoff's Current Law''), which every measure except the LLM judge places at High School. Justifications confirm the cue (``Terms such as free electron, atoms \dots\ would require college level chemistry''). The second category (\num{ea-P-familiar_vocab}) is the mirror image: \emph{familiar or explained vocabulary} that the measures count as hard (``osteoporosis, which makes bones fragile''; ``savannah''; ``it uses the word zeitgeist but promptly explains the meaning''). Terminology thus matters to readers, but only when it is not explained, which a frequency list cannot see; our undefined-term density tries to capture this, with limited success, because regular expressions find few definitions. Sentence-based formulas fail on long sentences of everyday words and on short sentences carrying a technical concept (the Magnus effect, a secant line). Some judgments rest on depth or topic rather than wording (``Difficult subject''), and lists cut both ways: one annotator read bullet points as ``a casual overview'', another a numbered list as ``a research paper''.
+
+\paragraph{Intended level.} On G, \num{ea-G-r1} of the \num{ea-G-total} worst errors are R1-Distill texts, almost all written for Elementary readers but full of abstract academic register (``a multifaceted interplay of factors'') and bold numbered lists. In \num{ea-G-plausible} of the \num{ea-G-total} cases the measure's verdict is plausible on reading: the generator, not the measure, missed the target. This is why the intended level cannot serve as ground truth for evaluating measures, and why the perceived level is our primary criterion.
+
+\section{Discussion}
+
+Our hypothesis held in one respect: measures disagree on the generators, so a single formula is not a safe yardstick for comparing systems. It failed in the other: generators did not reach lower levels by shortening sentences while keeping technical content. They mainly change the amount they write and the words they use, and readers react to both, in particular to unexplained terms. Formulas that weight sentence length are therefore the least suitable for LLM explanations, although they remain adequate on human-simplified text. For evaluating reading-level control we recommend (i) reporting length-controlled correlations alongside raw ones, since length explains much of any measure's apparent success; (ii) using vocabulary and terminology measures, or a learned combination calibrated to human judgments, rather than sentence-based formulas; and (iii) validating against perceived rather than intended levels.
+
+\section{Limitations}
+
+The perceived labels cover one generator (GPT-4), are the majority of three crowd annotators, and amount to 360 test texts, so many differences between measures are within the bootstrap intervals; a human ranking of generators was not possible. We planned to check our understanding of the labels by annotating 100 train and dev explanations ourselves and computing weighted Cohen's $\kappa$; the blind sheets and script are in the repository. \todo{add the two annotators' $\kappa$ (between us and against the released labels) once the sheets are filled, or remove this sentence.} The LLM judge is a single 4-bit quantized model, from the same family as one of the generators, and covers only a subset of G. We used our own $G^2$ termhood instead of the Termolator. OneStopEnglish differs from ELI-Why in genre and text length. Finally, the error categories were assigned by a single coder (see Acknowledgments) and not double-coded, so they are indicative only.
+
+\section*{Acknowledgments}
+We used an AI assistant (Claude) for parts of the implementation, for coding the error categories in Section~\ref{sec:errors}, and for drafting this paper.
+
+\bibliography{custom}
+
+\end{document}

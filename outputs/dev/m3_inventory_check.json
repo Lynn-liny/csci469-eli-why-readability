@@ -1,0 +1,94 @@
+[
+ {
+  "filter": "familiar-word filter",
+  "source": "P-train",
+  "terms": 41,
+  "term_density": {
+   "P_perceived_rho": 0.3572720813421582,
+   "P_perceived_rho_given_length": 0.1752486890224001,
+   "G_intended_rho": 0.358094872935721,
+   "G_intended_rho_given_length": 0.20566398015957096
+  },
+  "rare_term_density": {
+   "P_perceived_rho": 0.4913605264516846,
+   "P_perceived_rho_given_length": 0.3462155110992253,
+   "G_intended_rho": 0.4309848658667389,
+   "G_intended_rho_given_length": 0.3066037222983952
+  },
+  "undefined_term_density": {
+   "P_perceived_rho": 0.4729685241783502,
+   "P_perceived_rho_given_length": 0.31810516458347743,
+   "G_intended_rho": 0.426037256063322,
+   "G_intended_rho_given_length": 0.3038483915584724
+  }
+ },
+ {
+  "filter": "familiar-word filter",
+  "source": "G-train",
+  "terms": 849,
+  "term_density": {
+   "P_perceived_rho": 0.3285098671951156,
+   "P_perceived_rho_given_length": 0.10748050976903004,
+   "G_intended_rho": 0.3987151298177198,
+   "G_intended_rho_given_length": 0.298456407742829
+  },
+  "rare_term_density": {
+   "P_perceived_rho": 0.4078614045342482,
+   "P_perceived_rho_given_length": 0.19745329098061457,
+   "G_intended_rho": 0.4418515227142817,
+   "G_intended_rho_given_length": 0.34363156600565403
+  },
+  "undefined_term_density": {
+   "P_perceived_rho": 0.35236827762181333,
+   "P_perceived_rho_given_length": 0.1435072741733097,
+   "G_intended_rho": 0.41787015653602155,
+   "G_intended_rho_given_length": 0.3421163423030596
+  }
+ },
+ {
+  "filter": "no filter",
+  "source": "P-train",
+  "terms": 46,
+  "term_density": {
+   "P_perceived_rho": 0.3409733801651729,
+   "P_perceived_rho_given_length": 0.16045548315789546,
+   "G_intended_rho": 0.4066541253269176,
+   "G_intended_rho_given_length": 0.2538734408634107
+  },
+  "rare_term_density": {
+   "P_perceived_rho": 0.4763163208608899,
+   "P_perceived_rho_given_length": 0.32807756143762745,
+   "G_intended_rho": 0.4604484577300641,
+   "G_intended_rho_given_length": 0.33001817859997684
+  },
+  "undefined_term_density": {
+   "P_perceived_rho": 0.4629254064273017,
+   "P_perceived_rho_given_length": 0.30570440116180075,
+   "G_intended_rho": 0.45675206166051574,
+   "G_intended_rho_given_length": 0.32957320805138784
+  }
+ },
+ {
+  "filter": "no filter",
+  "source": "G-train",
+  "terms": 948,
+  "term_density": {
+   "P_perceived_rho": 0.2687379725909556,
+   "P_perceived_rho_given_length": 0.05087697037366771,
+   "G_intended_rho": 0.39308195579809424,
+   "G_intended_rho_given_length": 0.27479796166681814
+  },
+  "rare_term_density": {
+   "P_perceived_rho": 0.3479376598585617,
+   "P_perceived_rho_given_length": 0.13407853186562077,
+   "G_intended_rho": 0.433699271729927,
+   "G_intended_rho_given_length": 0.3171318947429608
+  },
+  "undefined_term_density": {
+   "P_perceived_rho": 0.291855331831429,
+   "P_perceived_rho_given_length": 0.08569923661231618,
+   "G_intended_rho": 0.4048651652019623,
+   "G_intended_rho_given_length": 0.31595122714905477
+  }
+ }
+]

@@ -39,7 +39,7 @@ SHORT = {"Elementary": "E", "High School": "H", "Graduate": "G"}
 KEY_MEASURES = ("word_count", "flesch_kincaid", "flesch_reading_ease", "dale_chall", "smog",
                 "mean_sentence_length", "rare_word_share", "parse_depth",
                 "rare_term_density", "undefined_term_density", "m4_logreg", "m4_logreg_len",
-                "unigram_lm", "llm_judge")
+                "unigram_lm", "llm_judge", "llm_judge_cal")
 
 
 # ---- core: predictions of one measure ---------------------------------------------
@@ -66,6 +66,8 @@ def predictions(name, target, train, evaluated, table, calibration_rows=None,
         pred = np.array([table[r["id"]].get(col + ":pred", -1) for r in evaluated])
     else:
         fit = [r for r in cal_rows if col in table[r["id"]]]
+        if len(fit) < 30:  # e.g. the calibrated LLM judge before it has run on train
+            return score, np.zeros(len(evaluated), dtype=int), np.zeros(len(evaluated), dtype=bool)
         fitter = ev.fit_cutoffs if method == "accuracy" else ev.fit_quantile_cutoffs
         cutoffs = fitter([sign * table[r["id"]][col] for r in fit], [r[cal_target] for r in fit])
         pred = ev.predict(np.nan_to_num(score), cutoffs)
@@ -154,6 +156,8 @@ def ordering_table(evaluated, table, names, title, by=None, target="intended"):
         f" {k or 'all'}: adjacent | distant | fully ordered |" for k in keys)
     lines += [header, "| --- | --- |" + " ---: | ---: | ---: |" * len(keys)]
     for name in names:
+        if name == "llm_judge_cal":  # same score as llm_judge; ordering needs no cutoffs
+            continue
         col = measures.column(name, target)
         easier = MEASURES[name][1]
         cells = []
@@ -182,7 +186,7 @@ def perceived_pairs_table(evaluated, table, names):
     gold = [r["perceived"] for r in evaluated]
     for name in names:
         col = measures.column(name, "perceived")
-        if any(col not in table[r["id"]] for r in evaluated):
+        if name == "llm_judge_cal" or any(col not in table[r["id"]] for r in evaluated):
             continue
         easier = MEASURES[name][1]
         score = [(-1 if easier else 1) * table[r["id"]][col] for r in evaluated]

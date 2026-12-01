@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+ & \multicolumn{2}{c}{\textbf{P perceived}} & \textbf{G intended} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-4}
+Category & too easy & too hard & texts \\
+\midrule
+Undefined technical terms & 36 & 0 & 4 \\
+Abstract academic register & 8 & 0 & 21 \\
+Familiar or explained vocabulary & 0 & 20 & 1 \\
+Lists and formatting & 1 & 1 & 13 \\
+Long sentences, common words & 0 & 5 & 4 \\
+Other & 1 & 2 & 4 \\
+Short sentences, technical content & 4 & 0 & 0 \\
+Depth of detail or topic & 2 & 1 & 0 \\
+Long text, plain words & 0 & 3 & 0 \\
+Questionable label & 1 & 0 & 0 \\
+Analogies & 0 & 1 & 0 \\
+\midrule
+Texts & \multicolumn{2}{c}{86} & 47 \\
+\bottomrule
+\end{tabular}
+}
+\caption{Manual categories of the worst dev errors of five measures (word count, Flesch--Kincaid, Dale--Chall, rare-term density, LogReg + length). P: union of each measure's 50 worst texts, by the direction most of the measures erred in. G: union of each measure's 12 worst texts.}
+\label{tab:errors}
+\end{table}

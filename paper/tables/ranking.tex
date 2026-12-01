@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrlr}
+\toprule
+Measure & GPT-4 & Llama-3.2-3B & Qwen2.5-14B & R1-Distill-8B & Ranking (best first) & $P(\text{top})$ \\
+\midrule
+Word count & 59 (61/79/36) & 68 (90/51/64) & 39 (92/24/0) & 42 (62/44/20) & Lla $>$ GPT $>$ R1 $>$ Qwe & 1.00 \\
+Flesch--Kincaid & 49 (50/70/27) & 52 (62/55/39) & 57 (65/63/44) & 33 (9/55/36) & Qwe $>$ Lla $>$ GPT $>$ R1 & 0.99 \\
+Flesch Reading Ease & 50 (46/75/29) & 52 (69/62/25) & 56 (62/65/42) & 37 (11/56/44) & Qwe $>$ Lla $>$ GPT $>$ R1 & 0.99 \\
+Dale--Chall & 52 (55/70/31) & 53 (74/60/25) & 55 (69/60/36) & 39 (8/55/53) & Qwe $>$ Lla $>$ GPT $>$ R1 & 0.80 \\
+SMOG & 48 (47/72/24) & 55 (67/58/42) & 55 (62/62/42) & 34 (11/55/37) & Lla $>$ Qwe $>$ GPT $>$ R1 & 0.56 \\
+Sentence length & 38 (34/61/20) & 43 (28/59/43) & 40 (32/58/30) & 30 (23/52/15) & Lla $>$ Qwe $>$ GPT $>$ R1 & 0.92 \\
+Rare-word share & 47 (46/71/23) & 44 (52/60/19) & 44 (55/59/19) & 37 (22/66/25) & GPT $>$ Qwe $>$ Lla $>$ R1 & 0.87 \\
+Parse depth & 37 (31/57/21) & 43 (31/48/51) & 42 (29/53/44) & 30 (22/49/18) & Lla $>$ Qwe $>$ GPT $>$ R1 & 0.75 \\
+Rare-term density & 49 (38/61/47) & 54 (58/64/40) & 51 (55/60/39) & 41 (18/57/48) & Lla $>$ Qwe $>$ GPT $>$ R1 & 0.88 \\
+Undefined-term density & 49 (38/63/45) & 54 (61/66/35) & 52 (58/59/39) & 40 (18/58/42) & Lla $>$ Qwe $>$ GPT $>$ R1 & 0.77 \\
+Unigram LM ratio & 49 (53/65/28) & 52 (72/52/31) & 52 (72/53/31) & 37 (21/58/32) & Qwe $>$ Lla $>$ GPT $>$ R1 & 0.55 \\
+LogReg (M1--M3) & 57 (63/70/39) & 56 (73/63/33) & 56 (70/66/33) & 38 (9/63/42) & GPT $>$ Lla $>$ Qwe $>$ R1 & 0.56 \\
+LogReg + length & 64 (68/82/43) & 68 (85/67/50) & 51 (85/57/11) & 40 (16/75/28) & Lla $>$ GPT $>$ Qwe $>$ R1 & 0.95 \\
+\bottomrule
+\end{tabular}
+\caption{Level-control success per generator on G dev as estimated by each measure: share of texts whose predicted level equals the intended level (in brackets: on texts written for Elementary/High School/Graduate readers). Cutoffs reproduce the perceived-level proportions of P-train (human calibration). $P(\text{top})$: bootstrap probability that the top generator is ranked first. }
+\label{tab:ranking}
+\end{table*}

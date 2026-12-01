@@ -79,7 +79,7 @@
 | m4_logreg | M4 | 0.844 | 0.975 | 0.688 |
 | m4_logreg_len | M4 | 0.919 | 1.000 | 0.838 |
 | unigram_lm | M4 | 0.831 | 0.950 | 0.675 |
-| llm_judge | LLM | 0.912 | 1.000 | 0.824 |
+| llm_judge | LLM | 0.906 | 0.988 | 0.825 |
 
 ### Same-question pairs with different perceived levels (P)
 
@@ -111,6 +111,7 @@
 | m4_logreg | M4 | 0.763 | 1.000 |
 | m4_logreg_len | M4 | 0.814 | 1.000 |
 | unigram_lm | M4 | 0.746 | 0.952 |
+| llm_judge | LLM | 0.814 | 1.000 |
 
 Pairs: 118 adjacent, 21 distant.
 

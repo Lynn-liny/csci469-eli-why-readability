@@ -4,3 +4,8 @@ __pycache__/
 m0_outputs/
 models/
 outputs/scores/
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
