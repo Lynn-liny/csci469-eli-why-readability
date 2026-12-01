@@ -14,7 +14,9 @@ PRES = {'m0_majority':'Majority', 'm0_word_count':'Word count', 'flesch_reading_
         'pos_pronoun':'Pronoun share','pos_prep':'Preposition share','mean_noun_chunk_length':'Noun-chunk length',
         'noun_chunk_token_share':'Noun-chunk coverage','term_density':'Term density','defined_term_ratio':'Defined-term ratio',
         'undefined_term_density':'Undefined-term density', 'm4_formulas':'Logit: formulas','m4_add_linguistic':'+ linguistic',
-        'm4_add_terminology':'+ terminology', 'judge':'SmolLM2 judge'}
+        'm4_add_terminology':'+ terminology', 'judge':'SmolLM2 judge',
+        'judge_llama_direct':'Llama-3.1-8B judge', 'judge_llama_calibrated':'+ train cutoffs'}
+JUDGES = ('judge','judge_llama_direct','judge_llama_calibrated')
 M1 = ('flesch_reading_ease','flesch_kincaid','dale_chall','smog','coleman_liau','ari')
 M3 = ('term_density','defined_term_ratio','undefined_term_density')
 BASE = ('m0_majority','m0_word_count','m4_formulas','m4_add_linguistic','m4_add_terminology')
@@ -37,7 +39,7 @@ def main():
     dev = m.query("split == 'dev' and target == 'perceived'").set_index('measure')
     test = m.query("split == 'test' and target == 'perceived'").set_index('measure')
     best_formula = dev.loc[list(M1)].macro_f1.idxmax()
-    best_ling = dev.loc[[k for k in PRES if k not in M1+M3+BASE and k!='judge']].macro_f1.idxmax()
+    best_ling = dev.loc[[k for k in PRES if k not in M1+M3+BASE+JUDGES]].macro_f1.idxmax()
     best_term = dev.loc[list(M3)].macro_f1.idxmax()
     selected = [*BASE[:2],best_formula,best_ling,best_term,*BASE[2:]]
     measures = [(n,test.loc[n]) for n in selected]
@@ -45,8 +47,30 @@ def main():
     if judge_path.exists():
         j=json.loads(judge_path.read_text())['perceived']
         measures.append(('judge',type('Judge',(),j)))
-    end_table('table_human.tex', 'Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. MAE is in ordinal levels.', 'lrrrr',
-              ['Measure','Acc.','F1','MAE',r'$\rho$'], [(PRES[n],f(r.accuracy),f(r.macro_f1),f(r.ordinal_mae),f(r.spearman)) for n,r in measures])
+    # From robustness_analyses.py: the Llama-3.1-8B judge and
+    # Spearman rho after partialling out word count.
+    extra = ROOT/'robustness_results'
+    llama_path = extra/'judge_llama_metrics.json'
+    if llama_path.exists():
+        j=json.loads(llama_path.read_text())
+        measures += [('judge_llama_direct',type('Judge',(),j['direct'])),('judge_llama_calibrated',type('Judge',(),j['calibrated']))]
+    partial = {}
+    if (extra/'length_controlled_rho.csv').exists():
+        partial = pd.read_csv(extra/'length_controlled_rho.csv').set_index('measure').rho_controlling_word_count.to_dict()
+        partial.update(judge=partial.get('judge_smollm2'),judge_llama_direct=partial.get('judge_llama'),
+                       judge_llama_calibrated=partial.get('judge_llama'))
+    cols, header = 'lrrrr', ['Measure','Acc.','F1','MAE',r'$\rho$']
+    cap = 'Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. MAE is in ordinal levels.'
+    if partial:
+        cols, header = cols+'r', header+[r'$\rho_{\mid\mathrm{len}}$']
+        cap += r' $\rho_{\mid\mathrm{len}}$: Spearman $\rho$ after partialling out word count. Both judge rows of Llama-3.1-8B share one score, its expected level; the second applies two cutoffs fit on 300 training explanations.'
+    rows = []
+    for n,r in measures:
+        row = [PRES[n],f(r.accuracy),f(r.macro_f1),f(r.ordinal_mae),f(r.spearman)]
+        if partial:
+            row.append(f(partial.get(n)))
+        rows.append(row)
+    end_table('table_human.tex', cap, cols, header, rows)
     r = pd.read_csv(out/'ranking.csv').query("split == 'test' and scope == 'all_models'").pivot(index='measure',columns='generator',values='success')
     ords = pd.read_csv(out/'ordering.csv').query("split == 'test'").groupby('measure').strict_order_rate.mean()
     ran = [selected[1],best_formula,best_term,*BASE[2:]]

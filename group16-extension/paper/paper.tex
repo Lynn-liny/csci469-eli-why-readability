@@ -13,10 +13,11 @@
 \author{Mark Zhang \quad Charlie He \quad Tony Dong \quad Lynn He\\[2pt]\small CSCI-UA 0469 Natural Language Processing \enspace $\cdot$ \enspace Group 16}
 \date{}
 \input{results_generated.tex}
+\input{robustness_generated.tex}
 \begin{document}
 \maketitle
 \begin{abstract}
-We test whether readability methods recover the educational background readers perceive in an explanation, rather than merely its requested audience. We compare length, six readability formulas, lexical and syntactic features, a train-only terminology inventory, supervised feature combinations, and a fixed-prompt model comparator. Evaluation uses 14,400 audience-conditioned explanations, with published human labels for 1,200 GPT-4 explanations. All model development and evaluation are separated by question. \abstractresult{} We report four-generator rankings only for agreement with the intended audience because the published human reference does not cover all generators.
+We test whether readability methods recover the educational background readers perceive in an explanation, rather than merely its requested audience. We compare length, six readability formulas, lexical and syntactic features, a train-only terminology inventory, supervised feature combinations, and two fixed-prompt LLM judges. Evaluation uses 14,400 audience-conditioned explanations, with published human labels for 1,200 GPT-4 explanations. All model development and evaluation are separated by question. \abstractresult{} We report four-generator rankings only for agreement with the intended audience because the published human reference does not cover all generators.
 \end{abstract}
 
 \section{Introduction}
@@ -43,8 +44,10 @@ Feng et al. \cite{feng} and Vajjala and Meurers \cite{vajjala} study features be
 
 \textbf{M4} uses regularized multinomial logistic regression. The M1, M1+M2 and M1+M2+M3 ablations distinguish the incremental contribution of lexical/syntactic and terminology features from the effect of combining predictors. Scaling and fitting use training data and development macro-F1 selects regularization. Each one-dimensional measure is calibrated with two ordered thresholds on training labels. \judgemethod{}
 
+As a second comparator, we use Llama-3.1-8B-Instruct \cite{llama3} (4-bit Q4\_K\_M quantization, CPU) with a prompt written and frozen before any output was seen. Unlike the SmolLM2 prompt, it shows the question along with the explanation and the three ELI-Why background definitions; it never shows the intended level, a label or the generator. We read the next-token probabilities of the three answer letters. The most probable letter is the direct answer. The expected level $\sum_k k\,p_k$ is a score that receives two accuracy-maximizing cutoffs, the rule used for single features, fit on 300 training explanations (100 questions).
+
 \section{Results}
-We report accuracy, macro-F1 across the three levels, mean absolute ordinal error (MAE), and Spearman correlation between continuous scores and ordinal labels. Strict ordering counts a question-generator triple only when the scores for its elementary, high-school, and graduate variants are strictly increasing. We compare generator rankings by Kendall's $\tau_b$ and resample complete question clusters for uncertainty. Tables compare representative methods selected on development data, while machine-readable outputs preserve all measures.
+We report accuracy, macro-F1 across the three levels, mean absolute ordinal error (MAE), and Spearman correlation between continuous scores and ordinal labels. Strict ordering counts a question-generator triple only when the scores for its elementary, high-school, and graduate variants are strictly increasing. We compare generator rankings by Kendall's $\tau_b$ and resample complete question clusters for uncertainty. Tables compare representative methods selected on development data, while machine-readable outputs preserve all measures. The length-controlled correlations, generator profiles and the calibration check in Section~5.2 were computed after the one-time test evaluation; they change no frozen measure or decision rule and are reported as descriptive robustness analyses.
 
 \subsection{Agreement with human-perceived level}
 \humanresult{}
@@ -52,15 +55,29 @@ We report accuracy, macro-F1 across the three levels, mean absolute ordinal erro
 
 \paragraph{Original code as a comparison.} We also run the team's frozen evaluator at commit \chem{6069059} with its original tokenization, cutoffs and cross-fitted term inventory. On the same perceived test rows, SMOG achieved the highest accuracy (.675), Flesch--Kincaid the highest macro-F1 (.491), and word count the highest Spearman correlation (.590). This reproduction and the extension use different implementations, so their scores are not interchangeable.
 
+\paragraph{Signal beyond length.} Word count alone ranks the explanations almost as well as the full model, so Table~1 also reports each score's correlation with the perceived level after partialling out word count ($\rho_{\mid\mathrm{len}}$). The six formulas retain \robRhoLenFormulasLow--\robRhoLenFormulasHigh{} (Flesch--Kincaid \robRhoLenFK, 95\% CI \robRhoLenFKCI), the logistic models \robRhoLenMfull, and term density \robRhoLenTerm. The Llama judge's expected level retains the most, \robRhoLenJudge{} (\robRhoLenJudgeCI), although it also correlates \robRhoJudgeWithWC{} with word count, and its advantage over Flesch--Kincaid is not distinguishable from zero (paired CI \robRhoLenJudgeMinusFKCI). The SmolLM2 judge retains none (\robRhoLenSmol). What any of these measures adds beyond length is modest.
+
 \subsection{Intended level and generator rankings}
 \intendedresult{}
 \input{table_ranks.tex}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure_profiles.pdf}
+\caption{Mean length, sentence length and rare-word share of all 14,400 ELI-Why explanations by generator and requested level (E, H, G). Dashed: the elementary, intermediate and advanced OneStopEnglish editions (567 texts), whose mean length of \robProfOseWordsE--\robProfOseWordsA{} words is outside the first panel. No human label is used.}
+\label{fig:profiles}
+\end{figure*}
+
+\paragraph{What the generators change.} Figure~\ref{fig:profiles} profiles all 14,400 explanations by requested level. From elementary to graduate prompts, every generator lengthens its answers, by \robWordsGrowthLow--\robWordsGrowthHigh\%. GPT-4, Llama and Qwen also raise the share of words outside the 5,000 most frequent by \robRareRiseThreeLow--\robRareRiseThreeHigh{} points, and DeepSeek, which starts high, by \robRareRiseRone. Mean sentence length changes by only \robWpsChangeLow{} to \robWpsChangeHigh{} words, against \robWpsChangeOse{} between the elementary and advanced OneStopEnglish editions, whose editors in turn change the rare-word share by only \robRareRiseOse{} points. On the held-out sets, words per sentence strictly orders the three requested versions in \robOrderWpsG\% of question--generator triples (chance is 16.7\%) but in \robOrderWpsOSE\% of OneStopEnglish article triples. Its correlation with the level is \robRhoWpsG{} (95\% CI \robRhoWpsGCI) against \robRhoWpsOSE{} (\robRhoWpsOSECI), and \robRhoWpsP{} (\robRhoWpsPCI) with the perceived level of GPT-4 explanations. Part of this gap reflects the noisier sentence-length average of short texts. Consistent with it, Flesch--Kincaid strictly orders all OneStopEnglish article triples but only \robOrderFKG\% of question--generator triples, fewer than word count (\robOrderWCG\%).
+
+\elementarybias{}
 
 \subsection{Control and annotation pilot}\label{sec:pilot}
 \controlresult{}
 
 We checked 100 GPT-4 explanations from 83 questions against the released labels (71 training, 29 development, none held out). Sheet A was reviewed by one group member and checked with AI assistance, so its agreement with AI is not an independent human reliability estimate. Sheet B was labeled blind by a second group member from the guideline and the explanations alone. An AI-only reference, made in two item batches with question and explanation only, is reported separately. Against the published majority, A agreed on 67\% of items ($\kappa_w=.522$), the human B on 69\% ($\kappa_w=.543$, question-bootstrap 95\% CI [.416, .650]), and the AI reference on 56\% ($\kappa_w=.369$). Quadratic weighting penalizes two-level errors more than adjacent errors. B placed 36 items at elementary and only 3 at graduate, versus 31 and 11 in the published labels, and marked 25 items as unsure between adjacent levels. Like the automatic measures, the second annotator rarely assigns graduate, so graduate recall is hard for a human reader as well. B agreed with the intended level on only 52\% of items ($\kappa_w=.487$), which confirms that perceived and intended level differ. % TODO: add A vs B (human--human) once Lynn's reviewed Sheet A export is in the repository: python annotation_sheet_b.py --a <sheet_A.csv>
 Human--human agreement between A and B will be added once the reviewed A labels are exported. These are pilot diagnostics and do not replace the held-out benchmark.
+
 
 \section{Error analysis}\label{sec:errors}
 We coded every development error of the full feature model on the perceived target, 100 of 240 explanations, and did not open any test item. Each error received one primary code (Table~\ref{tab:errors}), based on the explanation and the released annotator justifications. First-pass codes were drafted with AI assistance. One author then reviewed all 100. That author kept 85 codes, changed 7, and marked 8 as uncertain, for which the drafted code is retained. The codebook and a script that restores the texts are in \chem{error\_analysis/}. Of the 100 errors, 64 under-call the published level and 36 over-call it. Seventy-one are also errors for both word count and Flesch--Kincaid, so most are not specific to the feature model.
@@ -74,9 +91,9 @@ We coded every development error of the full feature model on the perceived targ
 \input{table_errors.tex}
 
 \section{Discussion and limitations}
-Our study separates three claims that are easily conflated: whether the text changes with a prompt, whether a tool recognizes the prompt level, and whether a reader perceives the explanation as appropriate. A useful audit should report human-label performance and class-specific errors before using a score to declare a generator successful. Our direct comparison with an LLM judge does not establish an upper bound. A shared training distribution or model family could influence ratings, even if the judge does not see the generator name. In this design, however, the human labels only test GPT-4 outputs, so they do not identify a cross-generator judge preference. A follow-up should label a balanced sample from all four generators independently and evaluate multiple judge families on the same items.
+Our study separates three claims that are easily conflated: whether the text changes with a prompt, whether a tool recognizes the prompt level, and whether a reader perceives the explanation as appropriate. A useful audit should report human-label performance and class-specific errors before using a score to declare a generator successful. Our comparisons with two fixed-prompt LLM judges do not establish an upper bound. The 8B judge's direct answers collapse to the majority class, and its score becomes competitive only with cutoffs fit to human labels. A shared training distribution or model family could influence ratings, even if the judge does not see the generator name. In this design, however, the human labels only test GPT-4 outputs, so they do not identify a cross-generator judge preference. A follow-up should label a balanced sample from all four generators independently and evaluate multiple judge families on the same items.
 
-Elementary-level success based only on intended labels can be inflated by any elementary prediction, regardless of the released label. Comparing paired predicted and perceived elementary rates avoids that interpretation.
+Elementary-level success based only on intended labels can be inflated by any elementary prediction, regardless of the released label. Comparing paired predicted and perceived elementary rates avoids that interpretation. Estimated success rates also depend on the decision rule. Accuracy-maximizing cutoffs understate GPT-4's success for every formula, and distribution-matched cutoffs overstate it for word count, so an audit should report its rule together with the rate.
 
 The human benchmark reflects majority ratings from the released study, not assessments of comprehension by prospective learners. Our main sample deliberately retains all annotated questions, and its design does not make the perceived subset representative of all generators. The terminology inventory is learned from intended graduate versus elementary text, so some terms may capture style, topic, or generator habits rather than required knowledge. The control is useful for reliability across corpora only in a descriptive sense. \finalresult{}
 
@@ -84,7 +101,7 @@ The human benchmark reflects majority ratings from the released study, not asses
 % DRAFT: every member should confirm or correct their own line before submission.
 \textbf{Mark Zhang:} [to be filled in by Mark]. \textbf{Charlie He:} [to be filled in by Charlie]. \textbf{Tony Dong:} the shared evaluation harness (data loading, the seed-469 question split, metrics including length-controlled $\rho$), SMOG and Coleman--Liau with the \chem{textstat} check, the M2 feature set, the M3 terminology inventory, development error triage, within-question ordering with bootstrap intervals, the annotation kit and the one-time test script (repository PR~\#1); the blind Sheet B annotation; the manual error analysis in Section~\ref{sec:errors}. \textbf{Lynn He:} the majority and word-count baselines and the Flesch--Kincaid, Reading Ease, ARI and Dale--Chall implementations; Sheet A labels; coordination of the evaluation package, including the full-corpus extension, the OneStopEnglish control, the fixed-prompt judge and the paper and talk drafts. AI coding and writing assistants were used throughout, and they produced the separately labeled B reference. All reported numbers come from the archived scripts. We acknowledge the ELI-Why study participants and the editors who produced the OneStopEnglish materials.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{10}
 \bibitem{joshi} Brihi Joshi et al. 2025. ELI-Why: Evaluating the Pedagogical Utility of Language Model Explanations. \emph{Findings of ACL}. \url{https://aclanthology.org/2025.findings-acl.1306/}
 \bibitem{feng} Lijun Feng, Martin Jansche, Matt Huenerfauth, and No\'{e}mie Elhadad. 2010. A Comparison of Features for Automatic Readability Assessment. \emph{COLING}. \url{https://aclanthology.org/C10-2032/}
 \bibitem{vajjala} Sowmya Vajjala and Detmar Meurers. 2012. On Improving the Accuracy of Readability Classification using Insights from Second Language Acquisition. \emph{BEA}. \url{https://aclanthology.org/W12-2019/}
@@ -93,6 +110,7 @@ The human benchmark reflects majority ratings from the released study, not asses
 \bibitem{ose} Sowmya Vajjala and Ivana Lu\v{c}i\'{c}. 2018. OneStopEnglish Corpus: A New Corpus for Automatic Readability Assessment and Text Simplification. \emph{BEA}. \url{https://aclanthology.org/W18-0535/}
 \bibitem{rubric} Helia Hashemi et al. 2024. LLM-Rubric: A Multidimensional, Calibrated Approach to Automated Evaluation of Natural Language Texts. \emph{ACL}. \url{https://aclanthology.org/2024.acl-long.745/}
 \bibitem{smol} Loubna Ben Allal et al. 2025. SmolLM2: When Smol Goes Big --- Data-Centric Training of a Fully Open Small Language Model. \emph{COLM}. \url{https://openreview.net/pdf?id=3JiCl2A14H}
+\bibitem{llama3} Llama Team, AI @ Meta. 2024. The Llama 3 Herd of Models. \emph{arXiv:2407.21783}. \url{https://arxiv.org/abs/2407.21783}
 \bibitem{selfpref} Arjun Panickssery, Samuel R. Bowman, and Shi Feng. 2024. LLM Evaluators Recognize and Favor Their Own Generations. \emph{NeurIPS}. \url{https://proceedings.neurips.cc/paper_files/paper/2024/hash/7f1f0218e45f5414c79c0679633e47bc-Abstract-Conference.html}
 \end{thebibliography}
 \end{document}
