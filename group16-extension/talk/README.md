@@ -24,11 +24,21 @@ It preserves existing output files. To rebuild without overwriting, set
 
 ## Added slides
 
-`build_talk.mjs` needs a presentation toolkit that is not part of this package. After building, add the results of `robustness_analyses.py` to the built deck with python-pptx (`pip install python-pptx matplotlib`). From the package root:
+`build_talk.mjs` needs a presentation toolkit that is not part of this package. After building, finish the deck with python-pptx (`pip install python-pptx matplotlib`). From the package root:
 
 ```bash
-python talk/add_robustness_slides.py --input talk/output/Group16_ELI-Why_Talk.pptx \
+python talk/finalize_talk.py --input talk/output/Group16_ELI-Why_Talk.pptx \
   --output deliverables/Group16_ELI-Why_Talk.pptx
 ```
 
-It adds two Llama-3.1-8B judge rows to the results table (slide 4), inserts slide 6 on generator profiles, sentence length and proportion-matched calibration, and qualifies the elementary takeaway and the judge note on the closing slide. Every number comes from `robustness_results/`. The script copies the styles of the existing slides and refuses a deck that already has the new slide.
+The script turns the seven built slides into the nine-slide deliverable:
+
+- slide 1: the title is set at 46 pt so it fits its box in two lines;
+- slide 4: two Llama-3.1-8B judge rows in the results table;
+- slide 6 (new): generator profiles, sentence length and the cutoff-rule check;
+- slide 7: the pilot table reports the human Sheet B and the AI-only reference separately;
+- slide 8 (new): the manual error analysis;
+- slide 9: the elementary takeaway is qualified by decision rule and the note names both judges;
+- speaker-note source paths point to this package's folder.
+
+Numbers come from `robustness_results/`, `results/annotation/` and `error_analysis/`. The script copies the styles of the existing slides and refuses a deck that already has the new slides.

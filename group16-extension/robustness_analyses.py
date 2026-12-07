@@ -29,6 +29,12 @@ for the numbers the paper cites) and paper/figure_profiles.pdf.
 5. Llama-3.1-8B judge: the direct answer, and its expected level with
    accuracy-maximizing cutoffs fit on its 300 training-split outputs, scored
    with this package's metrics and question bootstrap.
+6. Supporting statistics for numbers the paper's text cites, read from the
+   archived outputs: paired intervals that extend the archived ablations (word
+   count vs. the full model, the terminology gain by domain, and the full vs.
+   formula-only model on OneStopEnglish) with the archive's 500 replicates,
+   adjacent- vs. two-level error rates, per-generator ordering, and the
+   generator each measure ranks first.
 
 Training-split scores for (4) come from refitting the features and models
 with experiment.define_predictors, exactly as experiment.py does. The script
@@ -49,6 +55,7 @@ import experiment as ex
 from features import featurize, learn_terms, load_language_resources, term_features
 
 ROOT = Path(__file__).resolve().parent
+ARCHIVE_BOOTSTRAP = 500  # replicates behind the archived paired intervals (experiment.py's default)
 LEVELS = ("Elementary", "High School", "Graduate")
 GEN_ORDER = ("GPT-4", "Llama-3.2", "Qwen-2.5", "R1-Distilled-Llama")
 GEN_LABEL = {"GPT-4": "GPT-4", "Llama-3.2": "Llama-3.2-3B", "Qwen-2.5": "Qwen2.5-14B",
@@ -204,7 +211,7 @@ def profile_figure(prof, ose, path):
     fig.legend(handles, labels, loc="lower center", ncol=5, frameon=False, fontsize=7, bbox_to_anchor=(.5, -.04),
                handlelength=1.8, columnspacing=1.2)
     fig.tight_layout(rect=(0, .1, 1, 1), w_pad=1.2)
-    fig.savefig(path, bbox_inches="tight")
+    fig.savefig(path, bbox_inches="tight", metadata={"CreationDate": None})  # byte-stable across runs
     plt.close(fig)
 
 
@@ -213,6 +220,7 @@ def main():
     parser.add_argument("--input", type=Path, default=ROOT / "data/eli_why_1200q.jsonl")
     parser.add_argument("--control", type=Path, default=ROOT / "data/onestopenglish_189q.jsonl")
     parser.add_argument("--archived", type=Path, default=ROOT / "main_results")
+    parser.add_argument("--control-archived", type=Path, default=ROOT / "control_results")
     parser.add_argument("--judge", type=Path, default=ROOT / "judge_llama/judge_predictions.csv")
     parser.add_argument("--smollm2", type=Path, default=ROOT / "judge_results/judge_predictions.csv")
     parser.add_argument("--out", type=Path, default=ROOT / "robustness_results")
@@ -412,6 +420,7 @@ def main():
     macros["elemPropFormulasLow"], macros["elemPropFormulasHigh"] = pct(min(props)), pct(max(props))
     succ = [pick.loc[(f, "proportion_matched"), "success_minus_human"] for f in formulas]
     macros["succPropFormulasLow"], macros["succPropFormulasHigh"] = pts(min(succ)), pts(max(succ))
+    macros["succPropFormulasAbs"] = pts(max(abs(v) for v in succ), sign=False)
     acc = [pick.loc[(f, "accuracy_max"), "success_minus_human"] for f in formulas]
     macros["succAccFormulasAbsLow"], macros["succAccFormulasAbsHigh"] = pts(-max(acc), False), pts(-min(acc), False)
     # The paper's wording depends on these patterns; stop rather than print a sentence the numbers no longer support.
@@ -420,6 +429,95 @@ def main():
               "formula intervals include zero under matched shares": all(cis[(f, "proportion_matched")][0] < 0 < cis[(f, "proportion_matched")][1] for f in formulas),
               "word count overstates success under matched shares": pick.loc[("m0_word_count", "proportion_matched"), "success_minus_human_ci95"][0] > 0,
               "Llama judge overstates success under matched shares": pick.loc[("judge_llama", "proportion_matched"), "success_minus_human_ci95"][0] > 0}
+    failed = [k for k, ok in checks.items() if not ok]
+    if failed:
+        raise SystemExit("Paper wording no longer supported: " + "; ".join(failed))
+
+    # 6. Supporting statistics for numbers the paper's text cites, from the archived outputs.
+    nb = ARCHIVE_BOOTSTRAP
+    arch = pd.read_csv(args.archived / "metrics.csv")
+    perc = arch.query("split == 'test' and target == 'perceived'").set_index("measure")
+    inte = arch.query("split == 'test' and target == 'intended'").set_index("measure")
+    pred_w = pa.pivot(index="id", columns="measure", values="predicted").loc[wide.index]
+    yi = y.astype(int)
+    support = {}
+    d = ex.paired_delta(groups, yi, pred_w["m0_word_count"].to_numpy(int),
+                        pred_w["m4_add_terminology"].to_numpy(int), nb, seed)
+    support["full_minus_word_count"] = d
+    macros["fullMinusWCFone"] = corr(d["macro_f1_delta"], 3)
+    macros["fullMinusWCFoneCI"] = interval(d["macro_f1_delta_ci95"], lambda v: corr(v, 3))
+    domain = pa.groupby("id")["domain"].first().loc[wide.index].to_numpy()
+    for dom, tg in (("STEM", "Stem"), ("non-STEM", "NonStem")):
+        k = domain == dom
+        d = ex.paired_delta(groups[k], yi[k], pred_w["m4_add_linguistic"].to_numpy(int)[k],
+                            pred_w["m4_add_terminology"].to_numpy(int)[k], nb, seed)
+        support[f"terminology_gain_{dom}"] = d
+        macros[f"termGain{tg}"] = corr(d["macro_f1_delta"], 3)
+        macros[f"termGain{tg}CI"] = interval(d["macro_f1_delta_ci95"], lambda v: corr(v, 3))
+    cp = pd.read_csv(args.control_archived / "predictions.csv").query("split == 'test' and target == 'intended'")
+    cw = cp.pivot(index="id", columns="measure", values="predicted")
+    cmeta = cp.groupby("id")[["question_id", "observed"]].first().loc[cw.index]
+    d = ex.paired_delta(cmeta["question_id"].to_numpy(), cmeta["observed"].to_numpy(int),
+                        cw["m4_formulas"].to_numpy(int), cw["m4_add_terminology"].to_numpy(int), nb, seed)
+    support["control_full_minus_formulas"] = d
+    macros["oseFullMinusFormulasFone"] = corr(d["macro_f1_delta"], 3)
+    macros["oseFullMinusFormulasFoneCI"] = interval(d["macro_f1_delta_ci95"], lambda v: corr(v, 3))
+    two = perc.drop(index="m0_majority")["two_level_error_rate"]
+    smol_conf = json.loads((ROOT / "judge_results/judge_metrics.json").read_text())["perceived"]["confusion_gold_rows_pred_columns"]
+    smol_two = (smol_conf[0][2] + smol_conf[2][0]) / sum(map(sum, smol_conf))
+    macros.update(twoLevelMax=pct(two.max()), twoLevelSmol=pct(smol_two),
+                  oneLevelFull=pct(perc.loc["m4_add_terminology", "one_level_error_rate"]),
+                  twoLevelIntWC=pct(inte.loc["m0_word_count", "two_level_error_rate"]),
+                  twoLevelIntFull=pct(inte.loc["m4_add_terminology", "two_level_error_rate"]),
+                  twoLevelIntFormulas=pct(inte.loc["m4_formulas", "two_level_error_rate"]),
+                  wpsCellMin=tex_num(prof["words_per_sentence"].min(), 1),
+                  wpsCellMax=tex_num(prof["words_per_sentence"].max(), 1))
+    order = pd.read_csv(args.archived / "ordering.csv").query("split == 'test' and measure == 'm4_add_terminology'")
+    order = order.set_index("generator")["strict_order_rate"]
+    macros.update(orderFullMin=pct(order.min()), orderFullMax=pct(order.max()))
+    dev = arch.query("split == 'dev' and target == 'perceived' and measure == 'defined_term_ratio'").iloc[0]
+    dev_conf = np.array(json.loads(dev["confusion"]))
+    macros["definedDevFone"] = corr(dev["macro_f1"], 3)
+    preds_dev = pd.read_csv(args.archived / "predictions.csv.gz").query(
+        "split == 'dev' and target == 'perceived' and measure == 'm4_add_terminology'")
+    hs = preds_dev[preds_dev["observed"] == 1]
+    macros.update(hsDevAboveOne=str(int((hs["score"] > 1).sum())), hsDev=str(len(hs)))
+    rank = pd.read_csv(args.archived / "ranking.csv").query("split == 'test'")
+    leaders = {}
+    for scope in ("all_models", "perceived_calibrated_all_models"):
+        piv = rank[rank["scope"] == scope].pivot(index="measure", columns="generator", values="success")
+        leaders[scope] = piv.idxmax(axis=1).to_dict()
+        if scope == "perceived_calibrated_all_models":
+            full = piv.loc["m4_add_terminology"].sort_values(ascending=False)
+            support["full_model_perceived_calibrated_order"] = full.round(4).to_dict()
+            macros["percCalGapGptQwen"] = pts(full["GPT-4"] - full["Qwen-2.5"], sign=False)
+    support["rank_leaders"] = leaders
+    cm = pd.read_csv(args.control_archived / "metrics.csv").query("split == 'test' and target == 'intended'").set_index("measure")
+    macros.update(fkFoneOse=corr(cm.loc["flesch_kincaid", "macro_f1"], 3), fkFoneEliInt=corr(inte.loc["flesch_kincaid", "macro_f1"], 3))
+    elem_acc = {f: pick.loc[(f, "accuracy_max"), "elementary_minus_human_ci95"] for f in formulas}
+    macros["elemAccSignificant"] = str(sum(ci[1] < 0 for ci in elem_acc.values()))
+    (args.out / "supporting_statistics.json").write_text(json.dumps(support, indent=2, default=float) + "\n")
+    checks = {
+        "every feature measure makes at most 2% two-level errors on the perceived target": two.max() <= .02,
+        "the SmolLM2 judge makes over 10% two-level errors": smol_two > .10,
+        "full-model ordering is lowest for DeepSeek and highest for Llama":
+            order.idxmin() == "R1-Distilled-Llama" and order.idxmax() == "Llama-3.2",
+        "the defined-term ratio predicts only high school on dev": dev_conf[:, [0, 2]].sum() == 0,
+        "Flesch-Kincaid orders all OneStopEnglish triples but fewer than 60% of generator triples":
+            sent["ose"]["flesch_kincaid"]["strict_order"] == 1 and sent["eli_intended"]["flesch_kincaid"]["strict_order"] < .6,
+        "Flesch-Kincaid macro-F1 is lower on OneStopEnglish than on ELI-Why intended":
+            cm.loc["flesch_kincaid", "macro_f1"] < inte.loc["flesch_kincaid", "macro_f1"],
+        "Flesch-Kincaid, Coleman-Liau and ARI rank Qwen first; the other formulas, word count, term density "
+        "and the logistic models rank Llama first":
+            all(leaders["all_models"][m] == "Qwen-2.5" for m in ("flesch_kincaid", "coleman_liau", "ari"))
+            and all(leaders["all_models"][m] == "Llama-3.2" for m in (
+                "flesch_reading_ease", "dale_chall", "smog", "m0_word_count", "term_density",
+                "m4_formulas", "m4_add_linguistic", "m4_add_terminology")),
+        "the full model's order is the same under perceived calibration":
+            list(support["full_model_perceived_calibrated_order"]) == ["Llama-3.2", "GPT-4", "Qwen-2.5", "R1-Distilled-Llama"],
+        "the terminology gain intervals include zero in both domains":
+            all(support[f"terminology_gain_{dom}"]["macro_f1_delta_ci95"][0] <= 0 for dom in ("STEM", "non-STEM")),
+    }
     failed = [k for k, ok in checks.items() if not ok]
     if failed:
         raise SystemExit("Paper wording no longer supported: " + "; ".join(failed))

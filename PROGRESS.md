@@ -1,5 +1,7 @@
 # Progress summary (as of Nov 23, 2026)
 
+> Historical snapshot. The project was completed afterwards in [`group16-extension/`](group16-extension/), including the one-time test evaluation; see its README for the final paper, talk and results.
+
 Project: which readability measures recover the audience level of LLM-generated ELI-Why explanations. The primary evaluation uses the human-perceived level, and the intended level is a secondary analysis. The data is the 1,200 annotated explanations (400 questions × 3 intended levels), split by question into 200/80/120 train/dev/test with seed 469. All numbers below are on **dev**. Test has not been touched.
 
 ## Done
