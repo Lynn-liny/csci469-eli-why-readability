@@ -36,7 +36,7 @@ The script turns the seven built slides into the nine-slide deliverable:
 - slide 1: the title is set at 46 pt so it fits its box in two lines;
 - slide 4: two Llama-3.1-8B judge rows in the results table;
 - slide 6 (new): generator profiles, sentence length and the cutoff-rule check;
-- slide 7: the pilot table reports the human Sheet B and the AI-only reference separately;
+- slide 7: the pilot table reports the human Sheets B and C, their agreement with each other, and the AI-only reference as a separate row;
 - slide 8 (new): the manual error analysis;
 - slide 9: the elementary takeaway is qualified by decision rule and the note names both judges;
 - speaker-note source paths point to this package's folder.

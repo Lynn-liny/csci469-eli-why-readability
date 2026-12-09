@@ -1,4 +1,4 @@
-"""Finish the built talk: robustness results, the human Sheet B, error analysis.
+"""Finish the built talk: robustness results, the human Sheets B and C, error analysis.
 
 build_talk.mjs needs a presentation toolkit that is not part of this package,
 so this script edits its output with python-pptx instead, copying the styles of
@@ -9,7 +9,8 @@ the existing slides:
   cutoffs);
 - a new slide 6 shows the generator profiles against OneStopEnglish and the
   sentence-length and calibration checks;
-- the pilot slide reports the human Sheet B instead of the AI-only reference;
+- the pilot slide reports the human Sheets B and C and keeps the AI-only
+  reference as a separate row;
 - a new slide before the takeaway summarizes the manual error analysis;
 - the closing slide qualifies the elementary-bias takeaway by decision rule
   and names both judges;
@@ -128,24 +129,39 @@ def codebook():
 
 
 def update_pilot(slide):
-    """Report the human Sheet B (and the AI-only reference separately) on the pilot slide."""
+    """Report the human Sheets B and C (and the AI-only reference separately) on the pilot slide."""
     a = json.loads((ROOT / "results/annotation/agreement.json").read_text())["comparisons"]["A_vs_released"]
     b = json.loads((ROOT / "results/annotation/agreement_sheet_b.json").read_text())
-    comp = b["comparisons"]
+    c3 = json.loads((ROOT / "results/annotation/agreement_sheet_c.json").read_text())
+    comp, comp_c = b["comparisons"], c3["comparisons"]
     rows = (("A vs. released", a), ("B vs. released", comp["B_human_vs_released_perceived"]),
-            ("AI vs. released", comp["B_AI_first_vs_released_perceived"]))
-    tbl = [sh for sh in slide.shapes if sh.has_table][1].table
+            ("C vs. released", comp_c["C_human_vs_released_perceived"]),
+            ("AI vs. released", comp["B_AI_first_vs_released_perceived"]),
+            ("B vs. C", comp_c["C_human_vs_B_human"]))
+    frame = [sh for sh in slide.shapes if sh.has_table][1]
+    tbl = frame.table
     if tbl.cell(0, 0).text_frame.text != "Pair" or len(tbl.rows) != 4:
         raise SystemExit("Unexpected pilot table layout.")
+    for template in (2, 3):  # copy the two body-row styles so the banding continues
+        tbl._tbl.append(copy.deepcopy(tbl._tbl.tr_lst[template]))
     for r, (label, c) in enumerate(rows, start=1):
         for col, value in enumerate((label, f"{100 * c['exact_agreement']:.0f}%", f"{c['quadratic_kappa']:.2f}")):
-            set_text(tbl.cell(r, col), value)
-    set_text(shape(slide, "Pilot scope"), "A and B are two group members’ labels; B was labeled blind. "
-                                          "AI is an AI-only reference, not a rater. A vs. B was not computed.")
+            cell = tbl.cell(r, col)
+            set_text(cell, value)
+            cell.text_frame.paragraphs[0].runs[0].font.bold = label == "B vs. C" or None
+    for row in list(tbl.rows)[1:]:  # shorter body rows so two more fit above the scope note
+        row.height = Emu(40 * PX)
+    frame.height = sum((row.height for row in tbl.rows), Emu(0))
+    scope = shape(slide, "Pilot scope")
+    scope.top = frame.top + frame.height + Emu(14 * PX)
+    set_text(scope, f"A, B and C are group members’ labels; B and C were labeled blind (C on {c3['items']} items). "
+                    "AI is an AI-only reference, not a rater.")
     control = shape(slide, "Control scope")
     set_text(control, control.text_frame.text.replace("triplets", "triples"))
     first_cue = slide.notes_slide.notes_text_frame.paragraphs[1].text
     counts, released = b["label_counts"]["B_human"], b["label_counts"]["released_perceived"]
+    bc, shared = comp_c["C_human_vs_B_human"], c3["b_departures_from_released"]
+    lo, hi = bc["group_bootstrap_ci95"]
     add_notes(slide, [
         first_cue,
         "A and B labeled the same 100 explanations drawn from train and development. Sheet A was reviewed by one "
@@ -153,13 +169,19 @@ def update_pilot(slide):
         "alone. The AI-only reference is a separate comparison, not a rater.",
         f"B placed {counts['Elementary']} items at Elementary and only {counts['Graduate']} at Graduate, versus "
         f"{released['Elementary']} and {released['Graduate']} in the released labels, and marked "
-        f"{b['b_items_marked_unsure']} items as unsure. Like the automatic measures, the human annotator rarely "
-        "chose Graduate.",
-        "Agreement between A and B themselves was not computed, because the reviewed A labels were not exported.",
+        f"{b['b_items_marked_unsure']} items as unsure.",
+        f"Sheet C was labeled blind by a third group member. One item is left out because that annotator had seen "
+        f"its released label on a talk slide, so C is compared on {c3['items']} items. B and C agreed on "
+        f"{100 * bc['exact_agreement']:.0f}% (weighted κ {bc['quadratic_kappa']:.2f}, 95% CI {lo:.2f}–{hi:.2f}), "
+        f"more often than either agreed with the released labels. On {shared['same_label_in_c']} of the "
+        f"{shared['items']} items where B departs from the released label, C gives the same label. Like the "
+        "automatic measures, both raters rarely chose Graduate.",
+        "A was not compared with B or C, because the reviewed A labels were not exported.",
     ], [
         "Vajjala and Lučić (2018), OneStopEnglish Corpus, https://aclanthology.org/W18-0535/",
         "Group 16 OneStopEnglish intended test metrics, group16-extension/control_results/metrics.csv.",
-        "Group 16 100-item annotation agreement, group16-extension/results/annotation/{agreement,agreement_sheet_b}.json.",
+        "Group 16 100-item annotation agreement, "
+        "group16-extension/results/annotation/{agreement,agreement_sheet_b,agreement_sheet_c}.json.",
     ])
 
 
@@ -172,7 +194,7 @@ def add_error_slide(prs, pilot, ranking):
     new = prs.slides.add_slide(prs.slide_layouts.get_by_name("Blank"))
     new._element.cSld.insert(0, copy.deepcopy(pilot._element.cSld.bg))
     clone(pilot, new, "Title", ERROR_TITLE)
-    clone(pilot, new, "Subtitle", f"All {summ['errors']} development errors of the full model, coded by hand "
+    clone(pilot, new, "Subtitle", f"All {summ['errors']} development errors of the full model, coded "
                                   "against the readers’ labels")
     panels = (("under", "Under-calls", "The model predicts a lower level than readers gave", 72, 547, "Control description"),
               ("over", "Over-calls", "The model predicts a higher level than readers gave", 669, 539, "Pilot description"))
