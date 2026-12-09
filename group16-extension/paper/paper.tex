@@ -4,6 +4,8 @@
 \usepackage{xcolor}
 \usepackage[hyphens]{url}
 \usepackage[colorlinks,linkcolor=blue!50!black,urlcolor=blue!50!black,citecolor=blue!50!black]{hyperref}
+\hypersetup{pdftitle={Can Readability Measures Recover the Audience of LLM Explanations?},
+  pdfauthor={Mark Zhang, Charlie He, Tony Dong, Lynn He}}
 \usepackage[font=small,labelfont=bf]{caption}
 \definecolor{ink}{HTML}{152C42}
 \newcommand{\chem}[1]{\texttt{#1}}
@@ -24,7 +26,7 @@ We test whether readability methods recover the educational background readers p
 \section{Introduction}\label{sec:intro}
 An explanation may be written for elementary school without being understandable at that level. Short sentences can contain undefined disciplinary concepts, and a long passage can be understandable when it scaffolds unfamiliar terms. These are different failure modes for a formula that observes only surface statistics.
 
-We ask three questions. First, which measures recover human-perceived audience level on unseen questions? Second, do the measures detect the differences between the three prompted levels and produce similar rankings of generator control? Third, do train-only terminology features help explain or reduce the largest disagreements? ELI-Why reports a substantial gap between intended and perceived levels \cite{joshi}, and computes descriptive associations for several automatic measures. We extend that comparison with question-disjoint classification, ordinal error, a learned feature ablation, and explicit generator-ranking limits.\footnote{Code, data manifests and all archived results: \url{https://github.com/Lynn-liny/csci469-eli-why-readability} (folder \chem{group16-extension}).}
+We ask three questions. First, which measures recover human-perceived audience level on unseen questions? Second, do the measures detect the differences between the three prompted levels and produce similar rankings of generator control? Third, do train-only terminology features help explain or reduce the largest disagreements? ELI-Why reports a substantial gap between intended and perceived levels \cite{joshi}, and computes descriptive associations for several automatic measures. We extend that comparison with question-disjoint classification, ordinal error, a learned feature ablation, and explicit generator-ranking limits.\footnote{Code, data manifests and all archived results: \url{https://github.com/Lynn-liny/csci469-eli-why-readability/tree/7c96c3a/group16-extension}.}
 
 Our proposal hypothesized that LLMs change surface style (sentence length and syllable counts) for a requested level more readily than content difficulty (technical terms and assumed background). Surface formulas would then overestimate how well generators hit the elementary level, and they would rank the four generators differently from terminology-aware measures and from human judgment. Table~\ref{tab:expect} compares this hypothesis and the proposal's specific expectations with the results. Our main findings are:
 \begin{itemize}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
