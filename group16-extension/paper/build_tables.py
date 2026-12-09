@@ -61,7 +61,7 @@ def main():
                        judge_llama_calibrated=partial.get('judge_llama'))
     cols, header = 'lrrrr', ['Measure','Acc.','Macro-F1','MAE',r'$\rho$']
     cap = ('Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. '
-           'Logit rows are logistic regressions over the formulas, then adding linguistic (M2) and terminology (M3) features; ``+ terminology'' is the full model. MAE is in ordinal levels.')
+           "Logit rows are logistic regressions over the formulas, then adding linguistic (M2) and terminology (M3) features; ``+ terminology'' is the full model. MAE is in ordinal levels.")
     if partial:
         cols, header = cols+'r', header+[r'$\rho_{\mid\mathrm{len}}$']
         cap += r' $\rho_{\mid\mathrm{len}}$: Spearman $\rho$ after partialling out word count. Both judge rows of Llama-3.1-8B share one score, its expected level; the second applies two cutoffs fit on 300 training explanations.'
