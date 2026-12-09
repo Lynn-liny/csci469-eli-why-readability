@@ -1,0 +1,184 @@
+{
+  "items": 99,
+  "distinct_questions": 82,
+  "levels": [
+    "Elementary",
+    "High School",
+    "Graduate"
+  ],
+  "excluded_items": {
+    "40": "published label shown on a talk slide before Sheet C was labelled"
+  },
+  "label_counts": {
+    "C_human": {
+      "Elementary": 51,
+      "High School": 45,
+      "Graduate": 3
+    },
+    "B_human": {
+      "Elementary": 36,
+      "High School": 60,
+      "Graduate": 3
+    },
+    "released_perceived": {
+      "Elementary": 31,
+      "High School": 57,
+      "Graduate": 11
+    },
+    "intended": {
+      "Elementary": 34,
+      "High School": 33,
+      "Graduate": 32
+    },
+    "B_AI_first": {
+      "Elementary": 55,
+      "High School": 41,
+      "Graduate": 3
+    }
+  },
+  "c_items_marked_unsure": 28,
+  "b_items_marked_unsure": 25,
+  "comparisons": {
+    "C_human_vs_B_human": {
+      "n": 99,
+      "exact_agreement": 0.8282828282828283,
+      "quadratic_kappa": 0.7213114754098361,
+      "group_bootstrap_ci95": [
+        0.568612180074522,
+        0.8373623855329327
+      ],
+      "linear_kappa": 0.6949429037520392,
+      "confusion": [
+        [
+          36,
+          15,
+          0
+        ],
+        [
+          0,
+          44,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "C_human_vs_released_perceived": {
+      "n": 99,
+      "exact_agreement": 0.6060606060606061,
+      "quadratic_kappa": 0.451740506329114,
+      "group_bootstrap_ci95": [
+        0.29878507843558544,
+        0.5894137289790644
+      ],
+      "linear_kappa": 0.36902485659655837,
+      "confusion": [
+        [
+          26,
+          24,
+          1
+        ],
+        [
+          5,
+          32,
+          8
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "B_human_vs_released_perceived": {
+      "n": 99,
+      "exact_agreement": 0.6868686868686869,
+      "quadratic_kappa": 0.541871921182266,
+      "group_bootstrap_ci95": [
+        0.40996396837396054,
+        0.6549692491122127
+      ],
+      "linear_kappa": 0.463555322496067,
+      "confusion": [
+        [
+          24,
+          12,
+          0
+        ],
+        [
+          7,
+          43,
+          10
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "C_human_vs_intended": {
+      "n": 99,
+      "exact_agreement": 0.3939393939393939,
+      "quadratic_kappa": 0.44096509240246407,
+      "group_bootstrap_ci95": [
+        0.3493060022343342,
+        0.521247926245765
+      ],
+      "linear_kappa": 0.25328467153284673,
+      "confusion": [
+        [
+          28,
+          21,
+          2
+        ],
+        [
+          6,
+          10,
+          29
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "C_human_vs_B_AI_first": {
+      "n": 99,
+      "exact_agreement": 0.8585858585858586,
+      "quadratic_kappa": 0.7726377952755905,
+      "group_bootstrap_ci95": [
+        0.6299912875334529,
+        0.8830138343297632
+      ],
+      "linear_kappa": 0.7461538461538462,
+      "confusion": [
+        [
+          47,
+          4,
+          0
+        ],
+        [
+          8,
+          36,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "b_departures_from_released": {
+    "items": 31,
+    "same_label_in_c": 26,
+    "same_label_in_c_and_lower": 20
+  },
+  "provenance": "C_human was labelled blind by a third group member from the blank template and the guideline. C_human_vs_B_human is the human-human agreement. B_AI_first is the AI-only reference, not a human rater."
+}

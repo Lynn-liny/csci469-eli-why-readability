@@ -1,35 +1,48 @@
-"""Add the robustness analyses to the built talk.
+"""Finish the built talk: robustness results, the human Sheets B and C, error analysis.
 
 build_talk.mjs needs a presentation toolkit that is not part of this package,
 so this script edits its output with python-pptx instead, copying the styles of
 the existing slides:
 
+- slide 1: the title is set at 46 pt so it fits its box in two lines;
 - slide 4 gains two rows for the Llama-3.1-8B judge (direct answer and train
   cutoffs);
 - a new slide 6 shows the generator profiles against OneStopEnglish and the
   sentence-length and calibration checks;
+- the pilot slide reports the human Sheets B and C and keeps the AI-only
+  reference as a separate row;
+- a new slide before the takeaway summarizes the manual error analysis;
 - the closing slide qualifies the elementary-bias takeaway by decision rule
-  and names both judges.
+  and names both judges;
+- source paths in the speaker notes point to this package's folder.
 
-Every number is read from robustness_results/ (written by robustness_analyses.py).
+Numbers are read from robustness_results/, results/annotation/ and
+error_analysis/.
 
-    python talk/add_robustness_slides.py --input <built deck> --output deliverables/Group16_ELI-Why_Talk.pptx
+    python talk/finalize_talk.py --input <built deck> --output deliverables/Group16_ELI-Why_Talk.pptx
 
-It refuses a deck that already has the new slide. Requires python-pptx and matplotlib.
+It refuses a deck that already has the new slides. Requires python-pptx and matplotlib.
 """
 import argparse
 import copy
 import json
+import re
 import tempfile
 from pathlib import Path
 
 import pandas as pd
 from pptx import Presentation
+from pptx.dml.color import RGBColor
+from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
+from pptx.oxml.ns import qn
 from pptx.util import Emu, Pt
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "robustness_results"
 NEW_TITLE = "LLMs adapt length more than sentence length"
+ERROR_TITLE = "Where the full model goes wrong"
+PILOT_TITLE = "A human-written control and a label check"
+INK, DARK, LIGHT, BAND, TINT = "13252B", "102A2D", "F8F6EF", "F0F2E9", "E4EFE8"
 PX = 9525  # EMU per pixel of the 1280 x 720 builder grid
 GEN_ORDER = ("GPT-4", "Llama-3.2", "Qwen-2.5", "R1-Distilled-Llama")
 GEN_LABEL = {"GPT-4": "GPT-4", "Llama-3.2": "Llama 3.2", "Qwen-2.5": "Qwen 2.5", "R1-Distilled-Llama": "DeepSeek-R1 Distill"}
@@ -66,6 +79,165 @@ def clone(src, dest, name, text=None, box=None, nth=0):
     if text is not None:
         set_text(sh, text)
     return sh
+
+
+def slide_titled(prs, title):
+    return next(s for s in prs.slides for sh in s.shapes if sh.name == "Title" and sh.text_frame.text == title)
+
+
+def styled_table(slide, values, left, top, widths, row_h, highlight=(), body_pt=16, head_pt=15):
+    """A borderless table in the builder's style: dark header row, banded body rows, Liberation Sans."""
+    frame = slide.shapes.add_table(len(values), len(widths), Emu(left * PX), Emu(top * PX),
+                                   Emu(sum(widths) * PX), Emu(row_h * len(values) * PX))
+    tbl = frame.table
+    tbl.first_row = False
+    tbl.horz_banding = False
+    tbl_pr = tbl._tbl.tblPr
+    style = tbl_pr.find(qn("a:tableStyleId"))
+    if style is None:
+        style = tbl_pr.makeelement(qn("a:tableStyleId"), {})
+        tbl_pr.append(style)
+    style.text = "{2D5ABB26-0587-4C30-8999-92F81FD0307C}"  # "No Style, No Grid"
+    for c, w in enumerate(widths):
+        tbl.columns[c].width = Emu(w * PX)
+    for r, row in enumerate(values):
+        tbl.rows[r].height = Emu(row_h * PX)
+        for c, value in enumerate(row):
+            cell = tbl.cell(r, c)
+            cell.fill.solid()
+            cell.fill.fore_color.rgb = RGBColor.from_string(
+                DARK if r == 0 else TINT if r in highlight else BAND if r % 2 == 0 else LIGHT)
+            cell.vertical_anchor = MSO_ANCHOR.MIDDLE
+            cell.margin_left = cell.margin_right = Emu(12 * PX)
+            tf = cell.text_frame
+            tf.word_wrap = False
+            tf.text = str(value)
+            para = tf.paragraphs[0]
+            para.alignment = PP_ALIGN.LEFT if c == 0 else PP_ALIGN.RIGHT
+            run = para.runs[0]
+            run.font.name = "Liberation Sans"
+            run.font.size = Pt(head_pt if r == 0 else body_pt)
+            run.font.bold = r == 0 or r in highlight
+            run.font.color.rgb = RGBColor.from_string("FFFFFF" if r == 0 else INK)
+    return frame
+
+
+def codebook():
+    """Code letter to name, from the codebook tables in error_analysis/README.md."""
+    text = (ROOT / "error_analysis/README.md").read_text()
+    return dict(re.findall(r"^\| ([A-Z]) \| ([^|]+?) \|", text, flags=re.M))
+
+
+def update_pilot(slide):
+    """Report the human Sheets B and C (and the AI-only reference separately) on the pilot slide."""
+    a = json.loads((ROOT / "results/annotation/agreement.json").read_text())["comparisons"]["A_vs_released"]
+    b = json.loads((ROOT / "results/annotation/agreement_sheet_b.json").read_text())
+    c3 = json.loads((ROOT / "results/annotation/agreement_sheet_c.json").read_text())
+    comp, comp_c = b["comparisons"], c3["comparisons"]
+    rows = (("A vs. released", a), ("B vs. released", comp["B_human_vs_released_perceived"]),
+            ("C vs. released", comp_c["C_human_vs_released_perceived"]),
+            ("AI vs. released", comp["B_AI_first_vs_released_perceived"]),
+            ("B vs. C", comp_c["C_human_vs_B_human"]))
+    frame = [sh for sh in slide.shapes if sh.has_table][1]
+    tbl = frame.table
+    if tbl.cell(0, 0).text_frame.text != "Pair" or len(tbl.rows) != 4:
+        raise SystemExit("Unexpected pilot table layout.")
+    for template in (2, 3):  # copy the two body-row styles so the banding continues
+        tbl._tbl.append(copy.deepcopy(tbl._tbl.tr_lst[template]))
+    for r, (label, c) in enumerate(rows, start=1):
+        for col, value in enumerate((label, f"{100 * c['exact_agreement']:.0f}%", f"{c['quadratic_kappa']:.2f}")):
+            cell = tbl.cell(r, col)
+            set_text(cell, value)
+            cell.text_frame.paragraphs[0].runs[0].font.bold = label == "B vs. C" or None
+    for row in list(tbl.rows)[1:]:  # shorter body rows so two more fit above the scope note
+        row.height = Emu(40 * PX)
+    frame.height = sum((row.height for row in tbl.rows), Emu(0))
+    scope = shape(slide, "Pilot scope")
+    scope.top = frame.top + frame.height + Emu(14 * PX)
+    set_text(scope, f"A, B and C are group members’ labels; B and C were labeled blind (C on {c3['items']} items). "
+                    "AI is an AI-only reference, not a rater.")
+    control = shape(slide, "Control scope")
+    set_text(control, control.text_frame.text.replace("triplets", "triples"))
+    first_cue = slide.notes_slide.notes_text_frame.paragraphs[1].text
+    counts, released = b["label_counts"]["B_human"], b["label_counts"]["released_perceived"]
+    bc, shared = comp_c["C_human_vs_B_human"], c3["b_departures_from_released"]
+    lo, hi = bc["group_bootstrap_ci95"]
+    add_notes(slide, [
+        first_cue,
+        "A and B labeled the same 100 explanations drawn from train and development. Sheet A was reviewed by one "
+        "group member with AI assistance; Sheet B was labeled blind by a second group member from the guideline "
+        "alone. The AI-only reference is a separate comparison, not a rater.",
+        f"B placed {counts['Elementary']} items at Elementary and only {counts['Graduate']} at Graduate, versus "
+        f"{released['Elementary']} and {released['Graduate']} in the released labels, and marked "
+        f"{b['b_items_marked_unsure']} items as unsure.",
+        f"Sheet C was labeled blind by a third group member. One item is left out because that annotator had seen "
+        f"its released label on a talk slide, so C is compared on {c3['items']} items. B and C agreed on "
+        f"{100 * bc['exact_agreement']:.0f}% (weighted κ {bc['quadratic_kappa']:.2f}, 95% CI {lo:.2f}–{hi:.2f}), "
+        f"more often than either agreed with the released labels. On {shared['same_label_in_c']} of the "
+        f"{shared['items']} items where B departs from the released label, C gives the same label. Like the "
+        "automatic measures, both raters rarely chose Graduate.",
+        "A was not compared with B or C, because the reviewed A labels were not exported.",
+    ], [
+        "Vajjala and Lučić (2018), OneStopEnglish Corpus, https://aclanthology.org/W18-0535/",
+        "Group 16 OneStopEnglish intended test metrics, group16-extension/control_results/metrics.csv.",
+        "Group 16 100-item annotation agreement, "
+        "group16-extension/results/annotation/{agreement,agreement_sheet_b,agreement_sheet_c}.json.",
+    ])
+
+
+def add_error_slide(prs, pilot, ranking):
+    """A slide on the manual error analysis, placed before the takeaway."""
+    summ = json.loads((ROOT / "error_analysis/summary.json").read_text())
+    codes = pd.read_csv(ROOT / "error_analysis/manual_codes_dev.csv")
+    review = codes["review"].value_counts()
+    names = codebook()
+    new = prs.slides.add_slide(prs.slide_layouts.get_by_name("Blank"))
+    new._element.cSld.insert(0, copy.deepcopy(pilot._element.cSld.bg))
+    clone(pilot, new, "Title", ERROR_TITLE)
+    clone(pilot, new, "Subtitle", f"All {summ['errors']} development errors of the full model, coded "
+                                  "against the readers’ labels")
+    panels = (("under", "Under-calls", "The model predicts a lower level than readers gave", 72, 547, "Control description"),
+              ("over", "Over-calls", "The model predicts a higher level than readers gave", 669, 539, "Pilot description"))
+    for i, (key, head, desc, x, w, desc_shape) in enumerate(panels):
+        rows = sorted(((names[c], v[key]) for c, v in summ["codes"].items() if key in v), key=lambda t: -t[1])
+        clone(pilot, new, "Panel heading", f"{head} ({summ['direction'][key]})", (x, 196, w, 32), nth=i)
+        clone(pilot, new, "Section rule", None, (x, 234, w, 2), nth=i)
+        clone(pilot, new, desc_shape, desc, (x, 250, w, 39))
+        styled_table(new, [("Primary code", "n"), *rows], x, 300, [w - 80, 80], 38, highlight=(1,))
+    mean = summ["mean_expected_class_by_perceived"]
+    clone(ranking, new, "Ranking qualification",
+          f"Graduate texts score higher on average (expected level {mean['Graduate']:.2f} vs. {mean['High School']:.2f}), yet the "
+          f"model names Graduate only {summ['graduate_predicted']} times for {summ['graduate_gold']} graduate texts; "
+          f"{summ['also_wrong_for_word_count_and_flesch_kincaid']} of the {summ['errors']} errors are shared with "
+          "word count and Flesch–Kincaid.", (72, 590, 1136, 60))
+    clone(pilot, new, "Source footnote", "Source  Group 16 manual error analysis of the development split "
+                                         "(AI-drafted codes, each reviewed by one author)")
+    add_notes(new, [
+        f"We coded all {summ['errors']} development errors of the full model on the perceived target and did "
+        "not open any test item. First-pass codes were drafted with AI assistance; one author reviewed every "
+        f"code ({review.get('agree', 0)} kept, {review.get('changed', 0)} changed, "
+        f"{review.get('uncertain', 0)} marked uncertain).",
+        "Under-call example: an explanation of why we cannot walk through walls that invokes the Pauli "
+        "Exclusion Principle. Readers rated it Graduate; the model said High School.",
+        "Over-call examples: plain answers on familiar topics such as democracy or wedding rituals, and inline "
+        "glosses such as “refract, or bend”.",
+        "The scores do separate graduate texts on average, but argmax decoding under class imbalance rarely "
+        "picks Graduate, so part of the failure is the decision rule, not only the features.",
+    ], ["Group 16 manual error analysis, group16-extension/error_analysis/{manual_codes_dev.csv, summary.json}."])
+    ids = prs.slides._sldIdLst
+    entry = list(ids)[-1]
+    ids.remove(entry)
+    ids.insert(len(ids) - 1, entry)
+
+
+def fix_note_paths(prs):
+    for slide in prs.slides:
+        for para in slide.notes_slide.notes_text_frame.paragraphs:
+            for run in para.runs:
+                if run.text == "Fixed-judge evaluation, eliwhy_project/judge_results, when available.":
+                    run.text = ("Fixed-judge evaluations, group16-extension/judge_results/ and "
+                                "group16-extension/robustness_results/judge_llama_metrics.json.")
+                run.text = run.text.replace("eliwhy_project/", "group16-extension/")
 
 
 def add_notes(slide, cues, sources):
@@ -156,8 +328,8 @@ def main():
     delta = judge["calibrated_minus_full_model"]
 
     prs = Presentation(args.input)
-    if any(sh.has_text_frame and sh.text_frame.text == NEW_TITLE for s in prs.slides for sh in s.shapes):
-        raise SystemExit("This deck already contains the added slide.")
+    if any(sh.has_text_frame and sh.text_frame.text in (NEW_TITLE, ERROR_TITLE) for s in prs.slides for sh in s.shapes):
+        raise SystemExit("This deck already contains the added slides.")
     slides = list(prs.slides)
     results, ranking, closing = slides[3], slides[4], slides[6]
     if not shape(results, "Title").text_frame.text.startswith("The full model led"):
@@ -242,6 +414,13 @@ def main():
     set_text(shape(closing, "LLM comparator note"),
              f"Fixed LLM judges are comparators, not upper bounds: SmolLM2-360M scored 0.237 macro-F1, "
              f"Llama-3.1-8B {d['macro_f1']:.3f} ({c['macro_f1']:.3f} with train cutoffs).")
+    for para in shape(prs.slides[0], "Title").text_frame.paragraphs:
+        for run in para.runs:
+            run.font.size = Pt(46)
+    pilot = slide_titled(prs, PILOT_TITLE)
+    update_pilot(pilot)
+    add_error_slide(prs, pilot, ranking)
+    fix_note_paths(prs)
     prs.save(args.output)
     print(f"Wrote {args.output} with {len(prs.slides)} slides")
 

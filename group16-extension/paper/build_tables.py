@@ -26,11 +26,11 @@ GEN = {'Llama-3.2':'Llama','Qwen-2.5':'Qwen','R1-Distilled-Llama':'DeepSeek','GP
 def f(x):
     return '--' if pd.isna(x) else f'{x:.3f}'
 
-def end_table(filename, cap, colspec, header, rows):
+def end_table(filename, cap, colspec, header, rows, label=None):
     lines = [r'\begin{table}[htbp]', r'\centering\small', r'\begin{tabular}{'+colspec+'}',r'\toprule',
              ' & '.join(header) + r' \\', r'\midrule']
     lines.extend(' & '.join(row)+r' \\' for row in rows)
-    lines.extend([r'\bottomrule',r'\end{tabular}',r'\caption{'+cap+'}',r'\end{table}'])
+    lines.extend([r'\bottomrule',r'\end{tabular}',r'\caption{'+cap+'}'] + ([r'\label{'+label+'}'] if label else []) + [r'\end{table}'])
     (DEST / filename).write_text('\n'.join(lines)+'\n')
 
 def main():
@@ -59,8 +59,9 @@ def main():
         partial = pd.read_csv(extra/'length_controlled_rho.csv').set_index('measure').rho_controlling_word_count.to_dict()
         partial.update(judge=partial.get('judge_smollm2'),judge_llama_direct=partial.get('judge_llama'),
                        judge_llama_calibrated=partial.get('judge_llama'))
-    cols, header = 'lrrrr', ['Measure','Acc.','F1','MAE',r'$\rho$']
-    cap = 'Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. MAE is in ordinal levels.'
+    cols, header = 'lrrrr', ['Measure','Acc.','Macro-F1','MAE',r'$\rho$']
+    cap = ('Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. '
+           'Logit rows are logistic regressions over the formulas, then adding linguistic (M2) and terminology (M3) features; ``+ terminology'' is the full model. MAE is in ordinal levels.')
     if partial:
         cols, header = cols+'r', header+[r'$\rho_{\mid\mathrm{len}}$']
         cap += r' $\rho_{\mid\mathrm{len}}$: Spearman $\rho$ after partialling out word count. Both judge rows of Llama-3.1-8B share one score, its expected level; the second applies two cutoffs fit on 300 training explanations.'
@@ -70,13 +71,14 @@ def main():
         if partial:
             row.append(f(partial.get(n)))
         rows.append(row)
-    end_table('table_human.tex', cap, cols, header, rows)
+    end_table('table_human.tex', cap, cols, header, rows, 'tab:human')
     r = pd.read_csv(out/'ranking.csv').query("split == 'test' and scope == 'all_models'").pivot(index='measure',columns='generator',values='success')
     ords = pd.read_csv(out/'ordering.csv').query("split == 'test'").groupby('measure').strict_order_rate.mean()
     ran = [selected[1],best_formula,best_term,*BASE[2:]]
     assert set(r.columns).issubset(GEN), list(r.columns)
-    end_table('table_ranks.tex','Intended-level agreement by generator and mean strict ordering (4,320 held-out explanations). Intended calibration and scoring do not use human labels.', 'lrrrrr',
-              ['Measure',*[GEN[c] for c in r.columns],'Order'], [(PRES[n],*[f(v) for v in r.loc[n]],f(ords[n])) for n in ran])
+    end_table('table_ranks.tex','Level-control success by generator: the share of each generator\'s 1,080 held-out explanations whose predicted level equals the requested level (4,320 in total). '
+              'Order: the share of question--generator triples whose three versions are strictly ordered, averaged over generators. Cutoffs are fit on intended labels; no human label is used.', 'lrrrrr',
+              ['Measure',*[GEN[c] for c in r.columns],'Order'], [(PRES[n],*[f(v) for v in r.loc[n]],f(ords[n])) for n in ran], 'tab:ranks')
     print(json.dumps(dict(best_formula=best_formula,best_ling=best_ling,best_term=best_term)))
 
 if __name__ == '__main__':
