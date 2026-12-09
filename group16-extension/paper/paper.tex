@@ -33,7 +33,7 @@ Our proposal hypothesized that LLMs change surface style (sentence length and sy
 \item Word count ranks explanations by perceived level about as well as any measure. A logistic regression over formulas, linguistic and terminology features classifies best (.555 macro-F1), but neither added feature group is a reliable gain on its own.
 \item Neither fixed-prompt LLM judge is an upper bound. The 360M judge barely tracks the labels, and the 8B judge answers high school for 99\% of texts.
 \item The generators raise difficulty mainly through length and vocabulary, not sentence length, unlike human editors.
-\item Whether formulas over- or under-estimate GPT-4's elementary-level success depends on how their cutoffs are chosen. With distribution-matched cutoffs, only word count overstates it.
+\item Whether formulas under-call elementary explanations depends on how their cutoffs are chosen. With distribution-matched cutoffs, no formula reliably misjudges GPT-4's overall level-control success, but word count and the 8B judge's expected level overstate it.
 \end{itemize}
 
 \section{Related work}
@@ -106,25 +106,25 @@ We coded every development error of the full model on the perceived target, 100 
 \renewcommand{\arraystretch}{1.12}
 \begin{tabular}{>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.13\textwidth}>{\raggedright\arraybackslash}p{.54\textwidth}}
 \toprule
-Proposal expectation & Outcome & Evidence (test split) \\
+Proposal expectation & Outcome & Evidence \\
 \midrule
 LLMs change surface style more readily than content difficulty & Mixed & Requested level changes answer length by \robWordsGrowthLow--\robWordsGrowthHigh\% and rare-word share by \robRareRiseRone--\robRareRiseThreeHigh{} points, but mean sentence length by only \robWpsChangeLow{} to \robWpsChangeHigh{} words (Figure~\ref{fig:profiles}). \\
-Surface formulas overestimate elementary-level success & Not supported & Accuracy-maximizing cutoffs: formulas call \robElemAccCL--\robElemAccDC\% of elementary requests elementary, readers \robHumanElemRate\%. Share-matched cutoffs: formulas within \robSuccPropFormulasAbs{} points of readers' \robHumanSuccess\% success; only word count overstates it (\robSuccPropWC, CI \robSuccPropWCCI). \\
+Surface formulas overestimate elementary-level success & Not supported & Elementary requests ($n=120$): formulas call \robElemAccCL--\robElemAccDC\% elementary with accuracy-maximizing cutoffs and \robElemPropFormulasLow--\robElemPropFormulasHigh\% with share-matched cutoffs; readers \robHumanElemRate\%. Overall success ($n=360$), share-matched cutoffs: formulas within \robSuccPropFormulasAbs{} points of readers' \robHumanSuccess\%; word count (\robSuccPropWC, CI \robSuccPropWCCI) and the 8B judge (\robSuccPropJudge, CI \robSuccPropJudgeCI) overstate it. \\
 Formulas rank generators differently from terminology-aware measures and humans & Partly & Flesch--Kincaid, Coleman--Liau and ARI rank Qwen first; term density and the full model rank Llama-3.2 first (point estimates, $\tau_b=.33$). No human ranking is identifiable. \\
 Formulas rank generators by sentence length & Not supported & Generator--level means span only \robWpsCellMin--\robWpsCellMax{} words per sentence, and sentence length strictly orders a question's three versions in \robOrderWpsG\% of triples (chance 16.7\%). \\
-Adjacent levels are harder for every measure & Supported & Feature-based measures confuse elementary with graduate on at most \robTwoLevelMax\% of perceived-level texts; the full model misses 37 of 44 graduate texts, 36 as high school. \\
+Adjacent levels are harder for every measure & For feature-based measures & Feature-based measures confuse elementary with graduate on at most \robTwoLevelMax\% of perceived-level texts, the SmolLM2 judge on \robTwoLevelSmol\%; the full model misses 37 of 44 graduate texts, 36 as high school. \\
 STEM shows the largest gap between M1 and M3 & Not established & Terminology adds \robTermGainStem{} macro-F1 on STEM \robTermGainStemCI{} and \robTermGainNonStem{} on non-STEM \robTermGainNonStemCI. \\
 Formulas work better on OneStopEnglish than on ELI-Why & For ordering only & Flesch--Kincaid strictly orders \robOrderFKOSE\% of article triples vs.\ \robOrderFKG\% of question--generator triples ($\rho$ \robRhoFKOSE{} vs.\ \robRhoFKG), but its macro-F1 is \robFkFoneOse{} vs.\ \robFkFoneEliInt{} for the intended level. \\
 \bottomrule
 \end{tabular}
-\caption{The proposal's hypothesis (first three rows) and expectations, with the outcome on held-out data. Rankings are point estimates.}
+\caption{The proposal's hypothesis (first three rows) and expectations, with the outcome. Evidence is from the held-out test data, except the generator profiles (Figure~\ref{fig:profiles}), which cover all 14,400 explanations. Rankings are point estimates.}
 \label{tab:expect}
 \end{table*}
 
 \section{Discussion and limitations}
 Our study separates three claims that are easily conflated: whether the text changes with a prompt, whether a tool recognizes the prompt level, and whether a reader perceives the explanation as appropriate. Table~\ref{tab:expect} summarizes how the proposal's expectations fared. A useful audit should report human-label performance and class-specific errors before using a score to declare a generator successful. Our comparisons with two fixed-prompt LLM judges do not establish an upper bound. The 8B judge's direct answers collapse to the majority class, and its score becomes competitive only with cutoffs fit to human labels. A shared training distribution or model family could influence ratings, even if the judge does not see the generator name. In this design, however, the human labels only test GPT-4 outputs, so they do not identify a cross-generator judge preference. A follow-up should label a balanced sample from all four generators independently and evaluate multiple judge families on the same items.
 
-Measuring elementary-level success only against the requested level rewards every elementary prediction, whether or not readers agreed; comparing the predicted and human elementary rates on the same texts avoids this. Estimated success rates also depend on the decision rule. Accuracy-maximizing cutoffs understate GPT-4's success for every formula, and distribution-matched cutoffs overstate it for word count, so an audit should report its rule together with the rate.
+Measuring elementary-level success only against the requested level rewards every elementary prediction, whether or not readers agreed; comparing the predicted and human elementary rates on the same texts avoids this. Estimated success rates also depend on the decision rule. Accuracy-maximizing cutoffs understate GPT-4's success for every formula, and distribution-matched cutoffs overstate it for word count and the 8B judge's expected level, so an audit should report its rule together with the rate.
 
 The human benchmark reflects majority ratings from the released study, not assessments of comprehension by prospective learners. Our main sample deliberately retains all annotated questions, and its design does not make the perceived subset representative of all generators. The terminology inventory is learned from intended graduate versus elementary text, so some terms may capture style, topic, or generator habits rather than required knowledge. The control is useful for reliability across corpora only in a descriptive sense.
 
