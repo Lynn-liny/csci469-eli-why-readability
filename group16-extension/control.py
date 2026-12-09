@@ -74,7 +74,7 @@ def audit_input(path: Path) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=Path("data/onestopenglish_189q.jsonl"))
-    parser.add_argument("--output", type=Path, default=Path("eliwhy_project/control_results"))
+    parser.add_argument("--output", type=Path, default=Path("local_runs/control"))
     parser.add_argument("--audit-only", action="store_true")
     args = parser.parse_args()
     audit = audit_input(args.input)

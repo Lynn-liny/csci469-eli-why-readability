@@ -1,6 +1,8 @@
 # csci469-eli-why-readability
 CSCI 469 Group 16 project evaluating readability measures on ELI-Why explanations.
 
+> **Final project:** the paper, talk, code and archived results are in [`group16-extension/`](group16-extension/). Start with [`group16-extension/README.md`](group16-extension/README.md). The files below are the group's earlier development harness (November 23), kept for reference.
+
 ## Quick start
 
 ```sh

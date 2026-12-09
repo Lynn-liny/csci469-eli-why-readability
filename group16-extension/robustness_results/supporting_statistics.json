@@ -1,0 +1,116 @@
+{
+  "full_minus_word_count": {
+    "accuracy_delta": 0.03888888888888886,
+    "accuracy_delta_ci95": [
+      -0.008333333333333304,
+      0.0820138888888888
+    ],
+    "macro_f1_delta": 0.1438348267864097,
+    "macro_f1_delta_ci95": [
+      0.07725707684315003,
+      0.20226878740248141
+    ]
+  },
+  "terminology_gain_STEM": {
+    "accuracy_delta": 0.011299435028248594,
+    "accuracy_delta_ci95": [
+      0.0,
+      0.02824858757062154
+    ],
+    "macro_f1_delta": 0.023057828940181824,
+    "macro_f1_delta_ci95": [
+      0.0,
+      0.06307649165197747
+    ]
+  },
+  "terminology_gain_non-STEM": {
+    "accuracy_delta": 0.0,
+    "accuracy_delta_ci95": [
+      -0.016393442622950838,
+      0.016393442622950838
+    ],
+    "macro_f1_delta": 0.0036372914369433573,
+    "macro_f1_delta_ci95": [
+      -0.00998456156444945,
+      0.02274362164417448
+    ]
+  },
+  "control_full_minus_formulas": {
+    "accuracy_delta": 0.05847953216374269,
+    "accuracy_delta_ci95": [
+      -0.04122807017543858,
+      0.14926900584795308
+    ],
+    "macro_f1_delta": 0.07861102199764158,
+    "macro_f1_delta_ci95": [
+      -0.028052922599161798,
+      0.17942285848347805
+    ]
+  },
+  "full_model_perceived_calibrated_order": {
+    "Llama-3.2": 0.5852,
+    "GPT-4": 0.5037,
+    "Qwen-2.5": 0.4981,
+    "R1-Distilled-Llama": 0.3833
+  },
+  "rank_leaders": {
+    "all_models": {
+      "ari": "Qwen-2.5",
+      "coleman_liau": "Qwen-2.5",
+      "dale_chall": "Llama-3.2",
+      "defined_term_ratio": "GPT-4",
+      "flesch_kincaid": "Qwen-2.5",
+      "flesch_reading_ease": "Llama-3.2",
+      "m0_majority": "GPT-4",
+      "m0_word_count": "Llama-3.2",
+      "m4_add_linguistic": "Llama-3.2",
+      "m4_add_terminology": "Llama-3.2",
+      "m4_formulas": "Llama-3.2",
+      "mean_log_frequency_rank": "GPT-4",
+      "mean_noun_chunk_length": "Llama-3.2",
+      "mean_word_length": "Qwen-2.5",
+      "mean_zipf_frequency": "GPT-4",
+      "noun_chunk_token_share": "Llama-3.2",
+      "pos_adjective": "Qwen-2.5",
+      "pos_adverb": "Llama-3.2",
+      "pos_noun": "Llama-3.2",
+      "pos_prep": "Llama-3.2",
+      "pos_pronoun": "Llama-3.2",
+      "pos_verb": "Llama-3.2",
+      "rare_5000_share": "Llama-3.2",
+      "smog": "Llama-3.2",
+      "term_density": "Llama-3.2",
+      "type_token_ratio": "Llama-3.2",
+      "undefined_term_density": "Llama-3.2"
+    },
+    "perceived_calibrated_all_models": {
+      "ari": "Qwen-2.5",
+      "coleman_liau": "Llama-3.2",
+      "dale_chall": "Llama-3.2",
+      "defined_term_ratio": "GPT-4",
+      "flesch_kincaid": "Qwen-2.5",
+      "flesch_reading_ease": "Qwen-2.5",
+      "m0_majority": "GPT-4",
+      "m0_word_count": "Llama-3.2",
+      "m4_add_linguistic": "Llama-3.2",
+      "m4_add_terminology": "Llama-3.2",
+      "m4_formulas": "Llama-3.2",
+      "mean_log_frequency_rank": "Qwen-2.5",
+      "mean_noun_chunk_length": "Llama-3.2",
+      "mean_word_length": "Llama-3.2",
+      "mean_zipf_frequency": "Qwen-2.5",
+      "noun_chunk_token_share": "Llama-3.2",
+      "pos_adjective": "Llama-3.2",
+      "pos_adverb": "Llama-3.2",
+      "pos_noun": "Llama-3.2",
+      "pos_prep": "Llama-3.2",
+      "pos_pronoun": "Llama-3.2",
+      "pos_verb": "Llama-3.2",
+      "rare_5000_share": "Llama-3.2",
+      "smog": "Llama-3.2",
+      "term_density": "Llama-3.2",
+      "type_token_ratio": "Llama-3.2",
+      "undefined_term_density": "Llama-3.2"
+    }
+  }
+}

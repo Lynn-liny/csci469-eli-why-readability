@@ -1,0 +1,143 @@
+{
+  "items": 100,
+  "distinct_questions": 83,
+  "levels": [
+    "Elementary",
+    "High School",
+    "Graduate"
+  ],
+  "label_counts": {
+    "B_human": {
+      "Elementary": 36,
+      "High School": 61,
+      "Graduate": 3
+    },
+    "B_AI_first": {
+      "Elementary": 55,
+      "High School": 42,
+      "Graduate": 3
+    },
+    "released_perceived": {
+      "Elementary": 31,
+      "High School": 58,
+      "Graduate": 11
+    },
+    "intended": {
+      "Elementary": 34,
+      "High School": 33,
+      "Graduate": 33
+    }
+  },
+  "b_items_marked_unsure": 25,
+  "comparisons": {
+    "B_human_vs_released_perceived": {
+      "n": 100,
+      "exact_agreement": 0.69,
+      "quadratic_kappa": 0.5427728613569321,
+      "group_bootstrap_ci95": [
+        0.41627288885907837,
+        0.6499945988263637
+      ],
+      "linear_kappa": 0.46570148224750085,
+      "confusion": [
+        [
+          24,
+          12,
+          0
+        ],
+        [
+          7,
+          44,
+          10
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    },
+    "B_human_vs_B_AI_first": {
+      "n": 100,
+      "exact_agreement": 0.77,
+      "quadratic_kappa": 0.6330567964262923,
+      "group_bootstrap_ci95": [
+        0.4408223185191314,
+        0.7849514157475049
+      ],
+      "linear_kappa": 0.5980426424327159,
+      "confusion": [
+        [
+          34,
+          2,
+          0
+        ],
+        [
+          21,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    "B_human_vs_intended": {
+      "n": 100,
+      "exact_agreement": 0.52,
+      "quadratic_kappa": 0.4873742168217201,
+      "group_bootstrap_ci95": [
+        0.3841367289889011,
+        0.5846811332481318
+      ],
+      "linear_kappa": 0.3713854664319839,
+      "confusion": [
+        [
+          26,
+          8,
+          2
+        ],
+        [
+          8,
+          24,
+          29
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "B_AI_first_vs_released_perceived": {
+      "n": 100,
+      "exact_agreement": 0.56,
+      "quadratic_kappa": 0.36868686868686873,
+      "group_bootstrap_ci95": [
+        0.20931506960200003,
+        0.5119862041308101
+      ],
+      "linear_kappa": 0.2949110974862047,
+      "confusion": [
+        [
+          26,
+          27,
+          2
+        ],
+        [
+          5,
+          29,
+          8
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "provenance": "B_human was labelled blind by a second group member. B_AI_first is the earlier AI-only reference, not a human rater. A vs B is added only when a reviewed Sheet A export is supplied."
+}
