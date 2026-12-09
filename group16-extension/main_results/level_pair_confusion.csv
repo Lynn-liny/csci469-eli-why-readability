@@ -1,0 +1,325 @@
+target,split,measure,level_a,level_b,confusion_a_as_b,confusion_b_as_a,n_observed_a,n_observed_b
+intended,dev,m0_majority,Elementary,High School,0,960,960,960
+intended,dev,m0_majority,Elementary,Graduate,0,960,960,960
+intended,dev,m0_majority,High School,Graduate,0,0,960,960
+intended,dev,m0_word_count,Elementary,High School,70,399,960,960
+intended,dev,m0_word_count,Elementary,Graduate,186,169,960,960
+intended,dev,m0_word_count,High School,Graduate,481,75,960,960
+intended,dev,flesch_reading_ease,Elementary,High School,220,310,960,960
+intended,dev,flesch_reading_ease,Elementary,Graduate,192,137,960,960
+intended,dev,flesch_reading_ease,High School,Graduate,342,248,960,960
+intended,dev,flesch_kincaid,Elementary,High School,283,269,960,960
+intended,dev,flesch_kincaid,Elementary,Graduate,189,102,960,960
+intended,dev,flesch_kincaid,High School,Graduate,296,304,960,960
+intended,dev,dale_chall,Elementary,High School,247,221,960,960
+intended,dev,dale_chall,Elementary,Graduate,214,75,960,960
+intended,dev,dale_chall,High School,Graduate,379,254,960,960
+intended,dev,smog,Elementary,High School,298,239,960,960
+intended,dev,smog,Elementary,Graduate,196,88,960,960
+intended,dev,smog,High School,Graduate,304,302,960,960
+intended,dev,coleman_liau,Elementary,High School,180,335,960,960
+intended,dev,coleman_liau,Elementary,Graduate,256,194,960,960
+intended,dev,coleman_liau,High School,Graduate,416,173,960,960
+intended,dev,ari,Elementary,High School,289,306,960,960
+intended,dev,ari,Elementary,Graduate,188,119,960,960
+intended,dev,ari,High School,Graduate,253,353,960,960
+intended,dev,mean_zipf_frequency,Elementary,High School,202,284,960,960
+intended,dev,mean_zipf_frequency,Elementary,Graduate,254,171,960,960
+intended,dev,mean_zipf_frequency,High School,Graduate,398,192,960,960
+intended,dev,mean_log_frequency_rank,Elementary,High School,239,296,960,960
+intended,dev,mean_log_frequency_rank,Elementary,Graduate,235,199,960,960
+intended,dev,mean_log_frequency_rank,High School,Graduate,358,232,960,960
+intended,dev,type_token_ratio,Elementary,High School,50,398,960,960
+intended,dev,type_token_ratio,Elementary,Graduate,299,207,960,960
+intended,dev,type_token_ratio,High School,Graduate,524,52,960,960
+intended,dev,mean_word_length,Elementary,High School,282,304,960,960
+intended,dev,mean_word_length,Elementary,Graduate,196,183,960,960
+intended,dev,mean_word_length,High School,Graduate,313,292,960,960
+intended,dev,rare_5000_share,Elementary,High School,245,190,960,960
+intended,dev,rare_5000_share,Elementary,Graduate,297,67,960,960
+intended,dev,rare_5000_share,High School,Graduate,460,210,960,960
+intended,dev,pos_noun,Elementary,High School,127,257,960,960
+intended,dev,pos_noun,Elementary,Graduate,438,138,960,960
+intended,dev,pos_noun,High School,Graduate,570,125,960,960
+intended,dev,pos_adjective,Elementary,High School,208,229,960,960
+intended,dev,pos_adjective,Elementary,Graduate,417,143,960,960
+intended,dev,pos_adjective,High School,Graduate,528,160,960,960
+intended,dev,pos_verb,Elementary,High School,162,297,960,960
+intended,dev,pos_verb,Elementary,Graduate,359,149,960,960
+intended,dev,pos_verb,High School,Graduate,448,177,960,960
+intended,dev,pos_adverb,Elementary,High School,93,131,960,960
+intended,dev,pos_adverb,Elementary,Graduate,697,99,960,960
+intended,dev,pos_adverb,High School,Graduate,713,86,960,960
+intended,dev,pos_pronoun,Elementary,High School,213,252,960,960
+intended,dev,pos_pronoun,Elementary,Graduate,295,95,960,960
+intended,dev,pos_pronoun,High School,Graduate,465,195,960,960
+intended,dev,pos_prep,Elementary,High School,67,240,960,960
+intended,dev,pos_prep,Elementary,Graduate,603,185,960,960
+intended,dev,pos_prep,High School,Graduate,650,60,960,960
+intended,dev,mean_noun_chunk_length,Elementary,High School,166,416,960,960
+intended,dev,mean_noun_chunk_length,Elementary,Graduate,241,274,960,960
+intended,dev,mean_noun_chunk_length,High School,Graduate,339,192,960,960
+intended,dev,noun_chunk_token_share,Elementary,High School,234,253,960,960
+intended,dev,noun_chunk_token_share,Elementary,Graduate,299,121,960,960
+intended,dev,noun_chunk_token_share,High School,Graduate,461,196,960,960
+intended,dev,term_density,Elementary,High School,235,337,960,960
+intended,dev,term_density,Elementary,Graduate,212,173,960,960
+intended,dev,term_density,High School,Graduate,346,263,960,960
+intended,dev,defined_term_ratio,Elementary,High School,6,1,960,960
+intended,dev,defined_term_ratio,Elementary,Graduate,953,0,960,960
+intended,dev,defined_term_ratio,High School,Graduate,953,11,960,960
+intended,dev,undefined_term_density,Elementary,High School,235,340,960,960
+intended,dev,undefined_term_density,Elementary,Graduate,211,178,960,960
+intended,dev,undefined_term_density,High School,Graduate,345,262,960,960
+intended,dev,m4_formulas,Elementary,High School,169,308,960,960
+intended,dev,m4_formulas,Elementary,Graduate,187,106,960,960
+intended,dev,m4_formulas,High School,Graduate,349,213,960,960
+intended,dev,m4_add_linguistic,Elementary,High School,194,312,960,960
+intended,dev,m4_add_linguistic,Elementary,Graduate,99,52,960,960
+intended,dev,m4_add_linguistic,High School,Graduate,287,205,960,960
+intended,dev,m4_add_terminology,Elementary,High School,178,306,960,960
+intended,dev,m4_add_terminology,Elementary,Graduate,107,48,960,960
+intended,dev,m4_add_terminology,High School,Graduate,273,228,960,960
+intended,test,m0_majority,Elementary,High School,0,1440,1440,1440
+intended,test,m0_majority,Elementary,Graduate,0,1440,1440,1440
+intended,test,m0_majority,High School,Graduate,0,0,1440,1440
+intended,test,m0_word_count,Elementary,High School,97,564,1440,1440
+intended,test,m0_word_count,Elementary,Graduate,255,267,1440,1440
+intended,test,m0_word_count,High School,Graduate,754,95,1440,1440
+intended,test,flesch_reading_ease,Elementary,High School,285,529,1440,1440
+intended,test,flesch_reading_ease,Elementary,Graduate,266,243,1440,1440
+intended,test,flesch_reading_ease,High School,Graduate,447,364,1440,1440
+intended,test,flesch_kincaid,Elementary,High School,372,454,1440,1440
+intended,test,flesch_kincaid,Elementary,Graduate,237,153,1440,1440
+intended,test,flesch_kincaid,High School,Graduate,398,488,1440,1440
+intended,test,dale_chall,Elementary,High School,316,392,1440,1440
+intended,test,dale_chall,Elementary,Graduate,303,141,1440,1440
+intended,test,dale_chall,High School,Graduate,516,408,1440,1440
+intended,test,smog,Elementary,High School,375,409,1440,1440
+intended,test,smog,Elementary,Graduate,245,145,1440,1440
+intended,test,smog,High School,Graduate,429,473,1440,1440
+intended,test,coleman_liau,Elementary,High School,225,546,1440,1440
+intended,test,coleman_liau,Elementary,Graduate,368,306,1440,1440
+intended,test,coleman_liau,High School,Graduate,536,262,1440,1440
+intended,test,ari,Elementary,High School,406,500,1440,1440
+intended,test,ari,Elementary,Graduate,232,194,1440,1440
+intended,test,ari,High School,Graduate,345,542,1440,1440
+intended,test,mean_zipf_frequency,Elementary,High School,278,462,1440,1440
+intended,test,mean_zipf_frequency,Elementary,Graduate,381,242,1440,1440
+intended,test,mean_zipf_frequency,High School,Graduate,591,353,1440,1440
+intended,test,mean_log_frequency_rank,Elementary,High School,328,473,1440,1440
+intended,test,mean_log_frequency_rank,Elementary,Graduate,347,292,1440,1440
+intended,test,mean_log_frequency_rank,High School,Graduate,538,388,1440,1440
+intended,test,type_token_ratio,Elementary,High School,86,573,1440,1440
+intended,test,type_token_ratio,Elementary,Graduate,470,323,1440,1440
+intended,test,type_token_ratio,High School,Graduate,793,69,1440,1440
+intended,test,mean_word_length,Elementary,High School,380,477,1440,1440
+intended,test,mean_word_length,Elementary,Graduate,273,274,1440,1440
+intended,test,mean_word_length,High School,Graduate,396,485,1440,1440
+intended,test,rare_5000_share,Elementary,High School,337,345,1440,1440
+intended,test,rare_5000_share,Elementary,Graduate,423,98,1440,1440
+intended,test,rare_5000_share,High School,Graduate,629,365,1440,1440
+intended,test,pos_noun,Elementary,High School,223,427,1440,1440
+intended,test,pos_noun,Elementary,Graduate,588,251,1440,1440
+intended,test,pos_noun,High School,Graduate,786,205,1440,1440
+intended,test,pos_adjective,Elementary,High School,288,345,1440,1440
+intended,test,pos_adjective,Elementary,Graduate,609,204,1440,1440
+intended,test,pos_adjective,High School,Graduate,784,251,1440,1440
+intended,test,pos_verb,Elementary,High School,234,489,1440,1440
+intended,test,pos_verb,Elementary,Graduate,482,251,1440,1440
+intended,test,pos_verb,High School,Graduate,615,295,1440,1440
+intended,test,pos_adverb,Elementary,High School,119,225,1440,1440
+intended,test,pos_adverb,Elementary,Graduate,1041,188,1440,1440
+intended,test,pos_adverb,High School,Graduate,1068,133,1440,1440
+intended,test,pos_pronoun,Elementary,High School,287,422,1440,1440
+intended,test,pos_pronoun,Elementary,Graduate,435,146,1440,1440
+intended,test,pos_pronoun,High School,Graduate,674,280,1440,1440
+intended,test,pos_prep,Elementary,High School,86,378,1440,1440
+intended,test,pos_prep,Elementary,Graduate,891,308,1440,1440
+intended,test,pos_prep,High School,Graduate,937,82,1440,1440
+intended,test,mean_noun_chunk_length,Elementary,High School,262,630,1440,1440
+intended,test,mean_noun_chunk_length,Elementary,Graduate,391,397,1440,1440
+intended,test,mean_noun_chunk_length,High School,Graduate,505,303,1440,1440
+intended,test,noun_chunk_token_share,Elementary,High School,315,408,1440,1440
+intended,test,noun_chunk_token_share,Elementary,Graduate,423,179,1440,1440
+intended,test,noun_chunk_token_share,High School,Graduate,643,341,1440,1440
+intended,test,term_density,Elementary,High School,295,543,1440,1440
+intended,test,term_density,Elementary,Graduate,296,292,1440,1440
+intended,test,term_density,High School,Graduate,481,391,1440,1440
+intended,test,defined_term_ratio,Elementary,High School,10,0,1440,1440
+intended,test,defined_term_ratio,Elementary,Graduate,1429,0,1440,1440
+intended,test,defined_term_ratio,High School,Graduate,1421,8,1440,1440
+intended,test,undefined_term_density,Elementary,High School,294,544,1440,1440
+intended,test,undefined_term_density,Elementary,Graduate,296,295,1440,1440
+intended,test,undefined_term_density,High School,Graduate,477,393,1440,1440
+intended,test,m4_formulas,Elementary,High School,235,563,1440,1440
+intended,test,m4_formulas,Elementary,Graduate,255,205,1440,1440
+intended,test,m4_formulas,High School,Graduate,468,336,1440,1440
+intended,test,m4_add_linguistic,Elementary,High School,253,481,1440,1440
+intended,test,m4_add_linguistic,Elementary,Graduate,148,86,1440,1440
+intended,test,m4_add_linguistic,High School,Graduate,379,337,1440,1440
+intended,test,m4_add_terminology,Elementary,High School,266,440,1440,1440
+intended,test,m4_add_terminology,Elementary,Graduate,140,75,1440,1440
+intended,test,m4_add_terminology,High School,Graduate,352,351,1440,1440
+perceived,dev,m0_majority,Elementary,High School,63,0,63,128
+perceived,dev,m0_majority,Elementary,Graduate,0,0,63,49
+perceived,dev,m0_majority,High School,Graduate,0,49,128,49
+perceived,dev,m0_word_count,Elementary,High School,43,9,63,128
+perceived,dev,m0_word_count,Elementary,Graduate,0,0,63,49
+perceived,dev,m0_word_count,High School,Graduate,0,49,128,49
+perceived,dev,flesch_reading_ease,Elementary,High School,48,16,63,128
+perceived,dev,flesch_reading_ease,Elementary,Graduate,0,1,63,49
+perceived,dev,flesch_reading_ease,High School,Graduate,1,47,128,49
+perceived,dev,flesch_kincaid,Elementary,High School,49,10,63,128
+perceived,dev,flesch_kincaid,Elementary,Graduate,0,1,63,49
+perceived,dev,flesch_kincaid,High School,Graduate,2,46,128,49
+perceived,dev,dale_chall,Elementary,High School,38,15,63,128
+perceived,dev,dale_chall,Elementary,Graduate,0,4,63,49
+perceived,dev,dale_chall,High School,Graduate,1,45,128,49
+perceived,dev,smog,Elementary,High School,42,14,63,128
+perceived,dev,smog,Elementary,Graduate,0,2,63,49
+perceived,dev,smog,High School,Graduate,1,44,128,49
+perceived,dev,coleman_liau,Elementary,High School,57,10,63,128
+perceived,dev,coleman_liau,Elementary,Graduate,0,2,63,49
+perceived,dev,coleman_liau,High School,Graduate,1,47,128,49
+perceived,dev,ari,Elementary,High School,44,13,63,128
+perceived,dev,ari,Elementary,Graduate,0,3,63,49
+perceived,dev,ari,High School,Graduate,2,42,128,49
+perceived,dev,mean_zipf_frequency,Elementary,High School,37,18,63,128
+perceived,dev,mean_zipf_frequency,Elementary,Graduate,2,3,63,49
+perceived,dev,mean_zipf_frequency,High School,Graduate,7,44,128,49
+perceived,dev,mean_log_frequency_rank,Elementary,High School,41,22,63,128
+perceived,dev,mean_log_frequency_rank,Elementary,Graduate,0,7,63,49
+perceived,dev,mean_log_frequency_rank,High School,Graduate,1,42,128,49
+perceived,dev,type_token_ratio,Elementary,High School,62,0,63,128
+perceived,dev,type_token_ratio,Elementary,Graduate,1,0,63,49
+perceived,dev,type_token_ratio,High School,Graduate,3,45,128,49
+perceived,dev,mean_word_length,Elementary,High School,55,12,63,128
+perceived,dev,mean_word_length,Elementary,Graduate,0,1,63,49
+perceived,dev,mean_word_length,High School,Graduate,1,48,128,49
+perceived,dev,rare_5000_share,Elementary,High School,51,4,63,128
+perceived,dev,rare_5000_share,Elementary,Graduate,0,2,63,49
+perceived,dev,rare_5000_share,High School,Graduate,0,47,128,49
+perceived,dev,pos_noun,Elementary,High School,55,6,63,128
+perceived,dev,pos_noun,Elementary,Graduate,0,3,63,49
+perceived,dev,pos_noun,High School,Graduate,0,46,128,49
+perceived,dev,pos_adjective,Elementary,High School,59,4,63,128
+perceived,dev,pos_adjective,Elementary,Graduate,0,0,63,49
+perceived,dev,pos_adjective,High School,Graduate,0,49,128,49
+perceived,dev,pos_verb,Elementary,High School,58,3,63,128
+perceived,dev,pos_verb,Elementary,Graduate,0,0,63,49
+perceived,dev,pos_verb,High School,Graduate,0,49,128,49
+perceived,dev,pos_adverb,Elementary,High School,61,1,63,128
+perceived,dev,pos_adverb,Elementary,Graduate,0,1,63,49
+perceived,dev,pos_adverb,High School,Graduate,0,48,128,49
+perceived,dev,pos_pronoun,Elementary,High School,44,18,63,128
+perceived,dev,pos_pronoun,Elementary,Graduate,0,1,63,49
+perceived,dev,pos_pronoun,High School,Graduate,0,48,128,49
+perceived,dev,pos_prep,Elementary,High School,60,0,63,128
+perceived,dev,pos_prep,Elementary,Graduate,2,0,63,49
+perceived,dev,pos_prep,High School,Graduate,0,49,128,49
+perceived,dev,mean_noun_chunk_length,Elementary,High School,49,19,63,128
+perceived,dev,mean_noun_chunk_length,Elementary,Graduate,0,3,63,49
+perceived,dev,mean_noun_chunk_length,High School,Graduate,0,46,128,49
+perceived,dev,noun_chunk_token_share,Elementary,High School,52,13,63,128
+perceived,dev,noun_chunk_token_share,Elementary,Graduate,0,3,63,49
+perceived,dev,noun_chunk_token_share,High School,Graduate,0,46,128,49
+perceived,dev,term_density,Elementary,High School,53,4,63,128
+perceived,dev,term_density,Elementary,Graduate,0,2,63,49
+perceived,dev,term_density,High School,Graduate,0,47,128,49
+perceived,dev,defined_term_ratio,Elementary,High School,63,0,63,128
+perceived,dev,defined_term_ratio,Elementary,Graduate,0,0,63,49
+perceived,dev,defined_term_ratio,High School,Graduate,0,49,128,49
+perceived,dev,undefined_term_density,Elementary,High School,53,4,63,128
+perceived,dev,undefined_term_density,Elementary,Graduate,0,2,63,49
+perceived,dev,undefined_term_density,High School,Graduate,0,47,128,49
+perceived,dev,m4_formulas,Elementary,High School,43,16,63,128
+perceived,dev,m4_formulas,Elementary,Graduate,0,2,63,49
+perceived,dev,m4_formulas,High School,Graduate,2,43,128,49
+perceived,dev,m4_add_linguistic,Elementary,High School,32,21,63,128
+perceived,dev,m4_add_linguistic,Elementary,Graduate,0,1,63,49
+perceived,dev,m4_add_linguistic,High School,Graduate,4,43,128,49
+perceived,dev,m4_add_terminology,Elementary,High School,32,21,63,128
+perceived,dev,m4_add_terminology,Elementary,Graduate,0,1,63,49
+perceived,dev,m4_add_terminology,High School,Graduate,4,42,128,49
+perceived,test,m0_majority,Elementary,High School,103,0,103,213
+perceived,test,m0_majority,Elementary,Graduate,0,0,103,44
+perceived,test,m0_majority,High School,Graduate,0,44,213,44
+perceived,test,m0_word_count,Elementary,High School,68,11,103,213
+perceived,test,m0_word_count,Elementary,Graduate,0,1,103,44
+perceived,test,m0_word_count,High School,Graduate,0,43,213,44
+perceived,test,flesch_reading_ease,Elementary,High School,62,22,103,213
+perceived,test,flesch_reading_ease,Elementary,Graduate,0,2,103,44
+perceived,test,flesch_reading_ease,High School,Graduate,0,41,213,44
+perceived,test,flesch_kincaid,Elementary,High School,70,8,103,213
+perceived,test,flesch_kincaid,Elementary,Graduate,0,0,103,44
+perceived,test,flesch_kincaid,High School,Graduate,5,40,213,44
+perceived,test,dale_chall,Elementary,High School,52,35,103,213
+perceived,test,dale_chall,Elementary,Graduate,0,4,103,44
+perceived,test,dale_chall,High School,Graduate,3,39,213,44
+perceived,test,smog,Elementary,High School,55,21,103,213
+perceived,test,smog,Elementary,Graduate,1,2,103,44
+perceived,test,smog,High School,Graduate,3,37,213,44
+perceived,test,coleman_liau,Elementary,High School,79,16,103,213
+perceived,test,coleman_liau,Elementary,Graduate,0,2,103,44
+perceived,test,coleman_liau,High School,Graduate,1,42,213,44
+perceived,test,ari,Elementary,High School,70,10,103,213
+perceived,test,ari,Elementary,Graduate,1,1,103,44
+perceived,test,ari,High School,Graduate,9,36,213,44
+perceived,test,mean_zipf_frequency,Elementary,High School,69,34,103,213
+perceived,test,mean_zipf_frequency,Elementary,Graduate,2,3,103,44
+perceived,test,mean_zipf_frequency,High School,Graduate,12,37,213,44
+perceived,test,mean_log_frequency_rank,Elementary,High School,69,39,103,213
+perceived,test,mean_log_frequency_rank,Elementary,Graduate,0,3,103,44
+perceived,test,mean_log_frequency_rank,High School,Graduate,2,40,213,44
+perceived,test,type_token_ratio,Elementary,High School,102,0,103,213
+perceived,test,type_token_ratio,Elementary,Graduate,1,0,103,44
+perceived,test,type_token_ratio,High School,Graduate,9,42,213,44
+perceived,test,mean_word_length,Elementary,High School,80,16,103,213
+perceived,test,mean_word_length,Elementary,Graduate,0,2,103,44
+perceived,test,mean_word_length,High School,Graduate,1,42,213,44
+perceived,test,rare_5000_share,Elementary,High School,83,14,103,213
+perceived,test,rare_5000_share,Elementary,Graduate,1,0,103,44
+perceived,test,rare_5000_share,High School,Graduate,0,44,213,44
+perceived,test,pos_noun,Elementary,High School,86,13,103,213
+perceived,test,pos_noun,Elementary,Graduate,0,1,103,44
+perceived,test,pos_noun,High School,Graduate,0,43,213,44
+perceived,test,pos_adjective,Elementary,High School,93,5,103,213
+perceived,test,pos_adjective,Elementary,Graduate,0,0,103,44
+perceived,test,pos_adjective,High School,Graduate,0,44,213,44
+perceived,test,pos_verb,Elementary,High School,94,3,103,213
+perceived,test,pos_verb,Elementary,Graduate,0,0,103,44
+perceived,test,pos_verb,High School,Graduate,0,44,213,44
+perceived,test,pos_adverb,Elementary,High School,99,6,103,213
+perceived,test,pos_adverb,Elementary,Graduate,0,0,103,44
+perceived,test,pos_adverb,High School,Graduate,0,44,213,44
+perceived,test,pos_pronoun,Elementary,High School,64,34,103,213
+perceived,test,pos_pronoun,Elementary,Graduate,0,1,103,44
+perceived,test,pos_pronoun,High School,Graduate,0,43,213,44
+perceived,test,pos_prep,Elementary,High School,103,0,103,213
+perceived,test,pos_prep,Elementary,Graduate,0,0,103,44
+perceived,test,pos_prep,High School,Graduate,0,44,213,44
+perceived,test,mean_noun_chunk_length,Elementary,High School,70,21,103,213
+perceived,test,mean_noun_chunk_length,Elementary,Graduate,0,2,103,44
+perceived,test,mean_noun_chunk_length,High School,Graduate,0,42,213,44
+perceived,test,noun_chunk_token_share,Elementary,High School,75,15,103,213
+perceived,test,noun_chunk_token_share,Elementary,Graduate,0,2,103,44
+perceived,test,noun_chunk_token_share,High School,Graduate,0,42,213,44
+perceived,test,term_density,Elementary,High School,78,5,103,213
+perceived,test,term_density,Elementary,Graduate,0,0,103,44
+perceived,test,term_density,High School,Graduate,0,44,213,44
+perceived,test,defined_term_ratio,Elementary,High School,103,0,103,213
+perceived,test,defined_term_ratio,Elementary,Graduate,0,0,103,44
+perceived,test,defined_term_ratio,High School,Graduate,0,44,213,44
+perceived,test,undefined_term_density,Elementary,High School,78,5,103,213
+perceived,test,undefined_term_density,Elementary,Graduate,0,0,103,44
+perceived,test,undefined_term_density,High School,Graduate,0,44,213,44
+perceived,test,m4_formulas,Elementary,High School,50,19,103,213
+perceived,test,m4_formulas,Elementary,Graduate,0,3,103,44
+perceived,test,m4_formulas,High School,Graduate,7,37,213,44
+perceived,test,m4_add_linguistic,Elementary,High School,42,21,103,213
+perceived,test,m4_add_linguistic,Elementary,Graduate,0,1,103,44
+perceived,test,m4_add_linguistic,High School,Graduate,10,37,213,44
+perceived,test,m4_add_terminology,Elementary,High School,40,21,103,213
+perceived,test,m4_add_terminology,Elementary,Graduate,0,1,103,44
+perceived,test,m4_add_terminology,High School,Graduate,11,36,213,44

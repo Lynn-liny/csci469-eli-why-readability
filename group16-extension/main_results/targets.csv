@@ -1,0 +1,7 @@
+target,split,n,questions,support,generators
+intended,train,7200,600,"[2400, 2400, 2400]",GPT-4;Llama-3.2;Qwen-2.5;R1-Distilled-Llama
+intended,dev,2880,240,"[960, 960, 960]",GPT-4;Llama-3.2;Qwen-2.5;R1-Distilled-Llama
+intended,test,4320,360,"[1440, 1440, 1440]",GPT-4;Llama-3.2;Qwen-2.5;R1-Distilled-Llama
+perceived,train,600,200,"[158, 353, 89]",GPT-4
+perceived,dev,240,80,"[63, 128, 49]",GPT-4
+perceived,test,360,120,"[103, 213, 44]",GPT-4

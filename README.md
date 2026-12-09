@@ -1,6 +1,8 @@
 # csci469-eli-why-readability
 CSCI 469 Group 16 project evaluating readability measures on ELI-Why explanations.
 
+> **Final project:** the paper, talk, code and archived results are in [`group16-extension/`](group16-extension/). Start with [`group16-extension/README.md`](group16-extension/README.md). The files below are the group's earlier development harness (November 23), kept for reference.
+
 ## Quick start
 
 ```sh
@@ -45,3 +47,7 @@ print the same numbers as before.
 
 See `outputs/dev_summary.md`. Test-split rows are scored in
 `outputs/scores.jsonl` for later use but are not evaluated.
+
+## Group 16 final evaluation extension
+
+See [the reproducibility guide](group16-extension/README.md), [paper draft](group16-extension/deliverables/Group16_ELI-Why_Paper.pdf), and [talk slides](group16-extension/deliverables/Group16_ELI-Why_Talk.pptx) for the full-corpus experiment, the OneStopEnglish control, and the fixed-prompt judge. The [100-item B AI reference](group16-extension/results/annotation/sheet_B_AI_reference.csv) is separate from the blank human annotation template.

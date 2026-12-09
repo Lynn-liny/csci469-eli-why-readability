@@ -1,0 +1,26 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF (Q8_0)",
+  "model_url": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct-GGUF/resolve/593b5a2e04c8f3e4ee880263f93e0bd2901ad47f/smollm2-360m-instruct-q8_0.gguf",
+  "model_sha256": "48ab3034d0dd401fbc721eb1df3217902fee7dab9078992d66431f09b7750201",
+  "llama_cpp_python_version": "0.3.23",
+  "prompt_prefix": "<|im_start|>system\nYou assess the educational background needed to understand an explanation.<|im_end|>\n<|im_start|>user\nClassify the explanation by the minimum background a reader needs for its main reasoning. Use the background assumed by the explanation, not the topic alone or sentence length alone. A = Elementary School: everyday words and concrete examples, with unfamiliar ideas explained. B = High School: standard school-level academic concepts and vocabulary, but not specialist training. C = Graduate School: substantial specialist concepts, technical mechanisms, or advanced theory are necessary and not explained in everyday terms. Return exactly one letter: A, B, or C.\n\nExplanation:\n",
+  "prompt_suffix": "<|im_end|>\n<|im_start|>assistant\nAnswer:",
+  "prompt_sha256": "6ae69a5b7e660cad4b3be9c9dc01c3d7cbe76fb66b9bd16f50195c75161fa700",
+  "scores": "argmax of raw next-token logits over one-token completions A/B/C with leading space",
+  "score_normalization": "softmax over A/B/C only",
+  "input": "explanation only",
+  "split_name": "test",
+  "questions": 120,
+  "expected_rows": 360,
+  "split_sha256": "32cb20fed6eaaf58e121a3c455e086e2ce8ed827725012eca43b9ccb29b01663",
+  "perceived_sha256": "c153e1e01a681d144ff358e8e8e003f8e6d6b35200ef629662e04b233ca41e9e",
+  "role": "fixed-prompt alternative-family comparator; not a mathematical upper bound",
+  "threads": 8,
+  "label_tokens": {
+    "A": 330,
+    "B": 389,
+    "C": 340
+  },
+  "rows": 360,
+  "elapsed_seconds": 285.7773462089999
+}

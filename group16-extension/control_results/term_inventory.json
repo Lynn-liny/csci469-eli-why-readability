@@ -1,0 +1,806 @@
+[
+  {
+    "term": "decade",
+    "g2": 17.445135007134898,
+    "graduate_count": 12,
+    "elementary_count": 0
+  },
+  {
+    "term": "decades",
+    "g2": 15.925641731568394,
+    "graduate_count": 11,
+    "elementary_count": 0
+  },
+  {
+    "term": "scale",
+    "g2": 14.418785299760039,
+    "graduate_count": 10,
+    "elementary_count": 0
+  },
+  {
+    "term": "efforts",
+    "g2": 11.65495954355174,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "focus",
+    "g2": 11.65495954355174,
+    "graduate_count": 12,
+    "elementary_count": 1
+  },
+  {
+    "term": "policy",
+    "g2": 11.442116566826055,
+    "graduate_count": 8,
+    "elementary_count": 0
+  },
+  {
+    "term": "agency",
+    "g2": 9.97188542508625,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "approach",
+    "g2": 9.97188542508625,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "consumption",
+    "g2": 9.97188542508625,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "extent",
+    "g2": 9.97188542508625,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "hands",
+    "g2": 9.97188542508625,
+    "graduate_count": 7,
+    "elementary_count": 0
+  },
+  {
+    "term": "attempt",
+    "g2": 8.513453029096137,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "concerns",
+    "g2": 8.513453029096137,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "models",
+    "g2": 8.513453029096137,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "statement",
+    "g2": 8.513453029096137,
+    "graduate_count": 6,
+    "elementary_count": 0
+  },
+  {
+    "term": "terms",
+    "g2": 7.716956846838601,
+    "graduate_count": 9,
+    "elementary_count": 1
+  },
+  {
+    "term": "vast majority",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "accounts",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "competition",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "concern",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "consequences",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "estimates",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "factor",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "fears",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "finding",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "firm",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "measures",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "policymakers",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "practice",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "reporters",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "response",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "thatõs",
+    "g2": 7.066623397349505,
+    "graduate_count": 5,
+    "elementary_count": 0
+  },
+  {
+    "term": "decline",
+    "g2": 6.468457282034023,
+    "graduate_count": 8,
+    "elementary_count": 1
+  },
+  {
+    "term": "development",
+    "g2": 6.468457282034023,
+    "graduate_count": 8,
+    "elementary_count": 1
+  },
+  {
+    "term": "generation",
+    "g2": 6.468457282034023,
+    "graduate_count": 8,
+    "elementary_count": 1
+  },
+  {
+    "term": "issue",
+    "g2": 6.468457282034023,
+    "graduate_count": 8,
+    "elementary_count": 1
+  },
+  {
+    "term": "officials",
+    "g2": 6.468457282034023,
+    "graduate_count": 8,
+    "elementary_count": 1
+  },
+  {
+    "term": "majority",
+    "g2": 6.181735025865014,
+    "graduate_count": 10,
+    "elementary_count": 2
+  },
+  {
+    "term": "appearance",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "applications",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "attempts",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "career",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "contribution",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "depth",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "distribution",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "doubt",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "expectations",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "findings",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "force",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "humanity",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "intelligence",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "model",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "moments",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "opportunities",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "popularity",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "prospect",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "reaction",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "revenue",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "shelves",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "status",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "tendency",
+    "g2": 5.63120558163782,
+    "graduate_count": 4,
+    "elementary_count": 0
+  },
+  {
+    "term": "impact",
+    "g2": 5.485208138999651,
+    "graduate_count": 13,
+    "elementary_count": 4
+  },
+  {
+    "term": "members",
+    "g2": 5.485208138999651,
+    "graduate_count": 13,
+    "elementary_count": 4
+  },
+  {
+    "term": "levels",
+    "g2": 5.35739863016293,
+    "graduate_count": 19,
+    "elementary_count": 8
+  },
+  {
+    "term": "conditions",
+    "g2": 5.259870351647814,
+    "graduate_count": 7,
+    "elementary_count": 1
+  },
+  {
+    "term": "dozens",
+    "g2": 5.259870351647814,
+    "graduate_count": 7,
+    "elementary_count": 1
+  },
+  {
+    "term": "shift",
+    "g2": 5.259870351647814,
+    "graduate_count": 7,
+    "elementary_count": 1
+  },
+  {
+    "term": "access",
+    "g2": 5.091985916625423,
+    "graduate_count": 9,
+    "elementary_count": 2
+  },
+  {
+    "term": "nature",
+    "g2": 4.553930938623192,
+    "graduate_count": 12,
+    "elementary_count": 4
+  },
+  {
+    "term": "culture",
+    "g2": 4.253427359910534,
+    "graduate_count": 10,
+    "elementary_count": 3
+  },
+  {
+    "term": "four decades",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "past decade",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "arrangement",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "assets",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "assistance",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "authority",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "benefit",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "boundaries",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "category",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "charges",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "claim",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "communities",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "conservationists",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "coverage",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "databases",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "diets",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "doubts",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "entrepreneurs",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "exception",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "excess",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "expense",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "factors",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "gdp",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "gures",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "households",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "impacts",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "implications",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "incidents",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "indication",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "initiative",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "instance",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "intention",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "management",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "medium",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "needs",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "observations",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "odds",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "offences",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "operations",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "option",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "papers",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "profile",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "proposals",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "replacement",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "respondents",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "revenues",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "roles",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "scores",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "specialist",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "speculation",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "strategy",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "suspicion",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "thereõs",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "topic",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "upwards",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "varieties",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "venture",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "òand",
+    "g2": 4.207013490290016,
+    "graduate_count": 3,
+    "elementary_count": 0
+  },
+  {
+    "term": "goals",
+    "g2": 4.099061095863049,
+    "graduate_count": 6,
+    "elementary_count": 1
+  },
+  {
+    "term": "locals",
+    "g2": 4.099061095863049,
+    "graduate_count": 6,
+    "elementary_count": 1
+  },
+  {
+    "term": "notes",
+    "g2": 4.099061095863049,
+    "graduate_count": 6,
+    "elementary_count": 1
+  },
+  {
+    "term": "properties",
+    "g2": 4.099061095863049,
+    "graduate_count": 6,
+    "elementary_count": 1
+  },
+  {
+    "term": "weight",
+    "g2": 4.099061095863049,
+    "graduate_count": 6,
+    "elementary_count": 1
+  },
+  {
+    "term": "series",
+    "g2": 4.054932193942918,
+    "graduate_count": 8,
+    "elementary_count": 2
+  }
+]

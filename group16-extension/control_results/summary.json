@@ -1,0 +1,93 @@
+{
+  "corpus": "control",
+  "input_name": "onestopenglish_189q.jsonl",
+  "input_sha256": "12713c01e08a2427d9b49566c00bdfaaf0ee6d9a0a80efbc5fd70696d7cfd706",
+  "seed": 469,
+  "level_order": [
+    "Elementary",
+    "Intermediate",
+    "Advanced"
+  ],
+  "splits": {
+    "dev": {
+      "rows": 111,
+      "questions": 37
+    },
+    "test": {
+      "rows": 171,
+      "questions": 57
+    },
+    "train": {
+      "rows": 285,
+      "questions": 95
+    }
+  },
+  "evaluated": [
+    "dev",
+    "test"
+  ],
+  "target_counts": [
+    {
+      "target": "intended",
+      "split": "train",
+      "n": 285,
+      "questions": 95,
+      "support": [
+        95,
+        95,
+        95
+      ],
+      "generators": "Human editors"
+    },
+    {
+      "target": "intended",
+      "split": "dev",
+      "n": 111,
+      "questions": 37,
+      "support": [
+        37,
+        37,
+        37
+      ],
+      "generators": "Human editors"
+    },
+    {
+      "target": "intended",
+      "split": "test",
+      "n": 171,
+      "questions": 57,
+      "support": [
+        57,
+        57,
+        57
+      ],
+      "generators": "Human editors"
+    }
+  ],
+  "term_summary": {
+    "graduate_documents": 95,
+    "elementary_documents": 95,
+    "candidate_inventory": 134,
+    "retained": 134
+  },
+  "human_ranking": {},
+  "bootstrap_replicates": 500,
+  "exact_text_duplicates_across_splits": 0,
+  "packages": {
+    "textstat": "0.7.13",
+    "nltk": "3.9.2",
+    "wordfreq": "3.1.1",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "smog_lt_30_sentence_rows": 169,
+  "error_flags_status": "automatic triage indicators, not human-reviewed categories",
+  "error_flag_cutoffs_train_only": {
+    "short": 17.05263157894737,
+    "long": 22.136363636363637,
+    "high_terms": 0.0113314447592068,
+    "easy": 0.13005272407732865
+  }
+}

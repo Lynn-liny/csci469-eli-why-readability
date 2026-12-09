@@ -1,0 +1,54 @@
+{
+  "n": 360,
+  "label_order": [
+    "Elementary",
+    "High School",
+    "Graduate"
+  ],
+  "perceived": {
+    "accuracy": 0.26666666666666666,
+    "macro_f1": 0.23724089900061138,
+    "ordinal_mae": 0.8805555555555555,
+    "spearman": 0.07238489251584868,
+    "confusion_gold_rows_pred_columns": [
+      [
+        71,
+        1,
+        31
+      ],
+      [
+        127,
+        3,
+        83
+      ],
+      [
+        22,
+        0,
+        22
+      ]
+    ]
+  },
+  "intended": {
+    "accuracy": 0.35555555555555557,
+    "macro_f1": 0.28849521663504113,
+    "ordinal_mae": 0.95,
+    "spearman": 0.03103425068321263,
+    "confusion_gold_rows_pred_columns": [
+      [
+        74,
+        3,
+        43
+      ],
+      [
+        79,
+        1,
+        40
+      ],
+      [
+        67,
+        0,
+        53
+      ]
+    ]
+  }
+}

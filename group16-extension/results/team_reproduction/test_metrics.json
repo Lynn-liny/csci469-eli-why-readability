@@ -1,0 +1,1434 @@
+{
+  "source_sha256": "c153e1e01a681d144ff358e8e8e003f8e6d6b35200ef629662e04b233ca41e9e",
+  "seed": 469,
+  "measures": {
+    "word_count": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          72,
+          286
+        ],
+        "accuracy": 0.6555555555555556,
+        "macro_f1": 0.42467940459885456,
+        "mean_absolute_ordinal_error": 0.3472222222222222,
+        "per_level_f1": {
+          "Elementary": 0.4666666666666667,
+          "High School": 0.7648183556405354,
+          "Graduate": 0.0425531914893617
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            35,
+            68,
+            0
+          ],
+          [
+            11,
+            200,
+            2
+          ],
+          [
+            1,
+            42,
+            1
+          ]
+        ],
+        "spearman_rho": 0.5900215020932018,
+        "spearman_rho_controlling_length": 0.0
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          93,
+          147
+        ],
+        "accuracy": 0.6444444444444445,
+        "macro_f1": 0.6456322920310993,
+        "mean_absolute_ordinal_error": 0.38333333333333336,
+        "per_level_f1": {
+          "Elementary": 0.7355371900826446,
+          "High School": 0.5203252032520326,
+          "Graduate": 0.6810344827586207
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            89,
+            27,
+            4
+          ],
+          [
+            27,
+            64,
+            29
+          ],
+          [
+            6,
+            35,
+            79
+          ]
+        ],
+        "spearman_rho": 0.7161305055986861,
+        "spearman_rho_controlling_length": 0.0
+      }
+    },
+    "flesch_kincaid": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          10.055565217391308,
+          17.676203703703703
+        ],
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.4914552609417322,
+        "mean_absolute_ordinal_error": 0.3388888888888889,
+        "per_level_f1": {
+          "Elementary": 0.5276073619631901,
+          "High School": 0.7649402390438247,
+          "Graduate": 0.18181818181818182
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            43,
+            60,
+            0
+          ],
+          [
+            15,
+            192,
+            6
+          ],
+          [
+            2,
+            37,
+            5
+          ]
+        ],
+        "spearman_rho": 0.481881194003955,
+        "spearman_rho_controlling_length": 0.2905113710158595
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          11.727272727272727,
+          14.017068965517243
+        ],
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.46346060966337554,
+        "mean_absolute_ordinal_error": 0.6194444444444445,
+        "per_level_f1": {
+          "Elementary": 0.5475285171102662,
+          "High School": 0.30303030303030304,
+          "Graduate": 0.5398230088495575
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            72,
+            30,
+            18
+          ],
+          [
+            58,
+            35,
+            27
+          ],
+          [
+            13,
+            46,
+            61
+          ]
+        ],
+        "spearman_rho": 0.47757730225662287,
+        "spearman_rho_controlling_length": 0.23426487887432393
+      }
+    },
+    "flesch_reading_ease": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          59.31737068965519,
+          2.565000000000026
+        ],
+        "accuracy": 0.6555555555555556,
+        "macro_f1": 0.4220348676448734,
+        "mean_absolute_ordinal_error": 0.35,
+        "per_level_f1": {
+          "Elementary": 0.4563758389261745,
+          "High School": 0.767175572519084,
+          "Graduate": 0.0425531914893617
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            34,
+            69,
+            0
+          ],
+          [
+            10,
+            201,
+            2
+          ],
+          [
+            2,
+            41,
+            1
+          ]
+        ],
+        "spearman_rho": 0.4438947074722582,
+        "spearman_rho_controlling_length": 0.22938825344021654
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          46.53383084577118,
+          28.38644200626962
+        ],
+        "accuracy": 0.49444444444444446,
+        "macro_f1": 0.4980090122137494,
+        "mean_absolute_ordinal_error": 0.5833333333333334,
+        "per_level_f1": {
+          "Elementary": 0.5188284518828452,
+          "High School": 0.3937007874015748,
+          "Graduate": 0.5814977973568282
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            62,
+            43,
+            15
+          ],
+          [
+            44,
+            50,
+            26
+          ],
+          [
+            13,
+            41,
+            66
+          ]
+        ],
+        "spearman_rho": 0.4793778130441688,
+        "spearman_rho_controlling_length": 0.22528474371744436
+      }
+    },
+    "ari": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          8.728928571428568,
+          18.280210084033612
+        ],
+        "accuracy": 0.6222222222222222,
+        "macro_f1": 0.4124034073787077,
+        "mean_absolute_ordinal_error": 0.38333333333333336,
+        "per_level_f1": {
+          "Elementary": 0.28125,
+          "High School": 0.7490636704119851,
+          "Graduate": 0.20689655172413793
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            18,
+            84,
+            1
+          ],
+          [
+            6,
+            200,
+            7
+          ],
+          [
+            1,
+            37,
+            6
+          ]
+        ],
+        "spearman_rho": 0.42403579590015533,
+        "spearman_rho_controlling_length": 0.2554713218998408
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          12.335794392523361,
+          13.255317460317457
+        ],
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.41732458527552946,
+        "mean_absolute_ordinal_error": 0.7027777777777777,
+        "per_level_f1": {
+          "Elementary": 0.5472972972972973,
+          "High School": 0.1437908496732026,
+          "Graduate": 0.5608856088560885
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            81,
+            8,
+            31
+          ],
+          [
+            65,
+            11,
+            44
+          ],
+          [
+            30,
+            14,
+            76
+          ]
+        ],
+        "spearman_rho": 0.42397115836567006,
+        "spearman_rho_controlling_length": 0.21704197597425004
+      }
+    },
+    "dale_chall": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          9.870493009708738,
+          13.79602918660287
+        ],
+        "accuracy": 0.6305555555555555,
+        "macro_f1": 0.4201020470450522,
+        "mean_absolute_ordinal_error": 0.38055555555555554,
+        "per_level_f1": {
+          "Elementary": 0.5284974093264249,
+          "High School": 0.7318087318087318,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            51,
+            52,
+            0
+          ],
+          [
+            35,
+            176,
+            2
+          ],
+          [
+            4,
+            40,
+            0
+          ]
+        ],
+        "spearman_rho": 0.44574477665144596,
+        "spearman_rho_controlling_length": 0.1995938123711233
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          10.834720105820107,
+          12.013749645390071
+        ],
+        "accuracy": 0.5361111111111111,
+        "macro_f1": 0.5309973531524871,
+        "mean_absolute_ordinal_error": 0.5416666666666666,
+        "per_level_f1": {
+          "Elementary": 0.6219081272084805,
+          "High School": 0.39826839826839827,
+          "Graduate": 0.5728155339805825
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            88,
+            25,
+            7
+          ],
+          [
+            54,
+            46,
+            20
+          ],
+          [
+            21,
+            40,
+            59
+          ]
+        ],
+        "spearman_rho": 0.5462587451613807,
+        "spearman_rho_controlling_length": 0.28904213114938077
+      }
+    },
+    "smog": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          11.429527900616531,
+          19.48791578843652
+        ],
+        "accuracy": 0.675,
+        "macro_f1": 0.45037679306719286,
+        "mean_absolute_ordinal_error": 0.33055555555555555,
+        "per_level_f1": {
+          "Elementary": 0.48322147651006714,
+          "High School": 0.780952380952381,
+          "Graduate": 0.08695652173913043
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            36,
+            67,
+            0
+          ],
+          [
+            8,
+            205,
+            0
+          ],
+          [
+            2,
+            40,
+            2
+          ]
+        ],
+        "spearman_rho": 0.45214930866463465,
+        "spearman_rho_controlling_length": 0.2562054465188246
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          13.81666964889586,
+          15.470042427545799
+        ],
+        "accuracy": 0.4888888888888889,
+        "macro_f1": 0.4816116653454431,
+        "mean_absolute_ordinal_error": 0.6222222222222222,
+        "per_level_f1": {
+          "Elementary": 0.5401459854014599,
+          "High School": 0.32710280373831774,
+          "Graduate": 0.5775862068965517
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            74,
+            27,
+            19
+          ],
+          [
+            59,
+            35,
+            26
+          ],
+          [
+            21,
+            32,
+            67
+          ]
+        ],
+        "spearman_rho": 0.4542907051608133,
+        "spearman_rho_controlling_length": 0.20776662067444326
+      }
+    },
+    "coleman_liau": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          9.491914893617018,
+          20.432090395480227
+        ],
+        "accuracy": 0.6138888888888889,
+        "macro_f1": 0.36116218245850273,
+        "mean_absolute_ordinal_error": 0.39166666666666666,
+        "per_level_f1": {
+          "Elementary": 0.3424657534246575,
+          "High School": 0.7410207939508506,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            25,
+            78,
+            0
+          ],
+          [
+            16,
+            196,
+            1
+          ],
+          [
+            2,
+            42,
+            0
+          ]
+        ],
+        "spearman_rho": 0.3447204552614411,
+        "spearman_rho_controlling_length": 0.15172660827943524
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          13.515348837209302,
+          14.950243902439023
+        ],
+        "accuracy": 0.48055555555555557,
+        "macro_f1": 0.4593816679994664,
+        "mean_absolute_ordinal_error": 0.6694444444444444,
+        "per_level_f1": {
+          "Elementary": 0.5562913907284768,
+          "High School": 0.2810810810810811,
+          "Graduate": 0.5407725321888412
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            84,
+            14,
+            22
+          ],
+          [
+            66,
+            26,
+            28
+          ],
+          [
+            32,
+            25,
+            63
+          ]
+        ],
+        "spearman_rho": 0.4006954400982261,
+        "spearman_rho_controlling_length": 0.1854367352464891
+      }
+    },
+    "mean_word_length": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          4.595238095238095,
+          6.489583333333333
+        ],
+        "accuracy": 0.6027777777777777,
+        "macro_f1": 0.34950928347618926,
+        "mean_absolute_ordinal_error": 0.4027777777777778,
+        "per_level_f1": {
+          "Elementary": 0.3150684931506849,
+          "High School": 0.7334593572778828,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            23,
+            80,
+            0
+          ],
+          [
+            18,
+            194,
+            1
+          ],
+          [
+            2,
+            42,
+            0
+          ]
+        ],
+        "spearman_rho": 0.3222897287561004,
+        "spearman_rho_controlling_length": 0.12523505973005244
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          5.2578125,
+          5.470588235294118
+        ],
+        "accuracy": 0.4777777777777778,
+        "macro_f1": 0.4478808856946573,
+        "mean_absolute_ordinal_error": 0.6944444444444444,
+        "per_level_f1": {
+          "Elementary": 0.5503355704697986,
+          "High School": 0.25,
+          "Graduate": 0.5433070866141733
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            82,
+            9,
+            29
+          ],
+          [
+            63,
+            21,
+            36
+          ],
+          [
+            33,
+            18,
+            69
+          ]
+        ],
+        "spearman_rho": 0.3910720243473375,
+        "spearman_rho_controlling_length": 0.17567225399324352
+      }
+    },
+    "mean_sentence_length": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          9.4,
+          33
+        ],
+        "accuracy": 0.5888888888888889,
+        "macro_f1": 0.24708624708624707,
+        "mean_absolute_ordinal_error": 0.4111111111111111,
+        "per_level_f1": {
+          "Elementary": 0.0,
+          "High School": 0.7412587412587412,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            0,
+            103,
+            0
+          ],
+          [
+            0,
+            212,
+            1
+          ],
+          [
+            0,
+            44,
+            0
+          ]
+        ],
+        "spearman_rho": 0.21807452067509175,
+        "spearman_rho_controlling_length": 0.19901189731651903
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          19.4,
+          20.875
+        ],
+        "accuracy": 0.4,
+        "macro_f1": 0.3711168820420596,
+        "mean_absolute_ordinal_error": 0.8583333333333333,
+        "per_level_f1": {
+          "Elementary": 0.4811594202898551,
+          "High School": 0.24539877300613497,
+          "Graduate": 0.3867924528301887
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            83,
+            10,
+            27
+          ],
+          [
+            76,
+            20,
+            24
+          ],
+          [
+            66,
+            13,
+            41
+          ]
+        ],
+        "spearman_rho": 0.10557891514986625,
+        "spearman_rho_controlling_length": 0.0503428621660968
+      }
+    },
+    "mattr": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          32.03703703703704,
+          46.86538461538461
+        ],
+        "accuracy": 0.5972222222222222,
+        "macro_f1": 0.2778176406494991,
+        "mean_absolute_ordinal_error": 0.4027777777777778,
+        "per_level_f1": {
+          "Elementary": 0.09009009009009009,
+          "High School": 0.7433628318584071,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            5,
+            98,
+            0
+          ],
+          [
+            3,
+            210,
+            0
+          ],
+          [
+            0,
+            44,
+            0
+          ]
+        ],
+        "spearman_rho": 0.10055011791942571,
+        "spearman_rho_controlling_length": 0.02612763000825535
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          39.25,
+          41.96875
+        ],
+        "accuracy": 0.3638888888888889,
+        "macro_f1": 0.36408936187860286,
+        "mean_absolute_ordinal_error": 0.8138888888888889,
+        "per_level_f1": {
+          "Elementary": 0.4067796610169492,
+          "High School": 0.34782608695652173,
+          "Graduate": 0.33766233766233766
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            48,
+            40,
+            32
+          ],
+          [
+            36,
+            44,
+            40
+          ],
+          [
+            32,
+            49,
+            39
+          ]
+        ],
+        "spearman_rho": 0.10361127164406418,
+        "spearman_rho_controlling_length": 0.010034303895909523
+      }
+    },
+    "mean_zipf": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          5.7668333333333335,
+          5.3280473372781065
+        ],
+        "accuracy": 0.5666666666666667,
+        "macro_f1": 0.4064943252668019,
+        "mean_absolute_ordinal_error": 0.44722222222222224,
+        "per_level_f1": {
+          "Elementary": 0.37209302325581395,
+          "High School": 0.688659793814433,
+          "Graduate": 0.15873015873015872
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            32,
+            69,
+            2
+          ],
+          [
+            34,
+            167,
+            12
+          ],
+          [
+            3,
+            36,
+            5
+          ]
+        ],
+        "spearman_rho": 0.31102199365939115,
+        "spearman_rho_controlling_length": 0.13705615367113969
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          5.650705882352941,
+          5.4682352941176475
+        ],
+        "accuracy": 0.5138888888888888,
+        "macro_f1": 0.5138423244945647,
+        "mean_absolute_ordinal_error": 0.5611111111111111,
+        "per_level_f1": {
+          "Elementary": 0.5882352941176471,
+          "High School": 0.45588235294117646,
+          "Graduate": 0.49740932642487046
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            75,
+            36,
+            9
+          ],
+          [
+            42,
+            62,
+            16
+          ],
+          [
+            18,
+            54,
+            48
+          ]
+        ],
+        "spearman_rho": 0.49144110892024045,
+        "spearman_rho_controlling_length": 0.3668096840960562
+      }
+    },
+    "oov_5000": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.08791208791208792,
+          0.32710280373831774
+        ],
+        "accuracy": 0.6055555555555555,
+        "macro_f1": 0.3392720724653498,
+        "mean_absolute_ordinal_error": 0.3972222222222222,
+        "per_level_f1": {
+          "Elementary": 0.27941176470588236,
+          "High School": 0.738404452690167,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            19,
+            83,
+            1
+          ],
+          [
+            14,
+            199,
+            0
+          ],
+          [
+            0,
+            44,
+            0
+          ]
+        ],
+        "spearman_rho": 0.3192042564148207,
+        "spearman_rho_controlling_length": 0.2042388558572187
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.128,
+          0.1875
+        ],
+        "accuracy": 0.5277777777777778,
+        "macro_f1": 0.5308089309387823,
+        "mean_absolute_ordinal_error": 0.5472222222222223,
+        "per_level_f1": {
+          "Elementary": 0.5545454545454546,
+          "High School": 0.4521072796934866,
+          "Graduate": 0.5857740585774058
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            61,
+            40,
+            19
+          ],
+          [
+            31,
+            59,
+            30
+          ],
+          [
+            8,
+            42,
+            70
+          ]
+        ],
+        "spearman_rho": 0.4947498229513807,
+        "spearman_rho_controlling_length": 0.446542951873021
+      }
+    },
+    "rare_word_share": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.013157894736842105,
+          0.14285714285714285
+        ],
+        "accuracy": 0.6111111111111112,
+        "macro_f1": 0.37876756278349377,
+        "mean_absolute_ordinal_error": 0.3888888888888889,
+        "per_level_f1": {
+          "Elementary": 0.36,
+          "High School": 0.732824427480916,
+          "Graduate": 0.043478260869565216
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            27,
+            76,
+            0
+          ],
+          [
+            20,
+            192,
+            1
+          ],
+          [
+            0,
+            43,
+            1
+          ]
+        ],
+        "spearman_rho": 0.2916718065548013,
+        "spearman_rho_controlling_length": 0.1907686734363177
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.028985507246376812,
+          0.057971014492753624
+        ],
+        "accuracy": 0.5277777777777778,
+        "macro_f1": 0.5298222149533276,
+        "mean_absolute_ordinal_error": 0.5555555555555556,
+        "per_level_f1": {
+          "Elementary": 0.579185520361991,
+          "High School": 0.44,
+          "Graduate": 0.570281124497992
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            64,
+            33,
+            23
+          ],
+          [
+            30,
+            55,
+            35
+          ],
+          [
+            7,
+            42,
+            71
+          ]
+        ],
+        "spearman_rho": 0.4630842013499235,
+        "spearman_rho_controlling_length": 0.428857988455632
+      }
+    },
+    "noun_share": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.23893805309734514,
+          0.4294117647058823
+        ],
+        "accuracy": 0.6,
+        "macro_f1": 0.3298020066028453,
+        "mean_absolute_ordinal_error": 0.4027777777777778,
+        "per_level_f1": {
+          "Elementary": 0.2537313432835821,
+          "High School": 0.7356746765249538,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            17,
+            86,
+            0
+          ],
+          [
+            13,
+            199,
+            1
+          ],
+          [
+            1,
+            43,
+            0
+          ]
+        ],
+        "spearman_rho": 0.2038983784337475,
+        "spearman_rho_controlling_length": 0.07766907429450022
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.2823529411764706,
+          0.2905982905982906
+        ],
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.38192793677294046,
+        "mean_absolute_ordinal_error": 0.775,
+        "per_level_f1": {
+          "Elementary": 0.4672131147540984,
+          "High School": 0.1342281879194631,
+          "Graduate": 0.5443425076452599
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            57,
+            13,
+            50
+          ],
+          [
+            42,
+            10,
+            68
+          ],
+          [
+            25,
+            6,
+            89
+          ]
+        ],
+        "spearman_rho": 0.32421437924092,
+        "spearman_rho_controlling_length": 0.22237173324242804
+      }
+    },
+    "adj_share": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.04477611940298507,
+          0.23300970873786409
+        ],
+        "accuracy": 0.6055555555555555,
+        "macro_f1": 0.3050037462284592,
+        "mean_absolute_ordinal_error": 0.39444444444444443,
+        "per_level_f1": {
+          "Elementary": 0.1694915254237288,
+          "High School": 0.7455197132616488,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            10,
+            93,
+            0
+          ],
+          [
+            5,
+            208,
+            0
+          ],
+          [
+            0,
+            44,
+            0
+          ]
+        ],
+        "spearman_rho": 0.2456013038679342,
+        "spearman_rho_controlling_length": 0.07822666648227745
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.0898876404494382,
+          0.10891089108910891
+        ],
+        "accuracy": 0.45555555555555555,
+        "macro_f1": 0.43209425411556507,
+        "mean_absolute_ordinal_error": 0.7361111111111112,
+        "per_level_f1": {
+          "Elementary": 0.430622009569378,
+          "High School": 0.31351351351351353,
+          "Graduate": 0.5521472392638037
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            45,
+            22,
+            53
+          ],
+          [
+            28,
+            29,
+            63
+          ],
+          [
+            16,
+            14,
+            90
+          ]
+        ],
+        "spearman_rho": 0.28374723354069814,
+        "spearman_rho_controlling_length": 0.08817460876150286
+      }
+    },
+    "verb_share": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.21794871794871795,
+          0.08080808080808081
+        ],
+        "accuracy": 0.6027777777777777,
+        "macro_f1": 0.30023592854735426,
+        "mean_absolute_ordinal_error": 0.3972222222222222,
+        "per_level_f1": {
+          "Elementary": 0.1565217391304348,
+          "High School": 0.7441860465116279,
+          "Graduate": 0.0
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            9,
+            94,
+            0
+          ],
+          [
+            3,
+            208,
+            2
+          ],
+          [
+            0,
+            44,
+            0
+          ]
+        ],
+        "spearman_rho": 0.29368735980621263,
+        "spearman_rho_controlling_length": 0.13598295819526787
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.18888888888888888,
+          0.15602836879432624
+        ],
+        "accuracy": 0.44166666666666665,
+        "macro_f1": 0.4335699397217058,
+        "mean_absolute_ordinal_error": 0.7,
+        "per_level_f1": {
+          "Elementary": 0.4,
+          "High School": 0.38524590163934425,
+          "Graduate": 0.5154639175257731
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            37,
+            38,
+            45
+          ],
+          [
+            22,
+            47,
+            51
+          ],
+          [
+            6,
+            39,
+            75
+          ]
+        ],
+        "spearman_rho": 0.2857774185903473,
+        "spearman_rho_controlling_length": 0.0839741634361315
+      }
+    },
+    "mean_np_length": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          1.3846153846153846,
+          2.230769230769231
+        ],
+        "accuracy": 0.6166666666666667,
+        "macro_f1": 0.3993225830427337,
+        "mean_absolute_ordinal_error": 0.39166666666666666,
+        "per_level_f1": {
+          "Elementary": 0.42168674698795183,
+          "High School": 0.7337278106508875,
+          "Graduate": 0.0425531914893617
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            35,
+            68,
+            0
+          ],
+          [
+            25,
+            186,
+            2
+          ],
+          [
+            3,
+            40,
+            1
+          ]
+        ],
+        "spearman_rho": 0.27372515188368013,
+        "spearman_rho_controlling_length": 0.07645254272150337
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          1.5,
+          1.5737704918032787
+        ],
+        "accuracy": 0.46944444444444444,
+        "macro_f1": 0.42639555773313736,
+        "mean_absolute_ordinal_error": 0.7111111111111111,
+        "per_level_f1": {
+          "Elementary": 0.52,
+          "High School": 0.19230769230769232,
+          "Graduate": 0.5668789808917197
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            65,
+            9,
+            46
+          ],
+          [
+            46,
+            15,
+            59
+          ],
+          [
+            19,
+            12,
+            89
+          ]
+        ],
+        "spearman_rho": 0.3766544942915826,
+        "spearman_rho_controlling_length": 0.17575136639645014
+      }
+    },
+    "term_density": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.0,
+          0.0975609756097561
+        ],
+        "accuracy": 0.6555555555555556,
+        "macro_f1": 0.4421551633574955,
+        "mean_absolute_ordinal_error": 0.3527777777777778,
+        "per_level_f1": {
+          "Elementary": 0.5263157894736842,
+          "High School": 0.7584830339321357,
+          "Graduate": 0.041666666666666664
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            45,
+            57,
+            1
+          ],
+          [
+            21,
+            190,
+            2
+          ],
+          [
+            2,
+            41,
+            1
+          ]
+        ],
+        "spearman_rho": 0.3685113235905833,
+        "spearman_rho_controlling_length": 0.14082805198760137
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.0,
+          0.016666666666666666
+        ],
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.45279086896898635,
+        "mean_absolute_ordinal_error": 0.6583333333333333,
+        "per_level_f1": {
+          "Elementary": 0.5106382978723404,
+          "High School": 0.2966507177033493,
+          "Graduate": 0.5510835913312694
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            48,
+            32,
+            40
+          ],
+          [
+            15,
+            31,
+            74
+          ],
+          [
+            5,
+            26,
+            89
+          ]
+        ],
+        "spearman_rho": 0.4041905624057826,
+        "spearman_rho_controlling_length": 0.12849351407715598
+      }
+    },
+    "rare_term_density": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.006622516556291391,
+          0.10975609756097561
+        ],
+        "accuracy": 0.6305555555555555,
+        "macro_f1": 0.41468314321926486,
+        "mean_absolute_ordinal_error": 0.37222222222222223,
+        "per_level_f1": {
+          "Elementary": 0.375,
+          "High School": 0.7490494296577946,
+          "Graduate": 0.12
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            27,
+            76,
+            0
+          ],
+          [
+            13,
+            197,
+            3
+          ],
+          [
+            1,
+            40,
+            3
+          ]
+        ],
+        "spearman_rho": 0.37405909651295194,
+        "spearman_rho_controlling_length": 0.15736244456559084
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.013888888888888888,
+          0.02654867256637168
+        ],
+        "accuracy": 0.475,
+        "macro_f1": 0.4404499676517122,
+        "mean_absolute_ordinal_error": 0.6805555555555556,
+        "per_level_f1": {
+          "Elementary": 0.47715736040609136,
+          "High School": 0.2569832402234637,
+          "Graduate": 0.5872093023255814
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            47,
+            24,
+            49
+          ],
+          [
+            23,
+            23,
+            74
+          ],
+          [
+            7,
+            12,
+            101
+          ]
+        ],
+        "spearman_rho": 0.4751981620655598,
+        "spearman_rho_controlling_length": 0.25475841526872184
+      }
+    },
+    "defined_term_ratio": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          1.0,
+          0.14285714285714285
+        ],
+        "accuracy": 0.2916666666666667,
+        "macro_f1": 0.31578836743619404,
+        "mean_absolute_ordinal_error": 0.8666666666666667,
+        "per_level_f1": {
+          "Elementary": 0.45161290322580644,
+          "High School": 0.2978723404255319,
+          "Graduate": 0.1978798586572438
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            35,
+            11,
+            57
+          ],
+          [
+            17,
+            42,
+            154
+          ],
+          [
+            0,
+            16,
+            28
+          ]
+        ],
+        "spearman_rho": 0.13786141733096524,
+        "spearman_rho_controlling_length": 0.058697466246042114
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          1.0,
+          0.25
+        ],
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.3978804275691807,
+        "mean_absolute_ordinal_error": 0.7527777777777778,
+        "per_level_f1": {
+          "Elementary": 0.46511627906976744,
+          "High School": 0.18867924528301888,
+          "Graduate": 0.5398457583547558
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            40,
+            9,
+            71
+          ],
+          [
+            12,
+            15,
+            93
+          ],
+          [
+            0,
+            15,
+            105
+          ]
+        ],
+        "spearman_rho": 0.137173056912897,
+        "spearman_rho_controlling_length": 0.038685357581139716
+      }
+    },
+    "undefined_term_density": {
+      "perceived": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.006622516556291391,
+          0.10975609756097561
+        ],
+        "accuracy": 0.6444444444444445,
+        "macro_f1": 0.4435272764323238,
+        "mean_absolute_ordinal_error": 0.35833333333333334,
+        "per_level_f1": {
+          "Elementary": 0.45569620253164556,
+          "High School": 0.7524366471734892,
+          "Graduate": 0.12244897959183673
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            36,
+            67,
+            0
+          ],
+          [
+            18,
+            193,
+            2
+          ],
+          [
+            1,
+            40,
+            3
+          ]
+        ],
+        "spearman_rho": 0.3813968467118368,
+        "spearman_rho_controlling_length": 0.1586989366413312
+      },
+      "intended": {
+        "thresholds_in_raw_score_order_elementary_then_graduate": [
+          0.014084507042253521,
+          0.02654867256637168
+        ],
+        "accuracy": 0.49722222222222223,
+        "macro_f1": 0.4732059161965704,
+        "mean_absolute_ordinal_error": 0.6416666666666667,
+        "per_level_f1": {
+          "Elementary": 0.5420560747663551,
+          "High School": 0.2918918918918919,
+          "Graduate": 0.5856697819314641
+        },
+        "confusion_matrix_actual_rows_predicted_columns": [
+          [
+            58,
+            21,
+            41
+          ],
+          [
+            27,
+            27,
+            66
+          ],
+          [
+            9,
+            17,
+            94
+          ]
+        ],
+        "spearman_rho": 0.480399156630868,
+        "spearman_rho_controlling_length": 0.2509105102082564
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Measure & Acc. & Macro-F1 & MAE & $\rho$ & $\rho_{\mid\mathrm{len}}$ \\
+\midrule
+Majority & 0.592 & 0.248 & 0.408 & -- & -- \\
+Word count & 0.658 & 0.412 & 0.344 & 0.590 & -- \\
+ARI & 0.647 & 0.475 & 0.358 & 0.476 & 0.245 \\
+Mean Zipf frequency & 0.564 & 0.396 & 0.450 & 0.312 & 0.136 \\
+Term density & 0.647 & 0.381 & 0.353 & 0.374 & 0.170 \\
+Logit: formulas & 0.678 & 0.503 & 0.331 & 0.521 & 0.273 \\
++ linguistic & 0.692 & 0.541 & 0.311 & 0.591 & 0.268 \\
++ terminology & 0.697 & 0.555 & 0.306 & 0.594 & 0.272 \\
+SmolLM2 judge & 0.267 & 0.237 & 0.881 & 0.072 & 0.035 \\
+Llama-3.1-8B judge & 0.592 & 0.262 & 0.408 & 0.568 & 0.305 \\
++ train cutoffs & 0.672 & 0.523 & 0.328 & 0.568 & 0.305 \\
+\bottomrule
+\end{tabular}
+\caption{Held-out agreement with published human labels (360 GPT-4 explanations, 120 questions). Single M1, M2, and M3 rows are chosen by development macro-F1. Logit rows are logistic regressions over the formulas, then adding linguistic (M2) and terminology (M3) features; ``+ terminology is the full model. MAE is in ordinal levels. $\rho_{\mid\mathrm{len}}$: Spearman $\rho$ after partialling out word count. Both judge rows of Llama-3.1-8B share one score, its expected level; the second applies two cutoffs fit on 300 training explanations.}
+\label{tab:human}
+\end{table}

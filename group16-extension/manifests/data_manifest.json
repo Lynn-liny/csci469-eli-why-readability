@@ -1,0 +1,69 @@
+{
+  "seed": 469,
+  "sources": {
+    "eli_why_raw.jsonl": {
+      "url": "https://huggingface.co/datasets/INK-USC/eli-why/resolve/3e763204a980ee6e86bb0148504d86e0f35e0f8f/eli-why.jsonl",
+      "sha256": "e3844bd2bd7ddaea3af3de6907c3a771fa7e1e8e779198d390f12771bb27f7cb"
+    },
+    "eli_why_perceived_raw.jsonl": {
+      "url": "https://huggingface.co/datasets/INK-USC/eli-why-perceived-background-match/resolve/aa89f444f176eafa00f4c5c75e1d66746c1b60bf/perceived_background_match_with_explanations.jsonl",
+      "sha256": "c153e1e01a681d144ff358e8e8e003f8e6d6b35200ef629662e04b233ca41e9e"
+    },
+    "onestopenglish_raw.zip": {
+      "url": "https://codeload.github.com/nishkalavallabhi/OneStopEnglishCorpus/zip/37f8db3945cd2f3cc0caafe45674147b224349be",
+      "sha256": "4f57d7b4e91a0990623b175e5c7a0b44aa3c622fb131f3c3d2efa2e4aa389739"
+    }
+  },
+  "full_eli_question_domains": {
+    "STEM": 6217,
+    "non-STEM": 7175
+  },
+  "complete_eli_questions": 13392,
+  "eli_question_counts": {
+    "train": 600,
+    "dev": 240,
+    "test": 360
+  },
+  "eli_explanation_counts": {
+    "train": 7200,
+    "test": 4320,
+    "dev": 2880
+  },
+  "eli_domains_by_split": {
+    "train": {
+      "STEM": 279,
+      "non-STEM": 321
+    },
+    "dev": {
+      "STEM": 111,
+      "non-STEM": 129
+    },
+    "test": {
+      "STEM": 167,
+      "non-STEM": 193
+    }
+  },
+  "eli_human_label_counts": {
+    "test": 360,
+    "train": 600,
+    "dev": 240
+  },
+  "eli_human_label_generators": {
+    "GPT-4": 1200
+  },
+  "ose_article_counts": {
+    "train": 95,
+    "dev": 37,
+    "test": 57
+  },
+  "ose_text_counts": {
+    "test": 171,
+    "train": 285,
+    "dev": 111
+  },
+  "ose_level_order": [
+    "Elementary",
+    "Intermediate",
+    "Advanced"
+  ]
+}

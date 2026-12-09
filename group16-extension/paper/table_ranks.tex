@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Measure & GPT-4 & Llama & Qwen & DeepSeek & Order \\
+\midrule
+Word count & 0.540 & 0.613 & 0.523 & 0.443 & 0.610 \\
+ARI & 0.484 & 0.526 & 0.560 & 0.375 & 0.508 \\
+Term density & 0.470 & 0.531 & 0.497 & 0.374 & 0.523 \\
+Logit: formulas & 0.545 & 0.595 & 0.576 & 0.374 & 0.631 \\
++ linguistic & 0.671 & 0.715 & 0.605 & 0.450 & 0.742 \\
++ terminology & 0.671 & 0.756 & 0.613 & 0.456 & 0.752 \\
+\bottomrule
+\end{tabular}
+\caption{Level-control success by generator: the share of each generator's 1,080 held-out explanations whose predicted level equals the requested level (4,320 in total). Order: the share of question--generator triples whose three versions are strictly ordered, averaged over generators. Cutoffs are fit on intended labels; no human label is used.}
+\label{tab:ranks}
+\end{table}

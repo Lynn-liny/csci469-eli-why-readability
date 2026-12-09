@@ -1,0 +1,140 @@
+{
+  "main": {
+    "n": "360",
+    "title": "The full model led on test macro-F1",
+    "rows": [
+      [
+        "Majority baseline",
+        "59.2%",
+        "0.248",
+        "0.41"
+      ],
+      [
+        "Word count",
+        "65.8%",
+        "0.412",
+        "0.34"
+      ],
+      [
+        "Flesch–Kincaid",
+        "65.8%",
+        "0.458",
+        "0.34"
+      ],
+      [
+        "Formula model",
+        "67.8%",
+        "0.503",
+        "0.33"
+      ],
+      [
+        "Add linguistic features",
+        "69.2%",
+        "0.541",
+        "0.31"
+      ],
+      [
+        "Add terminology",
+        "69.7%",
+        "0.555",
+        "0.31"
+      ]
+    ],
+    "highlight": [
+      6
+    ],
+    "callNumber": "0.555",
+    "callTitle": "Best macro-F1 shown",
+    "callText": "Add terminology\n95% CI 0.496 to 0.605",
+    "qualification": "The paired 95% intervals for both feature additions include zero.",
+    "note": "The largest macro-F1 among all scored measures was 0.555 (Add terminology). Adding linguistic features changed test macro-F1 by +0.038 and adding terminology changed it by +0.014. Paired question-bootstrap 95% intervals are m4_add_linguistic: [-0.022, +0.093], m4_add_terminology: [-0.002, +0.041]. Among 120 requested Elementary outputs, the Flesch–Kincaid predicted minus human rate was -30.0 pts."
+  },
+  "intended": {
+    "n": "4,320",
+    "title": "The winning generator depends on the metric",
+    "headers": [
+      "Generator",
+      "Flesch–Kincaid",
+      "Formula model",
+      "Full model"
+    ],
+    "rows": [
+      [
+        "GPT-4",
+        "51.9%",
+        "54.5%",
+        "67.1%"
+      ],
+      [
+        "Llama 3.2",
+        "57.3%",
+        "59.5%",
+        "75.6%"
+      ],
+      [
+        "Qwen 2.5",
+        "58.0%",
+        "57.6%",
+        "61.3%"
+      ],
+      [
+        "DeepSeek-R1 Distill",
+        "38.2%",
+        "37.4%",
+        "45.6%"
+      ]
+    ],
+    "callNumber": "75.2%",
+    "callTitle": "Full-model strict ordering",
+    "highlightCells": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "callText": "Share of 1,440 question–generator triples with scores rising across all three levels.",
+    "note": "Flesch–Kincaid vs. full model ranking agreement (Kendall τb) = 0.33."
+  },
+  "control": {
+    "rows": [
+      [
+        "Flesch–Kincaid",
+        "0.478",
+        "0.514"
+      ],
+      [
+        "Full feature model",
+        "0.635",
+        "0.620"
+      ]
+    ],
+    "note": "News sample has 171 versions of 57 source articles. Readability thresholds and models are fit separately for each corpus.",
+    "callText": "Flesch–Kincaid ordered 57/57 news triplets correctly. Genre and label differences limit the comparison."
+  },
+  "closing": {
+    "title": "Judge readability against reader labels",
+    "points": [
+      [
+        "Elementary",
+        "Flesch–Kincaid rated 25.0% of Elementary requests at that level vs. 55.0% for readers, the opposite of our prediction."
+      ],
+      [
+        "Coverage",
+        "The released reader labels cover only GPT-4, so they cannot validate a ranking across all four generators."
+      ],
+      [
+        "Next test",
+        "Add blind human labels across generators and double-rate a shared sample."
+      ]
+    ],
+    "judge": "Fixed SmolLM2-360M judge scored 0.237 macro-F1. It is a comparator, not an upper bound."
+  }
+}

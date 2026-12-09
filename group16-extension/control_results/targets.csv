@@ -1,0 +1,4 @@
+target,split,n,questions,support,generators
+intended,train,285,95,"[95, 95, 95]",Human editors
+intended,dev,111,37,"[37, 37, 37]",Human editors
+intended,test,171,57,"[57, 57, 57]",Human editors

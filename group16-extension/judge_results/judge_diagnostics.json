@@ -1,0 +1,165 @@
+{
+  "n": 360,
+  "n_questions": 120,
+  "draws": 2000,
+  "seed": 469,
+  "statistics_order": [
+    "accuracy",
+    "macro_f1",
+    "ordinal_mae"
+  ],
+  "perceived": {
+    "per_class": {
+      "Elementary": {
+        "support": 103,
+        "predicted": 220,
+        "precision": 0.32272727272727275,
+        "recall": 0.6893203883495146
+      },
+      "High School": {
+        "support": 213,
+        "predicted": 4,
+        "precision": 0.75,
+        "recall": 0.014084507042253521
+      },
+      "Graduate": {
+        "support": 44,
+        "predicted": 136,
+        "precision": 0.16176470588235295,
+        "recall": 0.5
+      }
+    },
+    "elementary_false_discovery_fraction": 0.6772727272727272,
+    "adjacent_errors": 211,
+    "distant_errors": 53,
+    "accuracy": 0.26666666666666666,
+    "macro_f1": 0.23724089900061138,
+    "ordinal_mae": 0.8805555555555555,
+    "judge_95_ci": {
+      "accuracy": [
+        0.2222222222222222,
+        0.3111805555555552
+      ],
+      "macro_f1": [
+        0.19778587580844717,
+        0.27478604854272287
+      ],
+      "ordinal_mae": [
+        0.8138888888888889,
+        0.9444444444444444
+      ]
+    },
+    "spearman": 0.07238489251584868,
+    "spearman_95_ci": [
+      -0.027296290317789056,
+      0.16871418709913522
+    ],
+    "length_controlled_spearman": 0.03622568120484609,
+    "word_count_cutoffs": [
+      72,
+      286
+    ],
+    "word_count": {
+      "accuracy": 0.6555555555555556,
+      "macro_f1": 0.4246794045988546,
+      "ordinal_mae": 0.3472222222222222
+    },
+    "delta_vs_word_count": {
+      "accuracy": -0.3888888888888889,
+      "macro_f1": -0.18743850559824324,
+      "ordinal_mae": 0.5333333333333333
+    },
+    "delta_vs_word_count_95_ci": {
+      "accuracy": [
+        -0.4722222222222222,
+        -0.3055555555555555
+      ],
+      "macro_f1": [
+        -0.255409452938064,
+        -0.12189719398109891
+      ],
+      "ordinal_mae": [
+        0.4443749999999999,
+        0.625
+      ]
+    }
+  },
+  "intended": {
+    "per_class": {
+      "Elementary": {
+        "support": 120,
+        "predicted": 220,
+        "precision": 0.33636363636363636,
+        "recall": 0.6166666666666667
+      },
+      "High School": {
+        "support": 120,
+        "predicted": 4,
+        "precision": 0.25,
+        "recall": 0.008333333333333333
+      },
+      "Graduate": {
+        "support": 120,
+        "predicted": 136,
+        "precision": 0.3897058823529412,
+        "recall": 0.44166666666666665
+      }
+    },
+    "elementary_false_discovery_fraction": 0.6636363636363637,
+    "adjacent_errors": 122,
+    "distant_errors": 110,
+    "accuracy": 0.35555555555555557,
+    "macro_f1": 0.28849521663504113,
+    "ordinal_mae": 0.95,
+    "judge_95_ci": {
+      "accuracy": [
+        0.31666666666666665,
+        0.39166666666666666
+      ],
+      "macro_f1": [
+        0.25354710224307886,
+        0.32199161605863463
+      ],
+      "ordinal_mae": [
+        0.875,
+        1.0277777777777777
+      ]
+    },
+    "spearman": 0.03103425068321263,
+    "spearman_95_ci": [
+      -0.06080252415286731,
+      0.121313484732283
+    ],
+    "length_controlled_spearman": -0.03076851932583671,
+    "word_count_cutoffs": [
+      93,
+      147
+    ],
+    "word_count": {
+      "accuracy": 0.6444444444444445,
+      "macro_f1": 0.6456322920310993,
+      "ordinal_mae": 0.38333333333333336
+    },
+    "delta_vs_word_count": {
+      "accuracy": -0.2888888888888889,
+      "macro_f1": -0.35713707539605816,
+      "ordinal_mae": 0.5666666666666667
+    },
+    "delta_vs_word_count_95_ci": {
+      "accuracy": [
+        -0.35277777777777775,
+        -0.22777777777777775
+      ],
+      "macro_f1": [
+        -0.4169357496241799,
+        -0.29930729379374527
+      ],
+      "ordinal_mae": [
+        0.475,
+        0.6611111111111112
+      ]
+    }
+  },
+  "intended_strict_triplet_order_fraction": 0.15,
+  "intended_strict_triplet_order_count": 18
+}
